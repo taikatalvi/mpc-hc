@@ -134,6 +134,8 @@ bool PoTranslator::load(const QString& code)
     for (const char* kind : { "menus", "dialogs", "strings" }) {
         loadFile(QStringLiteral("%1/mpc-hc.%2.%3.po").arg(kCatalogDir, code, QString::fromLatin1(kind)));
     }
+    // Strings that the Windows version does not have (if translated).
+    loadFile(QStringLiteral(":/po-qt/mpc-hc-qt.%1.po").arg(code));
     return !m_exact.isEmpty();
 }
 

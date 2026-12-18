@@ -36,6 +36,7 @@ class PlayerPane;
 class PlaylistWidget;
 class SeekBar;
 class SubresyncWidget;
+class EdlWidget;
 class WebServer;
 class QUrlQuery;
 class VideoWidget;
@@ -131,6 +132,8 @@ private:
     void changeBoost(int delta);
     void applyEngineSettings();
     void applyShaders();
+    void openDevice();
+    void downloadSubtitles();
     void selectShaders();
     void toggleShaders(bool postResize);
     void stepShaderPreset(int delta);
@@ -189,6 +192,8 @@ private:
     QDockWidget* m_playlistDock;
     SubresyncWidget* m_subresync;
     QDockWidget* m_subresyncDock;
+    EdlWidget* m_edl = nullptr;
+    QDockWidget* m_edlDock = nullptr;
     WebServer* m_web = nullptr;
 
     QList<Command> m_commands;

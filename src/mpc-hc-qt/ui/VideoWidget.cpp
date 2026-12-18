@@ -403,7 +403,7 @@ QSize VideoWidget::displaySize() const
     return QSize(std::max(width, 1), std::max(height, 1));
 }
 
-QImage VideoWidget::currentImage() const
+QImage VideoWidget::currentImage()
 {
     if (!m_frame) {
         return QImage();
@@ -413,13 +413,85 @@ QImage VideoWidget::currentImage() const
     if (rotated) {
         size.transpose();
     }
-    QImage image = frameToImage(m_frame, size);
+    QImage image = processImage(frameToImage(m_frame), size);
     if (rotation() != 0 && !image.isNull()) {
         QTransform transform;
         transform.rotate(rotation());
         image = image.transformed(transform);
     }
     return image;
+}
+
+QImage VideoWidget::processImage(const QImage& image, QSize targetSize)
+{
+    if (image.isNull() || targetSize.isEmpty()) {
+        return QImage();
+    }
+    const auto plain = [&] {
+        return image.size() == targetSize ? image
+               : image.scaled(targetSize, Qt::IgnoreAspectRatio, Qt::SmoothTransformation);
+    };
+    if (!m_glReady || !isValid()) {
+        return plain();
+    }
+    makeCurrent();
+    if (m_shadersDirty) {
+        compileShaders();
+    }
+    const auto active = [](const QList<ShaderPass>& passes, bool enabled) {
+        return enabled && std::any_of(passes.begin(), passes.end(), [](const ShaderPass & pass) { return pass.program != nullptr; });
+    };
+    const bool pre = active(m_preShaders, m_preEnabled);
+    const bool post = active(m_postShaders, m_postEnabled);
+    const QSize limit(m_maxTextureSize, m_maxTextureSize);
+    if ((!pre && !post) || image.width() > limit.width() || image.height() > limit.height()
+            || targetSize.width() > limit.width() || targetSize.height() > limit.height()) {
+        doneCurrent();
+        return plain();
+    }
+
+    const QImage rgba = image.convertToFormat(QImage::Format_RGBA8888);
+    Target source;
+    source.width = rgba.width();
+    source.height = rgba.height();
+    glGenTextures(1, &source.texture);
+    glActiveTexture(GL_TEXTURE0);
+    glBindTexture(GL_TEXTURE_2D, source.texture);
+    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_LINEAR);
+    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_LINEAR);
+    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_CLAMP_TO_EDGE);
+    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_CLAMP_TO_EDGE);
+    glPixelStorei(GL_UNPACK_ALIGNMENT, 1);
+    glPixelStorei(GL_UNPACK_ROW_LENGTH, int(rgba.bytesPerLine() / 4));
+    glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA8, rgba.width(), rgba.height(), 0, GL_RGBA, GL_UNSIGNED_BYTE, rgba.constBits());
+    glPixelStorei(GL_UNPACK_ROW_LENGTH, 0);
+
+    QImage result;
+    glDisable(GL_BLEND);
+    glBindVertexArray(m_vao);
+    const Target* current = &source;
+    if (pre) {
+        current = runShaders(m_preShaders, current, &m_targets[0]);
+    }
+    if (ensureTarget(m_targets[2], targetSize.width(), targetSize.height())) {
+        bindTarget(m_targets[2]);
+        drawScaled(*current, m_resizer, false, false);
+        current = &m_targets[2];
+        if (post) {
+            current = runShaders(m_postShaders, current, &m_targets[2]);
+        }
+        result = QImage(targetSize, QImage::Format_RGBA8888);
+        glBindFramebuffer(GL_FRAMEBUFFER, current->fbo);
+        glPixelStorei(GL_PACK_ALIGNMENT, 1);
+        glReadPixels(0, 0, targetSize.width(), targetSize.height(), GL_RGBA, GL_UNSIGNED_BYTE, result.bits());
+        // The shaders do not have to keep the alpha channel intact.
+        result = result.convertToFormat(QImage::Format_RGBX8888).convertToFormat(QImage::Format_RGB32);
+    }
+    glBindVertexArray(0);
+    glBindFramebuffer(GL_FRAMEBUFFER, defaultFramebufferObject());
+    glDeleteTextures(1, &source.texture);
+    doneCurrent();
+    return result.isNull() ? plain() : result;
 }
 
 // Rectangle (in device pixels, origin top-left) the picture is drawn into.

@@ -32,6 +32,7 @@ find_package(Qt6 6.4 QUIET COMPONENTS DBus)
 find_package(PkgConfig REQUIRED)
 # FFmpeg 6.1 or newer
 pkg_check_modules(FFMPEG REQUIRED IMPORTED_TARGET
+    libavdevice>=60.3
     libavformat>=60.16
     libavcodec>=60.31
     libavutil>=58.29
@@ -55,6 +56,10 @@ set(MPC_SOURCES
     platform/PowerActions.h
     platform/SleepInhibitor.cpp
     platform/SleepInhibitor.h
+    ui/DeviceDialog.cpp
+    ui/DeviceDialog.h
+    ui/EdlWidget.cpp
+    ui/EdlWidget.h
     ui/MainWindow.cpp
     ui/MainWindow.h
     ui/OptionsDialog.cpp
@@ -69,6 +74,8 @@ set(MPC_SOURCES
     ui/ShaderDialog.cpp
     ui/ShaderDialog.h
     ui/SubresyncWidget.cpp
+    ui/SubtitleDownloadDialog.cpp
+    ui/SubtitleDownloadDialog.h
     ui/SubresyncWidget.h
     ui/VideoWidget.cpp
     ui/VideoWidget.h
@@ -111,6 +118,10 @@ file(GLOB MPC_PO_FILES CONFIGURE_DEPENDS
     "${MPC_PO_DIR}/mpc-hc.*.dialogs.po"
     "${MPC_PO_DIR}/mpc-hc.*.strings.po")
 qt_add_resources(mpc-hc "translations" PREFIX "/po" BASE "${MPC_PO_DIR}" FILES ${MPC_PO_FILES})
+# Translations of the strings that only exist in this version
+file(GLOB MPC_QT_PO_FILES CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/translations/*.po")
+qt_add_resources(mpc-hc "translations_qt" PREFIX "/po-qt" BASE "${CMAKE_CURRENT_SOURCE_DIR}/translations"
+    FILES ${MPC_QT_PO_FILES})
 
 if(TARGET Qt6::DBus AND UNIX AND NOT APPLE)
     target_link_libraries(mpc-hc PRIVATE Qt6::DBus)

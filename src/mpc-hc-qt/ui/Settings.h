@@ -57,6 +57,10 @@ struct Settings {
 
     // Audio
     bool multichannel = false;
+    // Custom downmix to stereo: input channels mixed into each speaker
+    bool channelMapping = false;
+    QStringList mappingLeft { QStringLiteral("FL"), QStringLiteral("FC"), QStringLiteral("LFE"), QStringLiteral("BL"), QStringLiteral("SL") };
+    QStringList mappingRight { QStringLiteral("FR"), QStringLiteral("FC"), QStringLiteral("LFE"), QStringLiteral("BR"), QStringLiteral("SR") };
     bool normalize = false;
     int boost = 100; // percent
 
@@ -94,6 +98,7 @@ struct Settings {
     QString subtitleOutlineColor = QStringLiteral("#000000");
     int subtitleOutline = 15; // tenths of a pixel at 288 lines
     int subtitleShadow = 10;
+    QString subtitleApiKey; // OpenSubtitles.com
 
     // Web interface
     bool webEnabled = false;
@@ -106,6 +111,7 @@ struct Settings {
     bool showStatistics = false;
     bool showInformation = false;
     bool showSubresync = false;
+    bool showEdl = false;
     bool showStatus = true;
     bool showPlaylist = false;
     bool alwaysOnTop = false;
@@ -223,6 +229,11 @@ struct Settings {
 
         language = s.value("player/language", language).toString();
         multichannel = s.value("audio/multichannel", multichannel).toBool();
+        channelMapping = s.value("audio/channelMapping", channelMapping).toBool();
+        mappingLeft = s.value("audio/mappingLeft", mappingLeft).toStringList();
+        mappingRight = s.value("audio/mappingRight", mappingRight).toStringList();
+        subtitleApiKey = s.value("subtitles/apiKey").toString();
+        showEdl = s.value("view/edl", showEdl).toBool();
         normalize = s.value("audio/normalize", normalize).toBool();
         boost = s.value("audio/boost", boost).toInt();
         deinterlace = s.value("video/deinterlace", deinterlace).toInt();
@@ -300,6 +311,11 @@ struct Settings {
 
         s.setValue("player/language", language);
         s.setValue("audio/multichannel", multichannel);
+        s.setValue("audio/channelMapping", channelMapping);
+        s.setValue("audio/mappingLeft", mappingLeft);
+        s.setValue("audio/mappingRight", mappingRight);
+        s.setValue("subtitles/apiKey", subtitleApiKey);
+        s.setValue("view/edl", showEdl);
         s.setValue("audio/normalize", normalize);
         s.setValue("audio/boost", boost);
         s.setValue("video/deinterlace", deinterlace);

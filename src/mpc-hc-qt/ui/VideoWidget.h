@@ -91,8 +91,12 @@ public:
     bool hasFrame() const { return m_frame != nullptr; }
     // Size of the picture after aspect ratio correction and rotation.
     QSize displaySize() const;
-    // Current frame converted to RGB at its display size.
-    QImage currentImage() const;
+    // Current frame converted to RGB at its display size, with the active
+    // pixel shaders applied.
+    QImage currentImage();
+    // Runs the active shaders over an image: pre-resize shaders at its own
+    // size, then scaling to targetSize and the post-resize shaders.
+    QImage processImage(const QImage& image, QSize targetSize);
 
 signals:
     void clicked();

@@ -86,5 +86,9 @@
             </array>
         </dict>
     </array>
+    <key>NSCameraUsageDescription</key>
+    <string>MPC-HC shows the picture of the camera you open with "Open Device".</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>MPC-HC plays the sound of the audio input you open with "Open Device".</string>
 </dict>
 </plist>

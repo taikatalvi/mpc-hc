@@ -252,7 +252,8 @@ QString MediaUtils::resolveDisc(const QString& directory, QString* error)
     return QString();
 }
 
-QImage MediaUtils::makeThumbnails(const QString& url, int columns, int rows, int width, QString* error)
+QImage MediaUtils::makeThumbnails(const QString& url, int columns, int rows, int width, QString* error,
+                                   const FrameFilter& process)
 {
     const auto fail = [error](const QString& message) {
         if (error) {
@@ -355,7 +356,8 @@ QImage MediaUtils::makeThumbnails(const QString& url, int columns, int rows, int
             if (!got) {
                 continue;
             }
-            const QImage image = frameToImage(frame, QSize(cellWidth, cellHeight));
+            const QImage image = process ? process(frameToImage(frame), QSize(cellWidth, cellHeight))
+                                 : frameToImage(frame, QSize(cellWidth, cellHeight));
             av_frame_unref(frame);
 
             const int x = margin + (i % columns) * (cellWidth + margin);

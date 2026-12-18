@@ -49,7 +49,8 @@ Debian / Ubuntu (24.04 or newer):
 
     sudo apt install build-essential cmake ninja-build pkg-config \
         qt6-base-dev qt6-multimedia-dev libqt6svg6-dev libqt6opengl6-dev \
-        libavformat-dev libavcodec-dev libavutil-dev libavfilter-dev libswscale-dev \
+        libavformat-dev libavcodec-dev libavutil-dev libavfilter-dev libavdevice-dev \
+        libswscale-dev \
         libass-dev libgl1-mesa-dev
 
 Fedora (FFmpeg comes from RPM Fusion):
@@ -158,18 +159,29 @@ Implemented:
   `/variables.html`, `/command.html?wm_command=...`, `/snapshot.jpg`), off by default
 * Configurable keys, "after playback" actions
 * Pixel shaders with pre-resize and post-resize lists and presets, and user
-  defined FFmpeg filter chains for video and audio (see below)
+  defined FFmpeg filter chains for video and audio (see below); snapshots and
+  thumbnail sheets are saved with the shaders applied
+* Capture devices (`File > Open Device...`): cameras and capture cards through
+  libavdevice - AVFoundation on macOS, Video4Linux or PulseAudio on Linux
+* Custom channel mapping for the downmix to stereo
+* Edit List Editor (`View > Edit List Editor`), writing the same `<file>.edl`
+  format as the Windows version
+* Subtitle search on OpenSubtitles.com (`File > Subtitles > Download Subtitles...`);
+  it needs an API key of your own, entered in `Options > Subtitles`
 * The translations of the Windows version (the `.po` catalogs in
   `src/mpc-hc/mpcresources/PO` are embedded and read at run time; strings that
-  only exist in this version stay in English)
+  only exist in this version are translated in `src/mpc-hc-qt/translations`,
+  currently into Russian, and stay in English for the other languages)
 
 Limitations:
 
 * Discs: the main title is located by reading the folder structure (largest DVD
   title set, longest Blu-ray playlist). There are no disc menus and copy protected
   discs cannot be played.
-* Subresync lists the lines that have been read so far for subtitles embedded in
-  the video file; external subtitle files are listed completely.
+* Subresync reads all lines of embedded text subtitles in the background when the
+  panel is shown; this is only done for local files.
+* Capture devices: on Linux a video and an audio device cannot be opened together.
+  On macOS the system asks for camera / microphone access on first use.
 * Multichannel output depends on the layout reported by the audio device; bitstream
   passthrough (AC-3 / DTS to a receiver) is not possible with Qt Multimedia.
 * The "after playback" system actions call `pmset` / `osascript` on macOS and
@@ -177,6 +189,5 @@ Limitations:
 
 Not available, because they depend on DirectShow or other Windows-only components:
 external DirectShow filters and the filter graph (FFmpeg filter chains take their
-place), HLSL shader files, TV tuner and capture devices, color management with ICC
-profiles, 10-bit output. The online subtitle
-database is not implemented either (it requires a registered API key).
+place), HLSL shader files, TV tuners (DVB), color management with ICC profiles, 10-bit
+output. Disc menus and bitstream audio passthrough are not implemented.

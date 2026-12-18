@@ -24,6 +24,8 @@
 #include <QSize>
 #include <QString>
 
+#include <functional>
+
 extern "C" {
 #include <libavutil/frame.h>
 }
@@ -41,5 +43,9 @@ namespace MediaUtils
     QString resolveDisc(const QString& directory, QString* error = nullptr);
 
     // Renders a contact sheet with rows x columns evenly spaced frames.
-    QImage makeThumbnails(const QString& url, int columns, int rows, int width, QString* error = nullptr);
+    // "process" (optional) turns a full size frame into a cell of the sheet;
+    // it is how the pixel shaders of the renderer get applied.
+    using FrameFilter = std::function<QImage(const QImage& frame, QSize cellSize)>;
+    QImage makeThumbnails(const QString& url, int columns, int rows, int width, QString* error = nullptr,
+                          const FrameFilter& process = FrameFilter());
 }

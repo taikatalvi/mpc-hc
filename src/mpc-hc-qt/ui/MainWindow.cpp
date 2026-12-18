@@ -21,7 +21,10 @@
 #include "MainWindow.h"
 
 #include "PlaylistWidget.h"
+#include "DeviceDialog.h"
+#include "EdlWidget.h"
 #include "SeekBar.h"
+#include "SubtitleDownloadDialog.h"
 #include "ShaderDialog.h"
 #include "SubresyncWidget.h"
 #include "WebServer.h"
@@ -260,6 +263,15 @@ MainWindow::MainWindow(QWidget* parent)
     m_subresyncDock->setWidget(m_subresync);
     addDockWidget(Qt::BottomDockWidgetArea, m_subresyncDock);
     m_subresyncDock->setVisible(m_settings.showSubresync);
+
+    m_edl = new EdlWidget(this);
+    m_edlDock = new QDockWidget(tr("Edit List Editor"), this);
+    m_edlDock->setObjectName(QStringLiteral("EdlDock"));
+    m_edlDock->setWidget(m_edl);
+    addDockWidget(Qt::BottomDockWidgetArea, m_edlDock);
+    m_edlDock->setVisible(m_settings.showEdl);
+    connect(m_edl, &EdlWidget::seekRequested, this, [this](double position) { m_core->seek(position); });
+    connect(m_edl, &EdlWidget::message, this, [this](const QString& text) { osd(text); });
     connect(m_subresync, &SubresyncWidget::seekRequested, this, [this](double position) { m_core->seek(position); });
     connect(m_subresync, &SubresyncWidget::timingChanged, this, [this] { m_video->update(); });
 
@@ -318,6 +330,12 @@ MainWindow::MainWindow(QWidget* parent)
         }
     });
 
+    connect(m_edlDock, &QDockWidget::visibilityChanged, this, [this](bool visible) {
+        if (!isFullScreen() && !isMinimized()) {
+            m_settings.showEdl = visible;
+            command(QStringLiteral("view.edl"))->setChecked(visible);
+        }
+    });
     connect(m_subresyncDock, &QDockWidget::visibilityChanged, this, [this](bool visible) {
         if (!isFullScreen() && !isMinimized()) {
             m_settings.showSubresync = visible;
@@ -554,6 +572,20 @@ void MainWindow::createActions()
         m_settings.showInformation = !m_settings.showInformation;
         applyPanelVisibility();
     }, true);
+    addCommand("view.edl", tr("Edit List Editor"), K(), [this] {
+        m_edlDock->setVisible(!m_edlDock->isVisible());
+    }, true)->setChecked(m_settings.showEdl);
+    addCommand("edl.in", tr("EDL set In"), K(), [this] { m_edl->setIn(); });
+    addCommand("edl.out", tr("EDL set Out"), K(), [this] { m_edl->setOut(); });
+    addCommand("edl.newClip", tr("EDL new clip"), K(), [this] { m_edl->newClip(); });
+    addCommand("edl.save", tr("EDL save"), K(), [this] { m_edl->save(); });
+    addCommand("file.openDevice", tr("Open De&vice..."), K(Qt::CTRL | Qt::Key_V), [this] { openDevice(); });
+    addCommand("file.downloadSubtitles", tr("&Download Subtitles..."), K(Qt::Key_D), [this] { downloadSubtitles(); });
+    addCommand("audio.customMapping", tr("Toggle custom channel mapping"), K(), [this] {
+        m_settings.channelMapping = !m_settings.channelMapping;
+        applyEngineSettings();
+        osd(m_settings.channelMapping ? tr("Custom channel mapping: On") : tr("Custom channel mapping: Off"));
+    }, true)->setChecked(m_settings.channelMapping);
     addCommand("view.subresync", tr("Su&bresync"), K(Qt::CTRL | Qt::Key_6), [this] {
         m_subresyncDock->setVisible(!m_subresyncDock->isVisible());
     }, true);
@@ -828,6 +860,7 @@ void MainWindow::createMenus()
     m_fileMenu->addSeparator();
     m_fileMenu->addAction(cmd("file.open"));
     m_fileMenu->addAction(cmd("file.openDisc"));
+    m_fileMenu->addAction(cmd("file.openDevice"));
     m_fileMenu->addAction(cmd("file.openDirectory"));
     m_recentMenu = m_fileMenu->addMenu(tr("Recent &Files"));
     connect(m_recentMenu, &QMenu::aboutToShow, this, &MainWindow::fillRecentMenu);
@@ -841,6 +874,7 @@ void MainWindow::createMenus()
     QMenu* subtitles = m_fileMenu->addMenu(tr("S&ubtitles"));
     subtitles->addAction(cmd("file.loadSubtitles"));
     subtitles->addAction(cmd("file.saveSubtitles"));
+    subtitles->addAction(cmd("file.downloadSubtitles"));
     m_fileMenu->addSeparator();
     m_fileMenu->addAction(cmd("file.properties"));
     m_fileMenu->addSeparator();
@@ -853,6 +887,7 @@ void MainWindow::createMenus()
     m_viewMenu->addAction(cmd("view.statistics"));
     m_viewMenu->addAction(cmd("view.status"));
     m_viewMenu->addAction(cmd("view.subresync"));
+    m_viewMenu->addAction(cmd("view.edl"));
     m_viewMenu->addAction(cmd("view.playlist"));
     QMenu* presets = m_viewMenu->addMenu(tr("&Presets..."));
     presets->addAction(cmd("view.presetMinimal"));
@@ -928,6 +963,7 @@ void MainWindow::createMenus()
     volume->addAction(cmd("audio.normalize"));
     volume->addAction(cmd("audio.boostInc"));
     volume->addAction(cmd("audio.boostDec"));
+    volume->addAction(cmd("audio.customMapping"));
     m_shaderMenu = m_playMenu->addMenu(tr("S&haders"));
     connect(m_shaderMenu, &QMenu::aboutToShow, this, &MainWindow::updateShaderMenu);
     updateShaderMenu();
@@ -1169,9 +1205,19 @@ void MainWindow::openUrl(const QString& url, double startPosition)
         options.startPosition = m_settings.positions.value(url).toDouble();
     }
 
+    // Capture devices are opened through libavdevice.
+    QString source = url;
+    if (DeviceDialog::isDeviceUrl(url)) {
+        options.startPosition = 0.0;
+        if (!DeviceDialog::parseUrl(url, options.inputFormat, source, options.inputOptions)) {
+            showMessage(tr("Invalid device address"));
+            return;
+        }
+    }
+
     m_currentUrl = url;
     m_video->resetPanScan();
-    m_core->open(url, options);
+    m_core->open(source, options);
     m_core->setVolume(std::pow(m_settings.volume / 100.0, 2.0));
     m_core->setMuted(m_settings.muted);
     updateTitle();
@@ -1182,6 +1228,7 @@ void MainWindow::closeMedia()
     rememberPosition();
     m_core->close();
     m_currentUrl.clear();
+    m_edl->setMediaFile(QString());
     m_playlist->setCurrentIndex(-1);
     m_seekBar->setDuration(0.0);
     m_seekBar->setChapters({});
@@ -1374,7 +1421,9 @@ void MainWindow::onMediaOpened()
     }
     m_seekBar->setChapters(chapters);
 
-    if (m_settings.keepHistory) {
+    m_edl->setMediaFile(isUrl(m_currentUrl) ? QString() : toLocalPath(m_currentUrl));
+
+    if (m_settings.keepHistory && !DeviceDialog::isDeviceUrl(m_currentUrl)) {
         m_settings.recentFiles.removeAll(m_currentUrl);
         m_settings.recentFiles.prepend(m_currentUrl);
         while (m_settings.recentFiles.size() > 20) {
@@ -1912,11 +1961,17 @@ void MainWindow::updateUi()
     }
 
     if (m_subresyncDock->isVisible()) {
+        // The panel is only useful with every line of the track in it.
+        m_core->loadAllSubtitles();
         m_subresync->refresh();
+    }
+    if (open) {
+        m_edl->setPosition(m_core->position());
     }
 
     for (const char* id : { "file.close", "file.saveImage", "file.saveImageAuto", "file.loadSubtitles", "file.properties",
-                            "file.saveCopy", "file.saveThumbnails", "file.saveSubtitles", "navigate.goto", "favorites.add" }) {
+                            "file.saveCopy", "file.saveThumbnails", "file.saveSubtitles", "navigate.goto", "favorites.add",
+                            "file.downloadSubtitles", "edl.in", "edl.out", "edl.newClip", "edl.save" }) {
         command(QString::fromLatin1(id))->setEnabled(open);
     }
 }
@@ -2002,7 +2057,8 @@ void MainWindow::saveThumbnails()
 
     QApplication::setOverrideCursor(Qt::WaitCursor);
     QString error;
-    const QImage sheet = MediaUtils::makeThumbnails(m_currentUrl, 4, 4, 1024, &error);
+    const QImage sheet = MediaUtils::makeThumbnails(m_currentUrl, 4, 4, 1024, &error,
+    [this](const QImage& frame, QSize cellSize) { return m_video->processImage(frame, cellSize); });
     QApplication::restoreOverrideCursor();
     if (sheet.isNull()) {
         QMessageBox::warning(this, tr("Save Thumbnails"), error);
@@ -2106,14 +2162,53 @@ void MainWindow::applyEngineSettings()
     m_video->setLimitedOutput(m_settings.limitedOutput);
     m_core->setVideoFilters(m_settings.videoFilters);
     m_core->setAudioFilters(m_settings.audioFilters);
+    m_core->setChannelMapping(m_settings.channelMapping, m_settings.mappingLeft, m_settings.mappingRight);
 
     if (m_deinterlaceGroup) {
         m_deinterlaceGroup->actions().at(std::clamp(m_settings.deinterlace, 0, 2))->setChecked(true);
         m_resizerGroup->actions().at(std::clamp(m_settings.resizer, 0, 1))->setChecked(true);
         m_rangeGroup->actions().at(m_settings.limitedOutput ? 1 : 0)->setChecked(true);
         command(QStringLiteral("audio.normalize"))->setChecked(m_settings.normalize);
+        command(QStringLiteral("audio.customMapping"))->setChecked(m_settings.channelMapping);
     }
     setupWebServer();
+}
+
+void MainWindow::openDevice()
+{
+    DeviceDialog dialog(this);
+    if (dialog.exec() != QDialog::Accepted) {
+        return;
+    }
+    const QString url = dialog.url();
+    if (url.isEmpty()) {
+        return;
+    }
+    m_playlist->setItems({ url });
+    playIndex(0);
+}
+
+void MainWindow::downloadSubtitles()
+{
+    if (!m_core->isOpen()) {
+        return;
+    }
+    const QString media = isUrl(m_currentUrl) ? m_currentUrl : toLocalPath(m_currentUrl);
+    QStringList languages = Settings::splitLanguages(m_settings.subtitleLanguages);
+    if (languages.isEmpty()) {
+        languages << QLocale::system().name().left(2);
+    }
+    SubtitleDownloadDialog dialog(media, m_settings.subtitleApiKey, languages, this);
+    if (dialog.exec() != QDialog::Accepted || dialog.downloadedFile().isEmpty()) {
+        return;
+    }
+    if (m_core->loadSubtitleFile(dialog.downloadedFile())) {
+        m_settings.subtitlesEnabled = true;
+        osd(tr("Subtitles loaded"));
+        m_video->update();
+    } else {
+        showMessage(tr("Failed to load subtitles"));
+    }
 }
 
 // Hands the selected shaders to the renderer.

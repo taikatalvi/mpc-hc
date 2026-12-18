@@ -29,6 +29,7 @@
 #include <QDialogButtonBox>
 #include <QFontComboBox>
 #include <QFormLayout>
+#include <QGridLayout>
 #include <QHeaderView>
 #include <QKeySequenceEdit>
 #include <QLabel>
@@ -168,6 +169,34 @@ QWidget* OptionsDialog::createAudioPage()
     form->addRow(new QLabel(tr("Without this option the sound is downmixed to stereo.")));
     form->addRow(m_normalize);
     form->addRow(tr("Boost:"), m_boost);
+
+    // Custom downmix: which input channels go to which speaker
+    m_channelMapping = new QCheckBox(tr("Enable custom channel mapping"));
+    m_channelMapping->setChecked(m_settings.channelMapping);
+    auto* matrix = new QWidget;
+    auto* grid = new QGridLayout(matrix);
+    grid->setContentsMargins(20, 0, 0, 0);
+    grid->addWidget(new QLabel(tr("input channels:")), 0, 0);
+    grid->addWidget(new QLabel(tr("Left")), 1, 0);
+    grid->addWidget(new QLabel(tr("Right")), 2, 0);
+    static const char* const channels[8] = { "FL", "FR", "FC", "LFE", "BL", "BR", "SL", "SR" };
+    for (int column = 0; column < 8; column++) {
+        const QString name = QString::fromLatin1(channels[column]);
+        grid->addWidget(new QLabel(name), 0, column + 1, Qt::AlignHCenter);
+        for (int row = 0; row < 2; row++) {
+            auto* box = new QCheckBox;
+            box->setChecked((row == 0 ? m_settings.mappingLeft : m_settings.mappingRight).contains(name));
+            box->setAccessibleName(QStringLiteral("%1 > %2").arg(name, row == 0 ? QStringLiteral("L") : QStringLiteral("R")));
+            box->setProperty("channel", name);
+            m_mapping[row][column] = box;
+            grid->addWidget(box, row + 1, column + 1, Qt::AlignHCenter);
+        }
+    }
+    matrix->setEnabled(m_settings.channelMapping);
+    connect(m_channelMapping, &QCheckBox::toggled, matrix, &QWidget::setEnabled);
+    form->addRow(m_channelMapping);
+    form->addRow(matrix);
+    form->addRow(new QLabel(tr("The mapping replaces the standard downmix while the sound is played in stereo.")));
 
     QLabel* status = nullptr;
     m_audioFilters = createFilterEdit(m_settings.audioFilters, false, status);
@@ -309,6 +338,9 @@ QWidget* OptionsDialog::createSubtitlesPage()
     form->addRow(tr("Encoding of non-Unicode files:"), m_subtitleEncoding);
     form->addRow(tr("Text size:"), m_subtitleScale);
     form->addRow(tr("Vertical position:"), m_subtitlePosition);
+    m_subtitleApiKey = new QLineEdit(m_settings.subtitleApiKey);
+    m_subtitleApiKey->setMinimumWidth(300);
+    form->addRow(tr("OpenSubtitles.com API key:"), m_subtitleApiKey);
 
     // Default style for formats without styling (SRT, WebVTT, ...)
     m_customStyle = new QCheckBox(tr("Use this style for plain text subtitles (applies to newly opened files):"));
@@ -422,6 +454,18 @@ Settings OptionsDialog::settings() const
 
     s.language = m_language->currentData().toString();
     s.multichannel = m_multichannel->isChecked();
+    s.channelMapping = m_channelMapping->isChecked();
+    s.mappingLeft.clear();
+    s.mappingRight.clear();
+    for (int column = 0; column < 8; column++) {
+        if (m_mapping[0][column]->isChecked()) {
+            s.mappingLeft << m_mapping[0][column]->property("channel").toString();
+        }
+        if (m_mapping[1][column]->isChecked()) {
+            s.mappingRight << m_mapping[1][column]->property("channel").toString();
+        }
+    }
+    s.subtitleApiKey = m_subtitleApiKey->text().trimmed();
     s.normalize = m_normalize->isChecked();
     s.boost = m_boost->value();
     s.deinterlace = m_deinterlace->currentIndex();

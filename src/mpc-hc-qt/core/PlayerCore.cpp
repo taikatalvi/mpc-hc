@@ -34,6 +34,7 @@
 #include <mutex>
 
 extern "C" {
+#include <libavdevice/avdevice.h>
 #include <libavfilter/avfilter.h>
 #include <libavfilter/buffersink.h>
 #include <libavfilter/buffersrc.h>
@@ -174,7 +175,10 @@ namespace
     void installLogCallback()
     {
         static std::once_flag once;
-        std::call_once(once, [] { av_log_set_callback(logCallback); });
+        std::call_once(once, [] {
+            av_log_set_callback(logCallback);
+            avdevice_register_all();
+        });
     }
 
     QString lastLogError()
@@ -271,6 +275,11 @@ void PlayerCore::close()
         wakeDemuxer();
         m_demuxThread.join();
     }
+    if (m_scanThread.joinable()) {
+        m_scanAbort.store(true);
+        m_scanThread.join();
+    }
+    m_scanStarted = false;
     m_audio.stop();
     m_subtitles.reset();
     m_videoFrames.flush();
@@ -442,6 +451,101 @@ void PlayerCore::setSpeed(double speed)
     if (!m_hasAudio || m_audioDoneSerial.load() == m_serial.load()) {
         m_clock.setSpeed(speed);
     }
+}
+
+void PlayerCore::setChannelMapping(bool enabled, const QStringList& left, const QStringList& right)
+{
+    {
+        std::lock_guard<std::mutex> lock(m_filterMutex);
+        if (m_mappingEnabled == enabled && m_mappingLeft == left && m_mappingRight == right) {
+            return;
+        }
+        m_mappingEnabled = enabled;
+        m_mappingLeft = left;
+        m_mappingRight = right;
+    }
+    m_audioFilterGeneration++;
+}
+
+// A second demuxer runs over the file and feeds the text subtitle packets
+// to the tracks; lines that playback has already delivered are recognized
+// by the subtitle storage and skipped.
+void PlayerCore::loadAllSubtitles()
+{
+    if (!isOpen() || !m_isLocalFile || !m_hasTextSubtitles || m_scanStarted) {
+        return;
+    }
+    QMap<int, int> tracks; // stream index -> subtitle track
+    for (const auto& entry : m_subtitleStreams) {
+        if (entry.second.isText) {
+            tracks.insert(entry.first, entry.second.track);
+        }
+    }
+    if (tracks.isEmpty()) {
+        return;
+    }
+    m_scanStarted = true;
+    m_scanAbort.store(false);
+    const QByteArray url = m_url.toUtf8();
+    m_scanThread = std::thread([this, url, tracks] {
+        AVFormatContext* fmt = avformat_alloc_context();
+        fmt->interrupt_callback.callback = [](void* opaque) -> int {
+            return static_cast<PlayerCore*>(opaque)->m_scanAbort.load() ? 1 : 0;
+        };
+        fmt->interrupt_callback.opaque = this;
+        AVDictionary* formatOptions = nullptr;
+        av_dict_set(&formatOptions, "safe", "0", 0);
+        const int opened = avformat_open_input(&fmt, url.constData(), nullptr, &formatOptions);
+        av_dict_free(&formatOptions);
+        if (opened < 0) {
+            return;
+        }
+        std::map<int, AVCodecContext*> decoders;
+        if (avformat_find_stream_info(fmt, nullptr) >= 0) {
+            for (unsigned i = 0; i < fmt->nb_streams; i++) {
+                AVStream* stream = fmt->streams[i];
+                stream->discard = AVDISCARD_ALL;
+                if (!tracks.contains(int(i)) || stream->codecpar->codec_type != AVMEDIA_TYPE_SUBTITLE) {
+                    continue;
+                }
+                const AVCodec* codec = avcodec_find_decoder(stream->codecpar->codec_id);
+                AVCodecContext* ctx = codec ? avcodec_alloc_context3(codec) : nullptr;
+                if (!ctx) {
+                    continue;
+                }
+                ctx->pkt_timebase = stream->time_base;
+                if (avcodec_parameters_to_context(ctx, stream->codecpar) < 0 || avcodec_open2(ctx, codec, nullptr) < 0) {
+                    avcodec_free_context(&ctx);
+                    continue;
+                }
+                stream->discard = AVDISCARD_DEFAULT;
+                decoders[int(i)] = ctx;
+            }
+        }
+        AVPacket* pkt = av_packet_alloc();
+        while (!decoders.empty() && !m_scanAbort.load() && av_read_frame(fmt, pkt) >= 0) {
+            const auto it = decoders.find(pkt->stream_index);
+            if (it != decoders.end()) {
+                AVStream* stream = fmt->streams[pkt->stream_index];
+                AVSubtitle subtitle;
+                int got = 0;
+                if (avcodec_decode_subtitle2(it->second, &subtitle, &got, pkt) >= 0 && got) {
+                    const qint64 ptsMs = subtitle.pts != AV_NOPTS_VALUE
+                                         ? subtitle.pts / 1000
+                                         : av_rescale_q(pkt->pts, stream->time_base, { 1, 1000 });
+                    const qint64 durationMs = av_rescale_q(pkt->duration, stream->time_base, { 1, 1000 });
+                    m_subtitles.process(tracks.value(pkt->stream_index), subtitle, ptsMs, durationMs);
+                    avsubtitle_free(&subtitle);
+                }
+            }
+            av_packet_unref(pkt);
+        }
+        av_packet_free(&pkt);
+        for (auto& entry : decoders) {
+            avcodec_free_context(&entry.second);
+        }
+        avformat_close_input(&fmt);
+    });
 }
 
 void PlayerCore::setVideoFilters(const QString& chain)
@@ -893,13 +997,32 @@ bool PlayerCore::openInput(const QString& url, const OpenOptions& options, QStri
     // absolute paths; other demuxers ignore the option.
     AVDictionary* formatOptions = nullptr;
     av_dict_set(&formatOptions, "safe", "0", 0);
-    int ret = avformat_open_input(&m_fmt, url.toUtf8().constData(), nullptr, &formatOptions);
+    const AVInputFormat* inputFormat = nullptr;
+    if (!options.inputFormat.isEmpty()) {
+        inputFormat = av_find_input_format(options.inputFormat.constData());
+        if (!inputFormat) {
+            avformat_free_context(m_fmt);
+            m_fmt = nullptr;
+            error = tr("This build of FFmpeg has no \"%1\" input device.").arg(QString::fromLatin1(options.inputFormat));
+            return false;
+        }
+        for (auto it = options.inputOptions.begin(); it != options.inputOptions.end(); ++it) {
+            av_dict_set(&formatOptions, it.key().toUtf8().constData(), it.value().toUtf8().constData(), 0);
+        }
+    }
+    t_lastLogError.clear();
+    int ret = avformat_open_input(&m_fmt, url.toUtf8().constData(), inputFormat, &formatOptions);
     av_dict_free(&formatOptions);
     if (ret < 0) {
         m_fmt = nullptr;
         error = errorString(ret);
+        // Devices explain what is wrong (unsupported mode, ...) in the log.
+        if (inputFormat && !t_lastLogError.isEmpty()) {
+            error += QStringLiteral("\n") + QString::fromUtf8(t_lastLogError);
+        }
         return false;
     }
+    m_openOptions = options;
     ret = avformat_find_stream_info(m_fmt, nullptr);
     if (ret < 0) {
         error = errorString(ret);
@@ -914,7 +1037,8 @@ bool PlayerCore::openInput(const QString& url, const OpenOptions& options, QStri
 
     {
         const QUrl parsed(url);
-        m_isLocalFile = QFileInfo::exists(parsed.isLocalFile() ? parsed.toLocalFile() : url);
+        m_isLocalFile = options.inputFormat.isEmpty()
+                        && QFileInfo::exists(parsed.isLocalFile() ? parsed.toLocalFile() : url);
     }
     m_hasTextSubtitles = false;
     m_serial.store(1);
@@ -1786,6 +1910,33 @@ bool PlayerCore::configureAudioFilter(const AVFrame* frame, const AudioOutput::F
     {
         std::lock_guard<std::mutex> lock(m_filterMutex);
         userChain = m_audioFilters;
+        // Custom downmix: a "pan" filter over the channels this stream has.
+        if (m_mappingEnabled && format.channels == 2 && frame->ch_layout.order == AV_CHANNEL_ORDER_NATIVE) {
+            QStringList sides[2];
+            QString first;
+            for (int i = 0; i < frame->ch_layout.nb_channels; i++) {
+                char name[16] = {};
+                av_channel_name(name, sizeof(name), av_channel_layout_channel_from_index(&frame->ch_layout, unsigned(i)));
+                const QString channel = QString::fromLatin1(name);
+                if (first.isEmpty()) {
+                    first = channel;
+                }
+                if (m_mappingLeft.contains(channel)) {
+                    sides[0] << channel;
+                }
+                if (m_mappingRight.contains(channel)) {
+                    sides[1] << channel;
+                }
+            }
+            // "pan" does not accept named and numbered channels together.
+            const auto side = [&sides, &first](int index) {
+                const QString output = index == 0 ? QStringLiteral("FL") : QStringLiteral("FR");
+                return sides[index].isEmpty() ? QStringLiteral("%1=0*%2").arg(output, first)
+                       : QStringLiteral("%1<%2").arg(output, sides[index].join(QLatin1Char('+')));
+            };
+            const QString pan = QStringLiteral("pan=stereo|%1|%2").arg(side(0), side(1));
+            userChain = userChain.isEmpty() ? pan : pan + QLatin1Char(',') + userChain;
+        }
     }
     if (!userChain.isEmpty()) {
         if (buildAudioFilter(frame, format, speed, userChain)) {

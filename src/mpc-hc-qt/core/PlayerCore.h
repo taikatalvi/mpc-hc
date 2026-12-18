@@ -96,6 +96,10 @@ public:
         QStringList subtitleLanguages; // preferred, in order
         QByteArray subtitleEncoding;   // fallback for non UTF-8 files
         QByteArray subtitleStyle;      // ASS header for plain text subtitles
+        // Capture devices: name of the libavdevice input ("avfoundation",
+        // "v4l2", "lavfi", ...) and its options. Empty: probe the URL.
+        QByteArray inputFormat;
+        QMap<QString, QString> inputOptions;
     };
 
     explicit PlayerCore(QObject* parent = nullptr);
@@ -135,6 +139,13 @@ public:
     // path, e.g. "hqdn3d,unsharp" or "equalizer=f=100:g=4". Empty: none.
     void setVideoFilters(const QString& chain);
     void setAudioFilters(const QString& chain);
+    // Custom downmix to stereo: the input channels ("FL", "FC", "LFE", ...)
+    // that are mixed into the left and into the right speaker. Only used
+    // while the output device is opened in stereo.
+    void setChannelMapping(bool enabled, const QStringList& left, const QStringList& right);
+    // Reads every line of the embedded text subtitles in the background
+    // (local files only); normally they arrive as playback gets to them.
+    void loadAllSubtitles();
     // Tries to build the chain; returns the error text, empty if it is valid.
     static QString checkFilters(const QString& chain, bool video);
     double subtitleDelay() const { return m_subtitleDelay; }
@@ -310,7 +321,14 @@ private:
     std::atomic<double> m_audioBoost { 1.0 };
     std::atomic<int> m_audioFilterGeneration { 0 };
     std::atomic<int> m_deinterlace { 1 };
-    std::mutex m_filterMutex; // guards the two chains below
+    std::mutex m_filterMutex; // guards the chains and the mapping below
+    bool m_mappingEnabled = false;
+    QStringList m_mappingLeft;
+    QStringList m_mappingRight;
+    OpenOptions m_openOptions;
+    std::thread m_scanThread;
+    std::atomic<bool> m_scanAbort { false };
+    bool m_scanStarted = false;
     QString m_videoFilters;
     QString m_audioFilters;
     std::atomic<int> m_videoFilterGeneration { 0 };

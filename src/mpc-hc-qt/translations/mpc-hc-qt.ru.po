@@ -1,0 +1,423 @@
+# Russian translation of the strings that only exist in the Qt version of MPC-HC.
+# The strings shared with the Windows version come from src/mpc-hc/mpcresources/PO.
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No title sets were found in the VIDEO_TS folder."
+msgstr "В папке VIDEO_TS не найдено ни одного набора титров."
+
+msgid "No streams were found in the BDMV folder."
+msgstr "В папке BDMV не найдено ни одного потока."
+
+msgid "The folder contains neither a VIDEO_TS nor a BDMV directory."
+msgstr "В папке нет ни каталога VIDEO_TS, ни каталога BDMV."
+
+msgid "The file could not be opened."
+msgstr "Не удалось открыть файл."
+
+msgid "File Name: %1"
+msgstr "Имя файла: %1"
+
+msgid "File Size: %1"
+msgstr "Размер файла: %1"
+
+msgid "Resolution: %1x%2"
+msgstr "Разрешение: %1x%2"
+
+msgid "Duration: %1"
+msgstr "Длительность: %1"
+
+msgid "The file has no video stream to take thumbnails from."
+msgstr "В файле нет видеопотока, из которого можно сделать миниатюры."
+
+msgid "This build of FFmpeg has no \"%1\" input device."
+msgstr "В этой сборке FFmpeg нет устройства ввода «%1»."
+
+msgid "The file contains no playable audio or video streams."
+msgstr "В файле нет воспроизводимых аудио- или видеопотоков."
+
+msgid "Chapter %1"
+msgstr "Глава %1"
+
+msgid "Video filters: %1"
+msgstr "Видеофильтры: %1"
+
+msgid "Audio filters: %1"
+msgstr "Аудиофильтры: %1"
+
+msgid "Video and audio devices cannot be opened together: the audio device is used when no video device is selected."
+msgstr "Видео- и аудиоустройство нельзя открыть одновременно: аудиоустройство используется, когда видеоустройство не выбрано."
+
+msgid "FFmpeg input device:"
+msgstr "Устройство ввода FFmpeg:"
+
+msgid "In"
+msgstr "Начало"
+
+msgid "Out"
+msgstr "Конец"
+
+msgid "Set In"
+msgstr "Задать начало"
+
+msgid "Set Out"
+msgstr "Задать конец"
+
+msgid "New Clip"
+msgstr "Новый клип"
+
+msgid "The edit list could not be saved."
+msgstr "Не удалось сохранить список монтажа."
+
+msgid "Edit list saved: %1"
+msgstr "Список монтажа сохранён: %1"
+
+msgid "Media files (%1);;Playlists (*.m3u *.m3u8 *.mpcpl);;All files (*)"
+msgstr "Медиафайлы (%1);;Плейлисты (*.m3u *.m3u8 *.mpcpl);;Все файлы (*)"
+
+msgid "Add Files"
+msgstr "Добавить файлы"
+
+msgid "&Open File/URL..."
+msgstr "&Открыть файл/URL..."
+
+msgid "Full Screen (secondary)"
+msgstr "Полный экран (дополнительно)"
+
+msgid "Rotate Clockwise"
+msgstr "Повернуть по часовой стрелке"
+
+msgid "Rotate Counterclockwise"
+msgstr "Повернуть против часовой стрелки"
+
+msgid "Off"
+msgstr "Выкл."
+
+msgid "Bicubic"
+msgstr "Бикубический"
+
+msgid "Toggle Pre-Resize Shaders"
+msgstr "Вкл./выкл. шейдеры до масштабирования"
+
+msgid "Toggle Post-Resize Shaders"
+msgstr "Вкл./выкл. шейдеры после масштабирования"
+
+msgid "Normalize: On"
+msgstr "Нормализация: вкл."
+
+msgid "Normalize: Off"
+msgstr "Нормализация: выкл."
+
+msgid "Frame Step Back"
+msgstr "Кадр назад"
+
+msgid "Previous Audio Track"
+msgstr "Предыдущая звуковая дорожка"
+
+msgid "Previous Subtitle Track"
+msgstr "Предыдущая дорожка субтитров"
+
+msgid "Subtitles On/Off"
+msgstr "Вкл./выкл. субтитры"
+
+msgid "Go to Previous Subtitle"
+msgstr "К предыдущему субтитру"
+
+msgid "Go to Next Subtitle"
+msgstr "К следующему субтитру"
+
+msgid "Added to favorites"
+msgstr "Добавлено в избранное"
+
+msgid "Deinterlacing"
+msgstr "Деинтерлейсинг"
+
+msgid "Color"
+msgstr "Цвет"
+
+msgid "(empty)"
+msgstr "(пусто)"
+
+msgid "(none)"
+msgstr "(нет)"
+
+msgid "&No subtitles"
+msgstr "&Без субтитров"
+
+msgid "Subtitles loaded"
+msgstr "Субтитры загружены"
+
+msgid "Failed to load subtitles"
+msgstr "Не удалось загрузить субтитры"
+
+msgid "Invalid device address"
+msgstr "Неверный адрес устройства"
+
+msgid "Subtitle files (%1);;All files (*)"
+msgstr "Файлы субтитров (%1);;Все файлы (*)"
+
+msgid "The subtitle file could not be loaded."
+msgstr "Не удалось загрузить файл субтитров."
+
+msgid "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+msgstr "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+
+msgid "Image saved: %1"
+msgstr "Изображение сохранено: %1"
+
+msgid "Failed to save the image"
+msgstr "Не удалось сохранить изображение"
+
+msgid "Failed to open %1: %2"
+msgstr "Не удалось открыть %1: %2"
+
+msgid "Failed to open the file.\n\n%1\n\n%2"
+msgstr "Не удалось открыть файл.\n\n%1\n\n%2"
+
+msgid "The system action could not be started"
+msgstr "Не удалось выполнить системное действие"
+
+msgid "Time (hh:mm:ss.ms):"
+msgstr "Время (чч:мм:сс.мс):"
+
+msgid "Speed: %1x"
+msgstr "Скорость: %1x"
+
+msgid "Volume: %1%"
+msgstr "Громкость: %1%"
+
+msgid "Audio delay: %1 ms"
+msgstr "Задержка звука: %1 мс"
+
+msgid "Subtitle delay: %1 ms"
+msgstr "Задержка субтитров: %1 мс"
+
+msgid "Audio: %1"
+msgstr "Звук: %1"
+
+msgid "Subtitles: off"
+msgstr "Субтитры: выкл."
+
+msgid "Subtitles: %1"
+msgstr "Субтитры: %1"
+
+msgid "Subtitles: on"
+msgstr "Субтитры: вкл."
+
+msgid "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema for macOS and Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>This program is free software licensed under the GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+msgstr "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema для macOS и Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>Это свободная программа, распространяемая по лицензии GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+
+msgid "About MPC-HC"
+msgstr "О программе MPC-HC"
+
+msgid "Only local files can be copied"
+msgstr "Копировать можно только локальные файлы"
+
+msgid "Copy saved: %1"
+msgstr "Копия сохранена: %1"
+
+msgid "Failed to save the copy"
+msgstr "Не удалось сохранить копию"
+
+msgid "JPEG (*.jpg);;PNG (*.png)"
+msgstr "JPEG (*.jpg);;PNG (*.png)"
+
+msgid "Thumbnails saved: %1"
+msgstr "Миниатюры сохранены: %1"
+
+msgid "Only text subtitles can be saved"
+msgstr "Сохранить можно только текстовые субтитры"
+
+msgid "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+msgstr "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+
+msgid "Subtitles saved: %1"
+msgstr "Субтитры сохранены: %1"
+
+msgid "Failed to save the subtitles"
+msgstr "Не удалось сохранить субтитры"
+
+msgid "Post-resize shaders"
+msgstr "Шейдеры после масштабирования"
+
+msgid "Pre-resize shaders"
+msgstr "Шейдеры до масштабирования"
+
+msgid "On"
+msgstr "Вкл."
+
+msgid "Shader preset: %1"
+msgstr "Пресет шейдеров: %1"
+
+msgid "Volume boost: %1%"
+msgstr "Усиление громкости: %1%"
+
+msgid "Album"
+msgstr "Альбом"
+
+msgid "Date"
+msgstr "Дата"
+
+msgid "Web interface: port %1 is not available"
+msgstr "Веб-интерфейс: порт %1 недоступен"
+
+msgid "Web Interface"
+msgstr "Веб-интерфейс"
+
+msgid "Keys"
+msgstr "Клавиши"
+
+msgid "Show OSD"
+msgstr "Показывать OSD"
+
+msgid "The language changes after the player is restarted."
+msgstr "Язык изменится после перезапуска плеера."
+
+msgid "Use hardware video decoding when available"
+msgstr "Использовать аппаратное декодирование видео, если оно доступно"
+
+msgid "e.g. eng jpn"
+msgstr "например, eng jpn"
+
+msgid "Auto (x2)"
+msgstr "Авто (x2)"
+
+msgid "Preferred audio languages:"
+msgstr "Предпочитаемые языки звука:"
+
+msgid "Small jump:"
+msgstr "Малый переход:"
+
+msgid "Medium jump:"
+msgstr "Средний переход:"
+
+msgid "Large jump:"
+msgstr "Большой переход:"
+
+msgid "Use the speaker layout of the output device (5.1 / 7.1)"
+msgstr "Использовать раскладку колонок устройства вывода (5.1 / 7.1)"
+
+msgid "Without this option the sound is downmixed to stereo."
+msgstr "Без этой опции звук сводится в стерео."
+
+msgid "The mapping replaces the standard downmix while the sound is played in stereo."
+msgstr "Раскладка заменяет стандартное сведение, пока звук воспроизводится в стерео."
+
+msgid "Deinterlacing:"
+msgstr "Деинтерлейсинг:"
+
+msgid "FFmpeg video filter chain (libavfilter syntax), applied to the decoded frames. Empty: none."
+msgstr "Цепочка видеофильтров FFmpeg (синтаксис libavfilter), применяется к декодированным кадрам. Пусто — без фильтров."
+
+msgid "FFmpeg audio filter chain (libavfilter syntax), applied before normalization and boost. Empty: none."
+msgstr "Цепочка аудиофильтров FFmpeg (синтаксис libavfilter), применяется до нормализации и усиления. Пусто — без фильтров."
+
+msgid "The filter chain is valid."
+msgstr "Цепочка фильтров корректна."
+
+msgid "Error: %1"
+msgstr "Ошибка: %1"
+
+msgid "The player can then be controlled from a browser at http://localhost:PORT/. Anyone who can reach the port can control playback, so only allow other computers on a network you trust."
+msgstr "После этого плеером можно управлять из браузера по адресу http://localhost:PORT/. Управлять воспроизведением сможет любой, кому доступен порт, поэтому разрешайте доступ с других компьютеров только в сети, которой доверяете."
+
+msgid "Auto-load subtitle files next to the video"
+msgstr "Автоматически загружать файлы субтитров рядом с видео"
+
+msgid "e.g. eng rus"
+msgstr "например, eng rus"
+
+msgid "Preferred subtitle languages:"
+msgstr "Предпочитаемые языки субтитров:"
+
+msgid "Encoding of non-Unicode files:"
+msgstr "Кодировка файлов не в Юникоде:"
+
+msgid "Text size:"
+msgstr "Размер текста:"
+
+msgid "Vertical position:"
+msgstr "Положение по вертикали:"
+
+msgid "OpenSubtitles.com API key:"
+msgstr "API-ключ OpenSubtitles.com:"
+
+msgid "Use this style for plain text subtitles (applies to newly opened files):"
+msgstr "Использовать этот стиль для субтитров без оформления (для вновь открытых файлов):"
+
+msgid "Bold"
+msgstr "Полужирный"
+
+msgid "Text color:"
+msgstr "Цвет текста:"
+
+msgid "Outline color:"
+msgstr "Цвет обводки:"
+
+msgid "Outline width (x0.1):"
+msgstr "Толщина обводки (x0,1):"
+
+msgid "Shadow depth (x0.1):"
+msgstr "Глубина тени (x0,1):"
+
+msgid "Reset All to Defaults"
+msgstr "Сбросить всё по умолчанию"
+
+msgid "&Add Files..."
+msgstr "&Добавить файлы..."
+
+msgid "&Open Playlist..."
+msgstr "&Открыть плейлист..."
+
+msgid "Open Playlist"
+msgstr "Открыть плейлист"
+
+msgid "Playlists (*.m3u *.m3u8 *.mpcpl)"
+msgstr "Плейлисты (*.m3u *.m3u8 *.mpcpl)"
+
+msgid "Save Playlist"
+msgstr "Сохранить плейлист"
+
+msgid "M3U playlist (*.m3u8 *.m3u)"
+msgstr "Плейлист M3U (*.m3u8 *.m3u)"
+
+msgid "Open Shader Folder"
+msgstr "Открыть папку шейдеров"
+
+msgid "Double-click a shader to add it to the pre-resize list. Own shaders are GLSL files (*.glsl) in the shader folder."
+msgstr "Дважды щёлкните шейдер, чтобы добавить его в список «до масштабирования». Свои шейдеры — это файлы GLSL (*.glsl) в папке шейдеров."
+
+msgid "Move the following lines too"
+msgstr "Сдвигать и последующие строки"
+
+msgid "Search"
+msgstr "Найти"
+
+msgid "Match"
+msgstr "Совпадение"
+
+msgid "Enter your OpenSubtitles.com API key in Options > Subtitles first."
+msgstr "Сначала введите API-ключ OpenSubtitles.com в разделе «Настройки > Субтитры»."
+
+msgid "Searching..."
+msgstr "Поиск..."
+
+msgid "Exact"
+msgstr "Точное"
+
+msgid "%n subtitle(s) found"
+msgstr "Найдено субтитров: %n"
+
+msgid "Downloading..."
+msgstr "Загрузка..."
+
+msgid "the service returned no download link"
+msgstr "сервис не вернул ссылку для загрузки"
+
+msgid "The subtitle file could not be saved."
+msgstr "Не удалось сохранить файл субтитров."
+

@@ -82,6 +82,9 @@ private:
     QComboBox* m_resizer = nullptr;
     QLineEdit* m_videoFilters = nullptr;
     QLineEdit* m_audioFilters = nullptr;
+    QCheckBox* m_channelMapping = nullptr;
+    QCheckBox* m_mapping[2][8] = {};
+    QLineEdit* m_subtitleApiKey = nullptr;
     QComboBox* m_outputRange = nullptr;
     QSlider* m_brightness = nullptr;
     QSlider* m_contrast = nullptr;
