@@ -40,8 +40,8 @@ pkg_check_modules(FFMPEG REQUIRED IMPORTED_TARGET
     libswscale>=7.5)
 pkg_check_modules(LIBASS REQUIRED IMPORTED_TARGET libass>=0.14)
 
-set(MPC_SOURCES
-    main.cpp
+# Everything except main() is a library, so that the tests can link it too.
+set(MPC_CORE_SOURCES
     core/AudioOutput.cpp
     core/AudioOutput.h
     core/Clock.h
@@ -65,28 +65,66 @@ set(MPC_SOURCES
     ui/OptionsDialog.cpp
     ui/OptionsDialog.h
     ui/PlaylistWidget.cpp
+    ui/PlaylistWidget.h
     ui/PoTranslator.cpp
     ui/PoTranslator.h
-    ui/PlaylistWidget.h
     ui/SeekBar.cpp
     ui/SeekBar.h
     ui/Settings.h
     ui/ShaderDialog.cpp
     ui/ShaderDialog.h
     ui/SubresyncWidget.cpp
+    ui/SubresyncWidget.h
     ui/SubtitleDownloadDialog.cpp
     ui/SubtitleDownloadDialog.h
-    ui/SubresyncWidget.h
     ui/VideoWidget.cpp
     ui/VideoWidget.h
     ui/WebServer.cpp
-    ui/WebServer.h
-    resources.qrc)
+    ui/WebServer.h)
+
+qt_add_library(mpc-hc-core STATIC ${MPC_CORE_SOURCES})
+target_include_directories(mpc-hc-core PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}")
+target_compile_definitions(mpc-hc-core PUBLIC
+    MPC_VERSION_STRING="${PROJECT_VERSION}"
+    __STDC_CONSTANT_MACROS)
+target_link_libraries(mpc-hc-core PUBLIC
+    Qt6::Core Qt6::Gui Qt6::Widgets Qt6::OpenGL Qt6::OpenGLWidgets Qt6::Multimedia Qt6::Network Qt6::Svg
+    PkgConfig::FFMPEG PkgConfig::LIBASS)
+if(APPLE)
+    target_link_libraries(mpc-hc-core PUBLIC "-framework IOKit" "-framework CoreFoundation")
+    # OpenGL is deprecated on macOS but still the common denominator with Linux.
+    target_compile_definitions(mpc-hc-core PUBLIC GL_SILENCE_DEPRECATION)
+endif()
+if(TARGET Qt6::DBus AND UNIX AND NOT APPLE)
+    target_link_libraries(mpc-hc-core PUBLIC Qt6::DBus)
+    target_compile_definitions(mpc-hc-core PUBLIC MPC_HAVE_DBUS)
+endif()
+if(CMAKE_CXX_COMPILER_ID MATCHES "Clang|GNU")
+    target_compile_options(mpc-hc-core PRIVATE -Wall -Wextra)
+endif()
+
+# The translations of the Windows version are reused as they are: the gettext
+# catalogs are embedded and read at run time (see ui/PoTranslator). The
+# strings that only exist in this version are translated in translations/.
+set(MPC_PO_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../mpc-hc/mpcresources/PO")
+file(GLOB MPC_PO_FILES CONFIGURE_DEPENDS
+    "${MPC_PO_DIR}/mpc-hc.*.menus.po"
+    "${MPC_PO_DIR}/mpc-hc.*.dialogs.po"
+    "${MPC_PO_DIR}/mpc-hc.*.strings.po")
+file(GLOB MPC_QT_PO_FILES CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/translations/*.po")
+
+# Embeds the artwork, the shaders and the translations into an executable.
+function(mpc_add_resources target)
+    target_sources(${target} PRIVATE "${PROJECT_SOURCE_DIR}/resources.qrc")
+    qt_add_resources(${target} "translations" PREFIX "/po" BASE "${MPC_PO_DIR}" FILES ${MPC_PO_FILES})
+    qt_add_resources(${target} "translations_qt" PREFIX "/po-qt" BASE "${PROJECT_SOURCE_DIR}/translations"
+        FILES ${MPC_QT_PO_FILES})
+endfunction()
 
 if(APPLE)
     set(MPC_ICON "${CMAKE_CURRENT_SOURCE_DIR}/packaging/mpc-hc.icns")
     set_source_files_properties("${MPC_ICON}" PROPERTIES MACOSX_PACKAGE_LOCATION Resources)
-    qt_add_executable(mpc-hc MACOSX_BUNDLE ${MPC_SOURCES} "${MPC_ICON}")
+    qt_add_executable(mpc-hc MACOSX_BUNDLE main.cpp "${MPC_ICON}")
     set_target_properties(mpc-hc PROPERTIES
         OUTPUT_NAME "MPC-HC"
         MACOSX_BUNDLE_INFO_PLIST "${CMAKE_CURRENT_SOURCE_DIR}/packaging/Info.plist.in"
@@ -95,41 +133,28 @@ if(APPLE)
         MACOSX_BUNDLE_BUNDLE_VERSION "${PROJECT_VERSION}"
         MACOSX_BUNDLE_SHORT_VERSION_STRING "${PROJECT_VERSION}"
         MACOSX_BUNDLE_ICON_FILE "mpc-hc.icns")
-    target_link_libraries(mpc-hc PRIVATE "-framework IOKit" "-framework CoreFoundation")
-    # OpenGL is deprecated on macOS but still the common denominator with Linux.
-    target_compile_definitions(mpc-hc PRIVATE GL_SILENCE_DEPRECATION)
 else()
-    qt_add_executable(mpc-hc ${MPC_SOURCES})
+    qt_add_executable(mpc-hc main.cpp)
 endif()
-
-target_compile_definitions(mpc-hc PRIVATE
-    MPC_VERSION_STRING="${PROJECT_VERSION}"
-    __STDC_CONSTANT_MACROS)
-
-target_link_libraries(mpc-hc PRIVATE
-    Qt6::Core Qt6::Gui Qt6::Widgets Qt6::OpenGL Qt6::OpenGLWidgets Qt6::Multimedia Qt6::Network Qt6::Svg
-    PkgConfig::FFMPEG PkgConfig::LIBASS)
-
-# The translations of the Windows version are reused as they are: the gettext
-# catalogs are embedded and read at run time (see ui/PoTranslator).
-set(MPC_PO_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../mpc-hc/mpcresources/PO")
-file(GLOB MPC_PO_FILES CONFIGURE_DEPENDS
-    "${MPC_PO_DIR}/mpc-hc.*.menus.po"
-    "${MPC_PO_DIR}/mpc-hc.*.dialogs.po"
-    "${MPC_PO_DIR}/mpc-hc.*.strings.po")
-qt_add_resources(mpc-hc "translations" PREFIX "/po" BASE "${MPC_PO_DIR}" FILES ${MPC_PO_FILES})
-# Translations of the strings that only exist in this version
-file(GLOB MPC_QT_PO_FILES CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/translations/*.po")
-qt_add_resources(mpc-hc "translations_qt" PREFIX "/po-qt" BASE "${CMAKE_CURRENT_SOURCE_DIR}/translations"
-    FILES ${MPC_QT_PO_FILES})
-
-if(TARGET Qt6::DBus AND UNIX AND NOT APPLE)
-    target_link_libraries(mpc-hc PRIVATE Qt6::DBus)
-    target_compile_definitions(mpc-hc PRIVATE MPC_HAVE_DBUS)
-endif()
-
+target_link_libraries(mpc-hc PRIVATE mpc-hc-core)
+mpc_add_resources(mpc-hc)
 if(CMAKE_CXX_COMPILER_ID MATCHES "Clang|GNU")
     target_compile_options(mpc-hc PRIVATE -Wall -Wextra)
+endif()
+
+# Tests: "ctest --test-dir <build directory>"
+option(MPC_BUILD_TESTS "Build the unit tests" ON)
+if(MPC_BUILD_TESTS)
+    find_package(Qt6 6.4 QUIET COMPONENTS Test)
+    if(TARGET Qt6::Test)
+        enable_testing()
+        qt_add_executable(mpc-hc-tests tests/tst_player.cpp)
+        target_link_libraries(mpc-hc-tests PRIVATE mpc-hc-core Qt6::Test)
+        mpc_add_resources(mpc-hc-tests)
+        add_test(NAME mpc-hc-tests COMMAND mpc-hc-tests)
+    else()
+        message(STATUS "Qt Test not found: the unit tests are not built")
+    endif()
 endif()
 
 include(GNUInstallDirs)
@@ -139,4 +164,27 @@ else()
     install(TARGETS mpc-hc RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
     install(FILES packaging/mpc-hc.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
     install(FILES res/mpc-hc.png DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/hicolor/256x256/apps)
+endif()
+
+# Packages: "cpack -G DEB" (or RPM, TGZ) in the build directory on Linux.
+# On macOS use packaging/make-macos-app.sh instead.
+if(UNIX AND NOT APPLE)
+    install(FILES packaging/org.mpc_hc.mpc-hc.metainfo.xml DESTINATION ${CMAKE_INSTALL_DATADIR}/metainfo)
+    set(CPACK_PACKAGE_NAME "mpc-hc")
+    set(CPACK_PACKAGE_VERSION "${PROJECT_VERSION}")
+    set(CPACK_PACKAGE_VENDOR "MPC-HC Team")
+    set(CPACK_PACKAGE_CONTACT "MPC-HC Team <https://mpc-hc.org/>")
+    set(CPACK_PACKAGE_DESCRIPTION_SUMMARY "Media Player Classic - Home Cinema")
+    set(CPACK_PACKAGE_DESCRIPTION "Lightweight media player built on Qt and FFmpeg: hardware decoding, subtitles (libass), pixel shaders, playlists and a web interface.")
+    set(CPACK_PACKAGE_HOMEPAGE_URL "https://mpc-hc.org/")
+    set(CPACK_RESOURCE_FILE_LICENSE "${CMAKE_CURRENT_SOURCE_DIR}/../../COPYING.txt")
+    set(CPACK_STRIP_FILES ON)
+    set(CPACK_GENERATOR "DEB" CACHE STRING "Package formats")
+    set(CPACK_DEBIAN_PACKAGE_SECTION "video")
+    set(CPACK_DEBIAN_PACKAGE_SHLIBDEPS ON)
+    set(CPACK_DEBIAN_FILE_NAME DEB-DEFAULT)
+    set(CPACK_RPM_PACKAGE_LICENSE "GPL-3.0-or-later")
+    set(CPACK_RPM_PACKAGE_GROUP "Applications/Multimedia")
+    set(CPACK_RPM_FILE_NAME RPM-DEFAULT)
+    include(CPack)
 endif()

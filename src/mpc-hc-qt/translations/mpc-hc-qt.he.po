@@ -1,0 +1,422 @@
+# he translation of the strings that only exist in the Qt version of MPC-HC.
+# The strings shared with the Windows version come from src/mpc-hc/mpcresources/PO.
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No title sets were found in the VIDEO_TS folder."
+msgstr "לא נמצאו קבוצות כותרים בתיקייה VIDEO_TS."
+
+msgid "No streams were found in the BDMV folder."
+msgstr "לא נמצאו זרמים בתיקייה BDMV."
+
+msgid "The folder contains neither a VIDEO_TS nor a BDMV directory."
+msgstr "התיקייה אינה מכילה לא ספריית VIDEO_TS ולא ספריית BDMV."
+
+msgid "The file could not be opened."
+msgstr "לא ניתן לפתוח את הקובץ."
+
+msgid "File Name: %1"
+msgstr "שם קובץ: %1"
+
+msgid "File Size: %1"
+msgstr "גודל קובץ: %1"
+
+msgid "Resolution: %1x%2"
+msgstr "רזולוציה: %1x%2"
+
+msgid "Duration: %1"
+msgstr "משך: %1"
+
+msgid "The file has no video stream to take thumbnails from."
+msgstr "בקובץ אין זרם וידאו שממנו אפשר לקחת תמונות ממוזערות."
+
+msgid "This build of FFmpeg has no \"%1\" input device."
+msgstr "בגרסה זו של FFmpeg אין התקן קלט \"%1\"."
+
+msgid "The file contains no playable audio or video streams."
+msgstr "הקובץ אינו מכיל זרמי שמע או וידאו שניתן לנגן."
+
+msgid "Chapter %1"
+msgstr "פרק %1"
+
+msgid "Video filters: %1"
+msgstr "מסנני וידאו: %1"
+
+msgid "Audio filters: %1"
+msgstr "מסנני שמע: %1"
+
+msgid "Video and audio devices cannot be opened together: the audio device is used when no video device is selected."
+msgstr "לא ניתן לפתוח התקני וידאו ושמע יחד: התקן השמע משמש כאשר לא נבחר התקן וידאו."
+
+msgid "FFmpeg input device:"
+msgstr "התקן קלט של FFmpeg:"
+
+msgid "In"
+msgstr "כניסה"
+
+msgid "Out"
+msgstr "יציאה"
+
+msgid "Set In"
+msgstr "קבע כניסה"
+
+msgid "Set Out"
+msgstr "קבע יציאה"
+
+msgid "New Clip"
+msgstr "קליפ חדש"
+
+msgid "The edit list could not be saved."
+msgstr "לא ניתן היה לשמור את רשימת העריכה."
+
+msgid "Edit list saved: %1"
+msgstr "רשימת העריכה נשמרה: %1"
+
+msgid "Media files (%1);;Playlists (*.m3u *.m3u8 *.mpcpl);;All files (*)"
+msgstr "קובצי מדיה (%1);;רשימות השמעה (*.m3u *.m3u8 *.mpcpl);;כל הקבצים (*)"
+
+msgid "Add Files"
+msgstr "הוספת קבצים"
+
+msgid "&Open File/URL..."
+msgstr "פתיחת קובץ/URL..."
+
+msgid "Full Screen (secondary)"
+msgstr "מסך מלא (משני)"
+
+msgid "Rotate Clockwise"
+msgstr "סיבוב עם כיוון השעון"
+
+msgid "Rotate Counterclockwise"
+msgstr "סיבוב נגד כיוון השעון"
+
+msgid "Off"
+msgstr "כבוי"
+
+msgid "Bicubic"
+msgstr "בי-קובי"
+
+msgid "Toggle Pre-Resize Shaders"
+msgstr "החלפת מצב מצלילים לפני שינוי גודל"
+
+msgid "Toggle Post-Resize Shaders"
+msgstr "החלפת מצב מצלילים אחרי שינוי גודל"
+
+msgid "Normalize: On"
+msgstr "נרמול: פועל"
+
+msgid "Normalize: Off"
+msgstr "נרמול: כבוי"
+
+msgid "Frame Step Back"
+msgstr "צעד אחורה בפריים"
+
+msgid "Previous Audio Track"
+msgstr "רצועת שמע קודמת"
+
+msgid "Previous Subtitle Track"
+msgstr "רצועת כתוביות קודמת"
+
+msgid "Subtitles On/Off"
+msgstr "כתוביות פועלות/כבויות"
+
+msgid "Go to Previous Subtitle"
+msgstr "מעבר לכתובית הקודמת"
+
+msgid "Go to Next Subtitle"
+msgstr "מעבר לכתובית הבאה"
+
+msgid "Added to favorites"
+msgstr "נוסף למועדפים"
+
+msgid "Deinterlacing"
+msgstr "ביטול שזירה"
+
+msgid "Color"
+msgstr "צבע"
+
+msgid "(empty)"
+msgstr "(ריק)"
+
+msgid "(none)"
+msgstr "(אין)"
+
+msgid "&No subtitles"
+msgstr "ללא כתוביות"
+
+msgid "Subtitles loaded"
+msgstr "הכתוביות נטענו"
+
+msgid "Failed to load subtitles"
+msgstr "טעינת הכתוביות נכשלה"
+
+msgid "Invalid device address"
+msgstr "כתובת התקן לא חוקית"
+
+msgid "Subtitle files (%1);;All files (*)"
+msgstr "קובצי כתוביות (%1);;כל הקבצים (*)"
+
+msgid "The subtitle file could not be loaded."
+msgstr "לא ניתן היה לטעון את קובץ הכתוביות."
+
+msgid "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+msgstr "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+
+msgid "Image saved: %1"
+msgstr "התמונה נשמרה: %1"
+
+msgid "Failed to save the image"
+msgstr "שמירת התמונה נכשלה"
+
+msgid "Failed to open %1: %2"
+msgstr "פתיחת %1 נכשלה: %2"
+
+msgid "Failed to open the file.\n\n%1\n\n%2"
+msgstr "פתיחת הקובץ נכשלה.\n\n%1\n\n%2"
+
+msgid "The system action could not be started"
+msgstr "לא ניתן היה להפעיל את פעולת המערכת"
+
+msgid "Time (hh:mm:ss.ms):"
+msgstr "זמן (hh:mm:ss.ms):"
+
+msgid "Speed: %1x"
+msgstr "מהירות: %1x"
+
+msgid "Volume: %1%"
+msgstr "עוצמת קול: %1%"
+
+msgid "Audio delay: %1 ms"
+msgstr "השהיית שמע: %1 ms"
+
+msgid "Subtitle delay: %1 ms"
+msgstr "השהיית כתוביות: %1 ms"
+
+msgid "Audio: %1"
+msgstr "שמע: %1"
+
+msgid "Subtitles: off"
+msgstr "כתוביות: כבויות"
+
+msgid "Subtitles: %1"
+msgstr "כתוביות: %1"
+
+msgid "Subtitles: on"
+msgstr "כתוביות: פועלות"
+
+msgid "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema for macOS and Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>This program is free software licensed under the GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+msgstr "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema עבור macOS ו-Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>תוכנה זו היא תוכנה חופשית ברישיון GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+
+msgid "About MPC-HC"
+msgstr "אודות MPC-HC"
+
+msgid "Only local files can be copied"
+msgstr "ניתן להעתיק קבצים מקומיים בלבד"
+
+msgid "Copy saved: %1"
+msgstr "ההעתק נשמר: %1"
+
+msgid "Failed to save the copy"
+msgstr "שמירת ההעתק נכשלה"
+
+msgid "JPEG (*.jpg);;PNG (*.png)"
+msgstr "JPEG (*.jpg);;PNG (*.png)"
+
+msgid "Thumbnails saved: %1"
+msgstr "התמונות הממוזערות נשמרו: %1"
+
+msgid "Only text subtitles can be saved"
+msgstr "ניתן לשמור כתוביות טקסט בלבד"
+
+msgid "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+msgstr "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+
+msgid "Subtitles saved: %1"
+msgstr "הכתוביות נשמרו: %1"
+
+msgid "Failed to save the subtitles"
+msgstr "שמירת הכתוביות נכשלה"
+
+msgid "Post-resize shaders"
+msgstr "מצלילים אחרי שינוי גודל"
+
+msgid "Pre-resize shaders"
+msgstr "מצלילים לפני שינוי גודל"
+
+msgid "On"
+msgstr "פועל"
+
+msgid "Shader preset: %1"
+msgstr "הגדרת מצלילים: %1"
+
+msgid "Volume boost: %1%"
+msgstr "הגברת עוצמת קול: %1%"
+
+msgid "Album"
+msgstr "אלבום"
+
+msgid "Date"
+msgstr "תאריך"
+
+msgid "Web interface: port %1 is not available"
+msgstr "ממשק אינטרנט: יציאה %1 אינה זמינה"
+
+msgid "Web Interface"
+msgstr "ממשק אינטרנט"
+
+msgid "Keys"
+msgstr "מקשים"
+
+msgid "Show OSD"
+msgstr "הצג OSD"
+
+msgid "The language changes after the player is restarted."
+msgstr "השפה תשתנה לאחר הפעלה מחדש של הנגן."
+
+msgid "Use hardware video decoding when available"
+msgstr "השתמש בפענוח וידאו בחומרה כאשר זמין"
+
+msgid "e.g. eng jpn"
+msgstr "לדוגמה eng jpn"
+
+msgid "Auto (x2)"
+msgstr "אוטומטי (x2)"
+
+msgid "Preferred audio languages:"
+msgstr "שפות שמע מועדפות:"
+
+msgid "Small jump:"
+msgstr "קפיצה קטנה:"
+
+msgid "Medium jump:"
+msgstr "קפיצה בינונית:"
+
+msgid "Large jump:"
+msgstr "קפיצה גדולה:"
+
+msgid "Use the speaker layout of the output device (5.1 / 7.1)"
+msgstr "השתמש בפריסת הרמקולים של התקן הפלט (5.1 / 7.1)"
+
+msgid "Without this option the sound is downmixed to stereo."
+msgstr "בלי אפשרות זו השמע מעורבב לסטריאו."
+
+msgid "The mapping replaces the standard downmix while the sound is played in stereo."
+msgstr "המיפוי מחליף את המיקס-דאון הסטנדרטי כאשר השמע מושמע בסטריאו."
+
+msgid "Deinterlacing:"
+msgstr "ביטול שזירה:"
+
+msgid "FFmpeg video filter chain (libavfilter syntax), applied to the decoded frames. Empty: none."
+msgstr "שרשרת מסנני וידאו של FFmpeg (תחביר libavfilter), המוחלת על הפריימים המפוענחים. ריק: ללא."
+
+msgid "FFmpeg audio filter chain (libavfilter syntax), applied before normalization and boost. Empty: none."
+msgstr "שרשרת מסנני שמע של FFmpeg (תחביר libavfilter), המוחלת לפני הנרמול וההגברה. ריק: ללא."
+
+msgid "The filter chain is valid."
+msgstr "שרשרת המסננים תקינה."
+
+msgid "Error: %1"
+msgstr "שגיאה: %1"
+
+msgid "The player can then be controlled from a browser at http://localhost:PORT/. Anyone who can reach the port can control playback, so only allow other computers on a network you trust."
+msgstr "לאחר מכן ניתן לשלוט בנגן מדפדפן בכתובת http://localhost:PORT/. כל מי שיכול להגיע ליציאה יכול לשלוט בהשמעה, לכן אפשרו מחשבים אחרים רק ברשת שאתם סומכים עליה."
+
+msgid "Auto-load subtitle files next to the video"
+msgstr "טען אוטומטית קובצי כתוביות הנמצאים לצד הסרטון"
+
+msgid "e.g. eng rus"
+msgstr "לדוגמה eng rus"
+
+msgid "Preferred subtitle languages:"
+msgstr "שפות כתוביות מועדפות:"
+
+msgid "Encoding of non-Unicode files:"
+msgstr "קידוד של קבצים שאינם Unicode:"
+
+msgid "Text size:"
+msgstr "גודל טקסט:"
+
+msgid "Vertical position:"
+msgstr "מיקום אנכי:"
+
+msgid "OpenSubtitles.com API key:"
+msgstr "מפתח API של OpenSubtitles.com:"
+
+msgid "Use this style for plain text subtitles (applies to newly opened files):"
+msgstr "השתמש בסגנון זה לכתוביות טקסט רגיל (חל על קבצים שייפתחו מעתה):"
+
+msgid "Bold"
+msgstr "מודגש"
+
+msgid "Text color:"
+msgstr "צבע טקסט:"
+
+msgid "Outline color:"
+msgstr "צבע מתאר:"
+
+msgid "Outline width (x0.1):"
+msgstr "רוחב מתאר (x0.1):"
+
+msgid "Shadow depth (x0.1):"
+msgstr "עומק צל (x0.1):"
+
+msgid "Reset All to Defaults"
+msgstr "אפס הכול לברירות מחדל"
+
+msgid "&Add Files..."
+msgstr "הוספת קבצים..."
+
+msgid "&Open Playlist..."
+msgstr "פתיחת רשימת השמעה..."
+
+msgid "Open Playlist"
+msgstr "פתיחת רשימת השמעה"
+
+msgid "Playlists (*.m3u *.m3u8 *.mpcpl)"
+msgstr "רשימות השמעה (*.m3u *.m3u8 *.mpcpl)"
+
+msgid "Save Playlist"
+msgstr "שמירת רשימת השמעה"
+
+msgid "M3U playlist (*.m3u8 *.m3u)"
+msgstr "רשימת השמעה M3U (*.m3u8 *.m3u)"
+
+msgid "Open Shader Folder"
+msgstr "פתיחת תיקיית מצלילים"
+
+msgid "Double-click a shader to add it to the pre-resize list. Own shaders are GLSL files (*.glsl) in the shader folder."
+msgstr "לחצו פעמיים על מצליל כדי להוסיף אותו לרשימה שלפני שינוי הגודל. מצלילים משלכם הם קובצי GLSL (*.glsl) בתיקיית המצלילים."
+
+msgid "Move the following lines too"
+msgstr "הזז גם את השורות הבאות"
+
+msgid "Search"
+msgstr "חיפוש"
+
+msgid "Match"
+msgstr "התאמה"
+
+msgid "Enter your OpenSubtitles.com API key in Options > Subtitles first."
+msgstr "הזינו תחילה את מפתח ה-API של OpenSubtitles.com ב-אפשרויות > כתוביות."
+
+msgid "Searching..."
+msgstr "מחפש..."
+
+msgid "Exact"
+msgstr "מדויק"
+
+msgid "%n subtitle(s) found"
+msgstr "נמצאו %n כתוביות"
+
+msgid "Downloading..."
+msgstr "מוריד..."
+
+msgid "the service returned no download link"
+msgstr "השירות לא החזיר קישור להורדה"
+
+msgid "The subtitle file could not be saved."
+msgstr "לא ניתן היה לשמור את קובץ הכתוביות."

@@ -1,0 +1,422 @@
+# Translation of the strings that only exist in the Qt version of MPC-HC.
+# The strings shared with the Windows version come from src/mpc-hc/mpcresources/PO.
+msgid ""
+msgstr ""
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No title sets were found in the VIDEO_TS folder."
+msgstr "No s'ha trobat cap conjunt de títols a la carpeta VIDEO_TS."
+
+msgid "No streams were found in the BDMV folder."
+msgstr "No s'ha trobat cap flux a la carpeta BDMV."
+
+msgid "The folder contains neither a VIDEO_TS nor a BDMV directory."
+msgstr "La carpeta no conté ni un directori VIDEO_TS ni un directori BDMV."
+
+msgid "The file could not be opened."
+msgstr "No s'ha pogut obrir el fitxer."
+
+msgid "File Name: %1"
+msgstr "Nom del fitxer: %1"
+
+msgid "File Size: %1"
+msgstr "Mida del fitxer: %1"
+
+msgid "Resolution: %1x%2"
+msgstr "Resolució: %1x%2"
+
+msgid "Duration: %1"
+msgstr "Durada: %1"
+
+msgid "The file has no video stream to take thumbnails from."
+msgstr "El fitxer no té cap flux de vídeo del qual extreure miniatures."
+
+msgid "This build of FFmpeg has no \"%1\" input device."
+msgstr "Aquesta compilació de FFmpeg no té el dispositiu d'entrada \"%1\"."
+
+msgid "The file contains no playable audio or video streams."
+msgstr "El fitxer no conté cap flux d'àudio o vídeo reproduïble."
+
+msgid "Chapter %1"
+msgstr "Capítol %1"
+
+msgid "Video filters: %1"
+msgstr "Filtres de vídeo: %1"
+
+msgid "Audio filters: %1"
+msgstr "Filtres d'àudio: %1"
+
+msgid "Video and audio devices cannot be opened together: the audio device is used when no video device is selected."
+msgstr "Els dispositius de vídeo i d'àudio no es poden obrir alhora: si no se selecciona cap dispositiu de vídeo, s'utilitza el d'àudio."
+
+msgid "FFmpeg input device:"
+msgstr "Dispositiu d'entrada de FFmpeg:"
+
+msgid "In"
+msgstr "Inici"
+
+msgid "Out"
+msgstr "Final"
+
+msgid "Set In"
+msgstr "Defineix l'inici"
+
+msgid "Set Out"
+msgstr "Defineix el final"
+
+msgid "New Clip"
+msgstr "Clip nou"
+
+msgid "The edit list could not be saved."
+msgstr "No s'ha pogut desar la llista d'edició."
+
+msgid "Edit list saved: %1"
+msgstr "Llista d'edició desada: %1"
+
+msgid "Media files (%1);;Playlists (*.m3u *.m3u8 *.mpcpl);;All files (*)"
+msgstr "Fitxers multimèdia (%1);;Llistes de reproducció (*.m3u *.m3u8 *.mpcpl);;Tots els fitxers (*)"
+
+msgid "Add Files"
+msgstr "Afegeix fitxers"
+
+msgid "&Open File/URL..."
+msgstr "&Obre un fitxer/URL..."
+
+msgid "Full Screen (secondary)"
+msgstr "Pantalla completa (secundària)"
+
+msgid "Rotate Clockwise"
+msgstr "Gira en sentit horari"
+
+msgid "Rotate Counterclockwise"
+msgstr "Gira en sentit antihorari"
+
+msgid "Off"
+msgstr "Desactivat"
+
+msgid "Bicubic"
+msgstr "Bicúbic"
+
+msgid "Toggle Pre-Resize Shaders"
+msgstr "Commuta els shaders de pre-redimensionament"
+
+msgid "Toggle Post-Resize Shaders"
+msgstr "Commuta els shaders de post-redimensionament"
+
+msgid "Normalize: On"
+msgstr "Normalitza: activat"
+
+msgid "Normalize: Off"
+msgstr "Normalitza: desactivat"
+
+msgid "Frame Step Back"
+msgstr "Fotograma enrere"
+
+msgid "Previous Audio Track"
+msgstr "Pista d'àudio anterior"
+
+msgid "Previous Subtitle Track"
+msgstr "Pista de subtítols anterior"
+
+msgid "Subtitles On/Off"
+msgstr "Subtítols activats/desactivats"
+
+msgid "Go to Previous Subtitle"
+msgstr "Ves al subtítol anterior"
+
+msgid "Go to Next Subtitle"
+msgstr "Ves al subtítol següent"
+
+msgid "Added to favorites"
+msgstr "Afegit als preferits"
+
+msgid "Deinterlacing"
+msgstr "Desentrellaçat"
+
+msgid "Color"
+msgstr "Color"
+
+msgid "(empty)"
+msgstr "(buit)"
+
+msgid "(none)"
+msgstr "(cap)"
+
+msgid "&No subtitles"
+msgstr "&Sense subtítols"
+
+msgid "Subtitles loaded"
+msgstr "Subtítols carregats"
+
+msgid "Failed to load subtitles"
+msgstr "No s'han pogut carregar els subtítols"
+
+msgid "Invalid device address"
+msgstr "Adreça de dispositiu no vàlida"
+
+msgid "Subtitle files (%1);;All files (*)"
+msgstr "Fitxers de subtítols (%1);;Tots els fitxers (*)"
+
+msgid "The subtitle file could not be loaded."
+msgstr "No s'ha pogut carregar el fitxer de subtítols."
+
+msgid "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+msgstr "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+
+msgid "Image saved: %1"
+msgstr "Imatge desada: %1"
+
+msgid "Failed to save the image"
+msgstr "No s'ha pogut desar la imatge"
+
+msgid "Failed to open %1: %2"
+msgstr "No s'ha pogut obrir %1: %2"
+
+msgid "Failed to open the file.\n\n%1\n\n%2"
+msgstr "No s'ha pogut obrir el fitxer.\n\n%1\n\n%2"
+
+msgid "The system action could not be started"
+msgstr "No s'ha pogut iniciar l'acció del sistema"
+
+msgid "Time (hh:mm:ss.ms):"
+msgstr "Temps (hh:mm:ss.ms):"
+
+msgid "Speed: %1x"
+msgstr "Velocitat: %1x"
+
+msgid "Volume: %1%"
+msgstr "Volum: %1%"
+
+msgid "Audio delay: %1 ms"
+msgstr "Retard de l'àudio: %1 ms"
+
+msgid "Subtitle delay: %1 ms"
+msgstr "Retard dels subtítols: %1 ms"
+
+msgid "Audio: %1"
+msgstr "Àudio: %1"
+
+msgid "Subtitles: off"
+msgstr "Subtítols: desactivats"
+
+msgid "Subtitles: %1"
+msgstr "Subtítols: %1"
+
+msgid "Subtitles: on"
+msgstr "Subtítols: activats"
+
+msgid "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema for macOS and Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>This program is free software licensed under the GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+msgstr "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema per a macOS i Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>Aquest programa és programari lliure amb llicència GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+
+msgid "About MPC-HC"
+msgstr "Quant a MPC-HC"
+
+msgid "Only local files can be copied"
+msgstr "Només es poden copiar fitxers locals"
+
+msgid "Copy saved: %1"
+msgstr "Còpia desada: %1"
+
+msgid "Failed to save the copy"
+msgstr "No s'ha pogut desar la còpia"
+
+msgid "JPEG (*.jpg);;PNG (*.png)"
+msgstr "JPEG (*.jpg);;PNG (*.png)"
+
+msgid "Thumbnails saved: %1"
+msgstr "Miniatures desades: %1"
+
+msgid "Only text subtitles can be saved"
+msgstr "Només es poden desar subtítols de text"
+
+msgid "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+msgstr "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+
+msgid "Subtitles saved: %1"
+msgstr "Subtítols desats: %1"
+
+msgid "Failed to save the subtitles"
+msgstr "No s'han pogut desar els subtítols"
+
+msgid "Post-resize shaders"
+msgstr "Shaders de post-redimensionament"
+
+msgid "Pre-resize shaders"
+msgstr "Shaders de pre-redimensionament"
+
+msgid "On"
+msgstr "Activat"
+
+msgid "Shader preset: %1"
+msgstr "Predefinit de shaders: %1"
+
+msgid "Volume boost: %1%"
+msgstr "Increment de volum: %1%"
+
+msgid "Album"
+msgstr "Àlbum"
+
+msgid "Date"
+msgstr "Data"
+
+msgid "Web interface: port %1 is not available"
+msgstr "Interfície web: el port %1 no està disponible"
+
+msgid "Web Interface"
+msgstr "Interfície web"
+
+msgid "Keys"
+msgstr "Tecles"
+
+msgid "Show OSD"
+msgstr "Mostra l'OSD"
+
+msgid "The language changes after the player is restarted."
+msgstr "L'idioma canviarà quan es reiniciï el reproductor."
+
+msgid "Use hardware video decoding when available"
+msgstr "Usa la descodificació de vídeo per maquinari quan estigui disponible"
+
+msgid "e.g. eng jpn"
+msgstr "p. ex. eng jpn"
+
+msgid "Auto (x2)"
+msgstr "Auto (x2)"
+
+msgid "Preferred audio languages:"
+msgstr "Idiomes d'àudio preferits:"
+
+msgid "Small jump:"
+msgstr "Salt petit:"
+
+msgid "Medium jump:"
+msgstr "Salt mitjà:"
+
+msgid "Large jump:"
+msgstr "Salt gran:"
+
+msgid "Use the speaker layout of the output device (5.1 / 7.1)"
+msgstr "Usa la disposició d'altaveus del dispositiu de sortida (5.1 / 7.1)"
+
+msgid "Without this option the sound is downmixed to stereo."
+msgstr "Sense aquesta opció, el so es mescla a estèreo."
+
+msgid "The mapping replaces the standard downmix while the sound is played in stereo."
+msgstr "L'assignació substitueix la mescla estàndard mentre el so es reprodueix en estèreo."
+
+msgid "Deinterlacing:"
+msgstr "Desentrellaçat:"
+
+msgid "FFmpeg video filter chain (libavfilter syntax), applied to the decoded frames. Empty: none."
+msgstr "Cadena de filtres de vídeo de FFmpeg (sintaxi de libavfilter), aplicada als fotogrames descodificats. Buit: cap."
+
+msgid "FFmpeg audio filter chain (libavfilter syntax), applied before normalization and boost. Empty: none."
+msgstr "Cadena de filtres d'àudio de FFmpeg (sintaxi de libavfilter), aplicada abans de la normalització i l'increment. Buit: cap."
+
+msgid "The filter chain is valid."
+msgstr "La cadena de filtres és vàlida."
+
+msgid "Error: %1"
+msgstr "Error: %1"
+
+msgid "The player can then be controlled from a browser at http://localhost:PORT/. Anyone who can reach the port can control playback, so only allow other computers on a network you trust."
+msgstr "Aleshores el reproductor es pot controlar des d'un navegador: http://localhost:PORT/. Qualsevol persona que pugui accedir al port pot controlar la reproducció, així que permet altres ordinadors només en una xarxa de confiança."
+
+msgid "Auto-load subtitle files next to the video"
+msgstr "Carrega automàticament els fitxers de subtítols que hi ha al costat del vídeo"
+
+msgid "e.g. eng rus"
+msgstr "p. ex. eng rus"
+
+msgid "Preferred subtitle languages:"
+msgstr "Idiomes de subtítols preferits:"
+
+msgid "Encoding of non-Unicode files:"
+msgstr "Codificació dels fitxers que no són Unicode:"
+
+msgid "Text size:"
+msgstr "Mida del text:"
+
+msgid "Vertical position:"
+msgstr "Posició vertical:"
+
+msgid "OpenSubtitles.com API key:"
+msgstr "Clau API d'OpenSubtitles.com:"
+
+msgid "Use this style for plain text subtitles (applies to newly opened files):"
+msgstr "Usa aquest estil per als subtítols de text net (s'aplica als fitxers oberts a partir d'ara):"
+
+msgid "Bold"
+msgstr "Negreta"
+
+msgid "Text color:"
+msgstr "Color del text:"
+
+msgid "Outline color:"
+msgstr "Color del contorn:"
+
+msgid "Outline width (x0.1):"
+msgstr "Amplada del contorn (x0.1):"
+
+msgid "Shadow depth (x0.1):"
+msgstr "Profunditat de l'ombra (x0.1):"
+
+msgid "Reset All to Defaults"
+msgstr "Restableix tots els valors per defecte"
+
+msgid "&Add Files..."
+msgstr "&Afegeix fitxers..."
+
+msgid "&Open Playlist..."
+msgstr "&Obre una llista de reproducció..."
+
+msgid "Open Playlist"
+msgstr "Obre una llista de reproducció"
+
+msgid "Playlists (*.m3u *.m3u8 *.mpcpl)"
+msgstr "Llistes de reproducció (*.m3u *.m3u8 *.mpcpl)"
+
+msgid "Save Playlist"
+msgstr "Desa la llista de reproducció"
+
+msgid "M3U playlist (*.m3u8 *.m3u)"
+msgstr "Llista de reproducció M3U (*.m3u8 *.m3u)"
+
+msgid "Open Shader Folder"
+msgstr "Obre la carpeta de shaders"
+
+msgid "Double-click a shader to add it to the pre-resize list. Own shaders are GLSL files (*.glsl) in the shader folder."
+msgstr "Feu doble clic en un shader per afegir-lo a la llista de pre-redimensionament. Els shaders propis són fitxers GLSL (*.glsl) a la carpeta de shaders."
+
+msgid "Move the following lines too"
+msgstr "Mou també les línies següents"
+
+msgid "Search"
+msgstr "Cerca"
+
+msgid "Match"
+msgstr "Coincidència"
+
+msgid "Enter your OpenSubtitles.com API key in Options > Subtitles first."
+msgstr "Introduïu primer la vostra clau API d'OpenSubtitles.com a Opcions > Subtítols."
+
+msgid "Searching..."
+msgstr "S'està cercant..."
+
+msgid "Exact"
+msgstr "Exacta"
+
+msgid "%n subtitle(s) found"
+msgstr "S'han trobat %n subtítol(s)"
+
+msgid "Downloading..."
+msgstr "S'està baixant..."
+
+msgid "the service returned no download link"
+msgstr "el servei no ha retornat cap enllaç de baixada"
+
+msgid "The subtitle file could not be saved."
+msgstr "No s'ha pogut desar el fitxer de subtítols."

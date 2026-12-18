@@ -1,0 +1,422 @@
+# Translation of the strings that only exist in the Qt version of MPC-HC.
+# The strings shared with the Windows version come from src/mpc-hc/mpcresources/PO.
+msgid ""
+msgstr ""
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No title sets were found in the VIDEO_TS folder."
+msgstr "VIDEO_TS フォルダーにタイトルセットが見つかりません。"
+
+msgid "No streams were found in the BDMV folder."
+msgstr "BDMV フォルダーにストリームが見つかりません。"
+
+msgid "The folder contains neither a VIDEO_TS nor a BDMV directory."
+msgstr "このフォルダーには VIDEO_TS ディレクトリも BDMV ディレクトリもありません。"
+
+msgid "The file could not be opened."
+msgstr "ファイルを開けませんでした。"
+
+msgid "File Name: %1"
+msgstr "ファイル名: %1"
+
+msgid "File Size: %1"
+msgstr "ファイルサイズ: %1"
+
+msgid "Resolution: %1x%2"
+msgstr "解像度: %1x%2"
+
+msgid "Duration: %1"
+msgstr "再生時間: %1"
+
+msgid "The file has no video stream to take thumbnails from."
+msgstr "このファイルにはサムネイルを取得できるビデオストリームがありません。"
+
+msgid "This build of FFmpeg has no \"%1\" input device."
+msgstr "この FFmpeg ビルドには入力デバイス「%1」がありません。"
+
+msgid "The file contains no playable audio or video streams."
+msgstr "このファイルには再生可能なオーディオまたはビデオストリームがありません。"
+
+msgid "Chapter %1"
+msgstr "チャプター %1"
+
+msgid "Video filters: %1"
+msgstr "ビデオフィルター: %1"
+
+msgid "Audio filters: %1"
+msgstr "オーディオフィルター: %1"
+
+msgid "Video and audio devices cannot be opened together: the audio device is used when no video device is selected."
+msgstr "ビデオデバイスとオーディオデバイスは同時に開けません。ビデオデバイスが選択されていない場合はオーディオデバイスが使用されます。"
+
+msgid "FFmpeg input device:"
+msgstr "FFmpeg 入力デバイス:"
+
+msgid "In"
+msgstr "イン"
+
+msgid "Out"
+msgstr "アウト"
+
+msgid "Set In"
+msgstr "イン点を設定"
+
+msgid "Set Out"
+msgstr "アウト点を設定"
+
+msgid "New Clip"
+msgstr "新規クリップ"
+
+msgid "The edit list could not be saved."
+msgstr "編集リストを保存できませんでした。"
+
+msgid "Edit list saved: %1"
+msgstr "編集リストを保存しました: %1"
+
+msgid "Media files (%1);;Playlists (*.m3u *.m3u8 *.mpcpl);;All files (*)"
+msgstr "メディアファイル (%1);;プレイリスト (*.m3u *.m3u8 *.mpcpl);;すべてのファイル (*)"
+
+msgid "Add Files"
+msgstr "ファイルを追加"
+
+msgid "&Open File/URL..."
+msgstr "ファイル/URL を開く..."
+
+msgid "Full Screen (secondary)"
+msgstr "全画面表示 (セカンダリ)"
+
+msgid "Rotate Clockwise"
+msgstr "右に回転"
+
+msgid "Rotate Counterclockwise"
+msgstr "左に回転"
+
+msgid "Off"
+msgstr "オフ"
+
+msgid "Bicubic"
+msgstr "バイキュービック"
+
+msgid "Toggle Pre-Resize Shaders"
+msgstr "リサイズ前シェーダーの切り替え"
+
+msgid "Toggle Post-Resize Shaders"
+msgstr "リサイズ後シェーダーの切り替え"
+
+msgid "Normalize: On"
+msgstr "ノーマライズ: オン"
+
+msgid "Normalize: Off"
+msgstr "ノーマライズ: オフ"
+
+msgid "Frame Step Back"
+msgstr "コマ戻し"
+
+msgid "Previous Audio Track"
+msgstr "前のオーディオトラック"
+
+msgid "Previous Subtitle Track"
+msgstr "前の字幕トラック"
+
+msgid "Subtitles On/Off"
+msgstr "字幕のオン/オフ"
+
+msgid "Go to Previous Subtitle"
+msgstr "前の字幕へ移動"
+
+msgid "Go to Next Subtitle"
+msgstr "次の字幕へ移動"
+
+msgid "Added to favorites"
+msgstr "お気に入りに追加しました"
+
+msgid "Deinterlacing"
+msgstr "デインターレース"
+
+msgid "Color"
+msgstr "色"
+
+msgid "(empty)"
+msgstr "(空)"
+
+msgid "(none)"
+msgstr "(なし)"
+
+msgid "&No subtitles"
+msgstr "字幕なし"
+
+msgid "Subtitles loaded"
+msgstr "字幕を読み込みました"
+
+msgid "Failed to load subtitles"
+msgstr "字幕の読み込みに失敗しました"
+
+msgid "Invalid device address"
+msgstr "デバイスのアドレスが無効です"
+
+msgid "Subtitle files (%1);;All files (*)"
+msgstr "字幕ファイル (%1);;すべてのファイル (*)"
+
+msgid "The subtitle file could not be loaded."
+msgstr "字幕ファイルを読み込めませんでした。"
+
+msgid "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+msgstr "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+
+msgid "Image saved: %1"
+msgstr "画像を保存しました: %1"
+
+msgid "Failed to save the image"
+msgstr "画像の保存に失敗しました"
+
+msgid "Failed to open %1: %2"
+msgstr "%1 を開けませんでした: %2"
+
+msgid "Failed to open the file.\n\n%1\n\n%2"
+msgstr "ファイルを開けませんでした。\n\n%1\n\n%2"
+
+msgid "The system action could not be started"
+msgstr "システム操作を開始できませんでした"
+
+msgid "Time (hh:mm:ss.ms):"
+msgstr "時間 (hh:mm:ss.ms):"
+
+msgid "Speed: %1x"
+msgstr "速度: %1x"
+
+msgid "Volume: %1%"
+msgstr "音量: %1%"
+
+msgid "Audio delay: %1 ms"
+msgstr "音声の遅延: %1 ms"
+
+msgid "Subtitle delay: %1 ms"
+msgstr "字幕の遅延: %1 ms"
+
+msgid "Audio: %1"
+msgstr "音声: %1"
+
+msgid "Subtitles: off"
+msgstr "字幕: オフ"
+
+msgid "Subtitles: %1"
+msgstr "字幕: %1"
+
+msgid "Subtitles: on"
+msgstr "字幕: オン"
+
+msgid "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema for macOS and Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>This program is free software licensed under the GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+msgstr "<h3>MPC-HC %1</h3><p>macOS および Linux 向けの Media Player Classic - Home Cinema。</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>このプログラムは GNU GPL v3 でライセンスされているフリーソフトウェアです。<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+
+msgid "About MPC-HC"
+msgstr "MPC-HC について"
+
+msgid "Only local files can be copied"
+msgstr "ローカルファイルのみコピーできます"
+
+msgid "Copy saved: %1"
+msgstr "コピーを保存しました: %1"
+
+msgid "Failed to save the copy"
+msgstr "コピーの保存に失敗しました"
+
+msgid "JPEG (*.jpg);;PNG (*.png)"
+msgstr "JPEG (*.jpg);;PNG (*.png)"
+
+msgid "Thumbnails saved: %1"
+msgstr "サムネイルを保存しました: %1"
+
+msgid "Only text subtitles can be saved"
+msgstr "テキスト字幕のみ保存できます"
+
+msgid "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+msgstr "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+
+msgid "Subtitles saved: %1"
+msgstr "字幕を保存しました: %1"
+
+msgid "Failed to save the subtitles"
+msgstr "字幕の保存に失敗しました"
+
+msgid "Post-resize shaders"
+msgstr "リサイズ後シェーダー"
+
+msgid "Pre-resize shaders"
+msgstr "リサイズ前シェーダー"
+
+msgid "On"
+msgstr "オン"
+
+msgid "Shader preset: %1"
+msgstr "シェーダープリセット: %1"
+
+msgid "Volume boost: %1%"
+msgstr "音量ブースト: %1%"
+
+msgid "Album"
+msgstr "アルバム"
+
+msgid "Date"
+msgstr "日付"
+
+msgid "Web interface: port %1 is not available"
+msgstr "Web インターフェイス: ポート %1 は使用できません"
+
+msgid "Web Interface"
+msgstr "Web インターフェイス"
+
+msgid "Keys"
+msgstr "キー"
+
+msgid "Show OSD"
+msgstr "OSD を表示"
+
+msgid "The language changes after the player is restarted."
+msgstr "言語はプレイヤーの再起動後に変更されます。"
+
+msgid "Use hardware video decoding when available"
+msgstr "可能な場合はハードウェアビデオデコードを使用する"
+
+msgid "e.g. eng jpn"
+msgstr "例: eng jpn"
+
+msgid "Auto (x2)"
+msgstr "自動 (x2)"
+
+msgid "Preferred audio languages:"
+msgstr "優先する音声言語:"
+
+msgid "Small jump:"
+msgstr "小ジャンプ:"
+
+msgid "Medium jump:"
+msgstr "中ジャンプ:"
+
+msgid "Large jump:"
+msgstr "大ジャンプ:"
+
+msgid "Use the speaker layout of the output device (5.1 / 7.1)"
+msgstr "出力デバイスのスピーカー構成を使用する (5.1 / 7.1)"
+
+msgid "Without this option the sound is downmixed to stereo."
+msgstr "このオプションを使用しない場合、音声はステレオにダウンミックスされます。"
+
+msgid "The mapping replaces the standard downmix while the sound is played in stereo."
+msgstr "このマッピングは、ステレオで再生される間、標準のダウンミックスの代わりに使用されます。"
+
+msgid "Deinterlacing:"
+msgstr "デインターレース:"
+
+msgid "FFmpeg video filter chain (libavfilter syntax), applied to the decoded frames. Empty: none."
+msgstr "デコードされたフレームに適用される FFmpeg ビデオフィルターチェーン (libavfilter 構文)。空欄: なし。"
+
+msgid "FFmpeg audio filter chain (libavfilter syntax), applied before normalization and boost. Empty: none."
+msgstr "ノーマライズとブーストの前に適用される FFmpeg オーディオフィルターチェーン (libavfilter 構文)。空欄: なし。"
+
+msgid "The filter chain is valid."
+msgstr "フィルターチェーンは有効です。"
+
+msgid "Error: %1"
+msgstr "エラー: %1"
+
+msgid "The player can then be controlled from a browser at http://localhost:PORT/. Anyone who can reach the port can control playback, so only allow other computers on a network you trust."
+msgstr "これにより、ブラウザーから http://localhost:PORT/. でプレイヤーを操作できます。ポートに到達できる人は誰でも再生を操作できるため、信頼できるネットワーク上の他のコンピューターにのみ許可してください。"
+
+msgid "Auto-load subtitle files next to the video"
+msgstr "動画と同じ場所にある字幕ファイルを自動で読み込む"
+
+msgid "e.g. eng rus"
+msgstr "例: eng rus"
+
+msgid "Preferred subtitle languages:"
+msgstr "優先する字幕言語:"
+
+msgid "Encoding of non-Unicode files:"
+msgstr "非 Unicode ファイルのエンコード:"
+
+msgid "Text size:"
+msgstr "文字サイズ:"
+
+msgid "Vertical position:"
+msgstr "垂直位置:"
+
+msgid "OpenSubtitles.com API key:"
+msgstr "OpenSubtitles.com API キー:"
+
+msgid "Use this style for plain text subtitles (applies to newly opened files):"
+msgstr "プレーンテキスト字幕にこのスタイルを使用する (新しく開くファイルに適用):"
+
+msgid "Bold"
+msgstr "太字"
+
+msgid "Text color:"
+msgstr "文字色:"
+
+msgid "Outline color:"
+msgstr "縁取りの色:"
+
+msgid "Outline width (x0.1):"
+msgstr "縁取りの幅 (x0.1):"
+
+msgid "Shadow depth (x0.1):"
+msgstr "影の深さ (x0.1):"
+
+msgid "Reset All to Defaults"
+msgstr "すべてを既定値に戻す"
+
+msgid "&Add Files..."
+msgstr "ファイルを追加..."
+
+msgid "&Open Playlist..."
+msgstr "プレイリストを開く..."
+
+msgid "Open Playlist"
+msgstr "プレイリストを開く"
+
+msgid "Playlists (*.m3u *.m3u8 *.mpcpl)"
+msgstr "プレイリスト (*.m3u *.m3u8 *.mpcpl)"
+
+msgid "Save Playlist"
+msgstr "プレイリストを保存"
+
+msgid "M3U playlist (*.m3u8 *.m3u)"
+msgstr "M3U プレイリスト (*.m3u8 *.m3u)"
+
+msgid "Open Shader Folder"
+msgstr "シェーダーフォルダーを開く"
+
+msgid "Double-click a shader to add it to the pre-resize list. Own shaders are GLSL files (*.glsl) in the shader folder."
+msgstr "シェーダーをダブルクリックすると、リサイズ前リストに追加されます。独自のシェーダーは、シェーダーフォルダー内の GLSL ファイル (*.glsl) です。"
+
+msgid "Move the following lines too"
+msgstr "後続の行も一緒に移動"
+
+msgid "Search"
+msgstr "検索"
+
+msgid "Match"
+msgstr "一致度"
+
+msgid "Enter your OpenSubtitles.com API key in Options > Subtitles first."
+msgstr "先に [オプション] > [字幕] で OpenSubtitles.com API キーを入力してください。"
+
+msgid "Searching..."
+msgstr "検索中..."
+
+msgid "Exact"
+msgstr "完全一致"
+
+msgid "%n subtitle(s) found"
+msgstr "%n 件の字幕が見つかりました"
+
+msgid "Downloading..."
+msgstr "ダウンロード中..."
+
+msgid "the service returned no download link"
+msgstr "サービスからダウンロードリンクが返されませんでした"
+
+msgid "The subtitle file could not be saved."
+msgstr "字幕ファイルを保存できませんでした。"

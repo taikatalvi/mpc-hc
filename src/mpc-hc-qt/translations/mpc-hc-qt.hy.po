@@ -1,0 +1,422 @@
+# hy translation of the strings that only exist in the Qt version of MPC-HC.
+# The strings shared with the Windows version come from src/mpc-hc/mpcresources/PO.
+msgid ""
+msgstr ""
+"Language: hy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No title sets were found in the VIDEO_TS folder."
+msgstr "VIDEO_TS պանակում վերնագրերի հավաքածուներ չեն գտնվել։"
+
+msgid "No streams were found in the BDMV folder."
+msgstr "BDMV պանակում հոսքեր չեն գտնվել։"
+
+msgid "The folder contains neither a VIDEO_TS nor a BDMV directory."
+msgstr "Պանակը չի պարունակում ո՛չ VIDEO_TS, ո՛չ BDMV գրացուցակ։"
+
+msgid "The file could not be opened."
+msgstr "Ֆայլը հնարավոր չեղավ բացել։"
+
+msgid "File Name: %1"
+msgstr "Ֆայլի անունը՝ %1"
+
+msgid "File Size: %1"
+msgstr "Ֆայլի չափը՝ %1"
+
+msgid "Resolution: %1x%2"
+msgstr "Թույլտվություն՝ %1x%2"
+
+msgid "Duration: %1"
+msgstr "Տևողությունը՝ %1"
+
+msgid "The file has no video stream to take thumbnails from."
+msgstr "Ֆայլում չկա տեսահոսք, որից կարելի է նմուշապատկերներ վերցնել։"
+
+msgid "This build of FFmpeg has no \"%1\" input device."
+msgstr "FFmpeg-ի այս տարբերակում չկա «%1» մուտքային սարք։"
+
+msgid "The file contains no playable audio or video streams."
+msgstr "Ֆայլը չի պարունակում նվագարկելի ձայնային կամ տեսահոսքեր։"
+
+msgid "Chapter %1"
+msgstr "Գլուխ %1"
+
+msgid "Video filters: %1"
+msgstr "Տեսաֆիլտրեր՝ %1"
+
+msgid "Audio filters: %1"
+msgstr "Ձայնային ֆիլտրեր՝ %1"
+
+msgid "Video and audio devices cannot be opened together: the audio device is used when no video device is selected."
+msgstr "Տեսասարքը և ձայնային սարքը չեն կարող միասին բացվել․ երբ տեսասարք ընտրված չէ, օգտագործվում է ձայնային սարքը։"
+
+msgid "FFmpeg input device:"
+msgstr "FFmpeg-ի մուտքային սարք՝"
+
+msgid "In"
+msgstr "Սկիզբ"
+
+msgid "Out"
+msgstr "Վերջ"
+
+msgid "Set In"
+msgstr "Սահմանել սկիզբը"
+
+msgid "Set Out"
+msgstr "Սահմանել վերջը"
+
+msgid "New Clip"
+msgstr "Նոր հատված"
+
+msgid "The edit list could not be saved."
+msgstr "Խմբագրման ցանկը հնարավոր չեղավ պահել։"
+
+msgid "Edit list saved: %1"
+msgstr "Խմբագրման ցանկը պահվեց՝ %1"
+
+msgid "Media files (%1);;Playlists (*.m3u *.m3u8 *.mpcpl);;All files (*)"
+msgstr "Մեդիա ֆայլեր (%1);;Նվագացանկեր (*.m3u *.m3u8 *.mpcpl);;Բոլոր ֆայլերը (*)"
+
+msgid "Add Files"
+msgstr "Ավելացնել ֆայլեր"
+
+msgid "&Open File/URL..."
+msgstr "Բացել ֆայլ/URL..."
+
+msgid "Full Screen (secondary)"
+msgstr "Լիաէկրան (երկրորդային)"
+
+msgid "Rotate Clockwise"
+msgstr "Պտտել ժամացույցի սլաքի ուղղությամբ"
+
+msgid "Rotate Counterclockwise"
+msgstr "Պտտել ժամացույցի սլաքին հակառակ"
+
+msgid "Off"
+msgstr "Անջատված"
+
+msgid "Bicubic"
+msgstr "Բիկուբիկ"
+
+msgid "Toggle Pre-Resize Shaders"
+msgstr "Փոխարկել չափափոխությունից առաջ շեյդերները"
+
+msgid "Toggle Post-Resize Shaders"
+msgstr "Փոխարկել չափափոխությունից հետո շեյդերները"
+
+msgid "Normalize: On"
+msgstr "Նորմալացում՝ միացված"
+
+msgid "Normalize: Off"
+msgstr "Նորմալացում՝ անջատված"
+
+msgid "Frame Step Back"
+msgstr "Կադր հետ"
+
+msgid "Previous Audio Track"
+msgstr "Նախորդ ձայնային ուղի"
+
+msgid "Previous Subtitle Track"
+msgstr "Նախորդ տողագրի ուղի"
+
+msgid "Subtitles On/Off"
+msgstr "Տողագիր՝ միացնել/անջատել"
+
+msgid "Go to Previous Subtitle"
+msgstr "Անցնել նախորդ տողագրին"
+
+msgid "Go to Next Subtitle"
+msgstr "Անցնել հաջորդ տողագրին"
+
+msgid "Added to favorites"
+msgstr "Ավելացվեց ընտրյալներում"
+
+msgid "Deinterlacing"
+msgstr "Ապաընդհատում"
+
+msgid "Color"
+msgstr "Գույն"
+
+msgid "(empty)"
+msgstr "(դատարկ)"
+
+msgid "(none)"
+msgstr "(ոչ մեկը)"
+
+msgid "&No subtitles"
+msgstr "Առանց տողագրի"
+
+msgid "Subtitles loaded"
+msgstr "Տողագիրը բեռնվեց"
+
+msgid "Failed to load subtitles"
+msgstr "Չհաջողվեց բեռնել տողագիրը"
+
+msgid "Invalid device address"
+msgstr "Սարքի անվավեր հասցե"
+
+msgid "Subtitle files (%1);;All files (*)"
+msgstr "Տողագրի ֆայլեր (%1);;Բոլոր ֆայլերը (*)"
+
+msgid "The subtitle file could not be loaded."
+msgstr "Տողագրի ֆայլը հնարավոր չեղավ բեռնել։"
+
+msgid "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+msgstr "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+
+msgid "Image saved: %1"
+msgstr "Պատկերը պահվեց՝ %1"
+
+msgid "Failed to save the image"
+msgstr "Չհաջողվեց պահել պատկերը"
+
+msgid "Failed to open %1: %2"
+msgstr "Չհաջողվեց բացել %1՝ %2"
+
+msgid "Failed to open the file.\n\n%1\n\n%2"
+msgstr "Չհաջողվեց բացել ֆայլը։\n\n%1\n\n%2"
+
+msgid "The system action could not be started"
+msgstr "Համակարգային գործողությունը հնարավոր չեղավ սկսել"
+
+msgid "Time (hh:mm:ss.ms):"
+msgstr "Ժամանակ (hh:mm:ss.ms)՝"
+
+msgid "Speed: %1x"
+msgstr "Արագություն՝ %1x"
+
+msgid "Volume: %1%"
+msgstr "Ձայնի ուժգնություն՝ %1%"
+
+msgid "Audio delay: %1 ms"
+msgstr "Ձայնի հապաղում՝ %1 ms"
+
+msgid "Subtitle delay: %1 ms"
+msgstr "Տողագրի հապաղում՝ %1 ms"
+
+msgid "Audio: %1"
+msgstr "Ձայն՝ %1"
+
+msgid "Subtitles: off"
+msgstr "Տողագիր՝ անջատված"
+
+msgid "Subtitles: %1"
+msgstr "Տողագիր՝ %1"
+
+msgid "Subtitles: on"
+msgstr "Տողագիր՝ միացված"
+
+msgid "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema for macOS and Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>This program is free software licensed under the GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+msgstr "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema macOS-ի և Linux-ի համար։</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>Այս ծրագիրն ազատ ծրագրային ապահովում է՝ GNU GPL v3 արտոնագրով։<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+
+msgid "About MPC-HC"
+msgstr "MPC-HC-ի մասին"
+
+msgid "Only local files can be copied"
+msgstr "Կարելի է պատճենել միայն տեղային ֆայլեր"
+
+msgid "Copy saved: %1"
+msgstr "Պատճենը պահվեց՝ %1"
+
+msgid "Failed to save the copy"
+msgstr "Չհաջողվեց պահել պատճենը"
+
+msgid "JPEG (*.jpg);;PNG (*.png)"
+msgstr "JPEG (*.jpg);;PNG (*.png)"
+
+msgid "Thumbnails saved: %1"
+msgstr "Նմուշապատկերները պահվեցին՝ %1"
+
+msgid "Only text subtitles can be saved"
+msgstr "Կարելի է պահել միայն տեքստային տողագիր"
+
+msgid "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+msgstr "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+
+msgid "Subtitles saved: %1"
+msgstr "Տողագիրը պահվեց՝ %1"
+
+msgid "Failed to save the subtitles"
+msgstr "Չհաջողվեց պահել տողագիրը"
+
+msgid "Post-resize shaders"
+msgstr "Չափափոխությունից հետո շեյդերներ"
+
+msgid "Pre-resize shaders"
+msgstr "Չափափոխությունից առաջ շեյդերներ"
+
+msgid "On"
+msgstr "Միացված"
+
+msgid "Shader preset: %1"
+msgstr "Շեյդերների կարգավորում՝ %1"
+
+msgid "Volume boost: %1%"
+msgstr "Ձայնի ուժեղացում՝ %1%"
+
+msgid "Album"
+msgstr "Ալբոմ"
+
+msgid "Date"
+msgstr "Ամսաթիվ"
+
+msgid "Web interface: port %1 is not available"
+msgstr "Վեբ ինտերֆեյս՝ %1 պորտը հասանելի չէ"
+
+msgid "Web Interface"
+msgstr "Վեբ ինտերֆեյս"
+
+msgid "Keys"
+msgstr "Ստեղներ"
+
+msgid "Show OSD"
+msgstr "Ցուցադրել OSD"
+
+msgid "The language changes after the player is restarted."
+msgstr "Լեզուն կփոխվի նվագարկիչը վերագործարկելուց հետո։"
+
+msgid "Use hardware video decoding when available"
+msgstr "Օգտագործել տեսաձայնագրի ապարատային վերծանումը, երբ հասանելի է"
+
+msgid "e.g. eng jpn"
+msgstr "օր․՝ eng jpn"
+
+msgid "Auto (x2)"
+msgstr "Ավտոմատ (x2)"
+
+msgid "Preferred audio languages:"
+msgstr "Նախընտրելի ձայնային լեզուներ՝"
+
+msgid "Small jump:"
+msgstr "Փոքր թռիչք՝"
+
+msgid "Medium jump:"
+msgstr "Միջին թռիչք՝"
+
+msgid "Large jump:"
+msgstr "Մեծ թռիչք՝"
+
+msgid "Use the speaker layout of the output device (5.1 / 7.1)"
+msgstr "Օգտագործել ելքային սարքի բարձրախոսների դասավորությունը (5.1 / 7.1)"
+
+msgid "Without this option the sound is downmixed to stereo."
+msgstr "Առանց այս տարբերակի ձայնը խառնվում է ստերեոյի։"
+
+msgid "The mapping replaces the standard downmix while the sound is played in stereo."
+msgstr "Համապատասխանեցումը փոխարինում է ստանդարտ խառնումը, երբ ձայնը նվագարկվում է ստերեոյով։"
+
+msgid "Deinterlacing:"
+msgstr "Ապաընդհատում՝"
+
+msgid "FFmpeg video filter chain (libavfilter syntax), applied to the decoded frames. Empty: none."
+msgstr "FFmpeg-ի տեսաֆիլտրերի շղթա (libavfilter շարահյուսություն), կիրառվում է վերծանված կադրերի վրա։ Դատարկ՝ ոչինչ։"
+
+msgid "FFmpeg audio filter chain (libavfilter syntax), applied before normalization and boost. Empty: none."
+msgstr "FFmpeg-ի ձայնային ֆիլտրերի շղթա (libavfilter շարահյուսություն), կիրառվում է նորմալացումից և ուժեղացումից առաջ։ Դատարկ՝ ոչինչ։"
+
+msgid "The filter chain is valid."
+msgstr "Ֆիլտրերի շղթան վավեր է։"
+
+msgid "Error: %1"
+msgstr "Սխալ՝ %1"
+
+msgid "The player can then be controlled from a browser at http://localhost:PORT/. Anyone who can reach the port can control playback, so only allow other computers on a network you trust."
+msgstr "Այդ դեպքում նվագարկիչը կարելի է կառավարել դիտարկիչից հետևյալ հասցեով՝ http://localhost:PORT/. Յուրաքանչյուր ոք, ով կարող է հասնել պորտին, կարող է կառավարել նվագարկումը, ուստի թույլ տվեք այլ համակարգիչներ միայն ձեր վստահելի ցանցում։"
+
+msgid "Auto-load subtitle files next to the video"
+msgstr "Ավտոմատ բեռնել տեսաֆայլի կողքի տողագրի ֆայլերը"
+
+msgid "e.g. eng rus"
+msgstr "օր․՝ eng rus"
+
+msgid "Preferred subtitle languages:"
+msgstr "Նախընտրելի տողագրի լեզուներ՝"
+
+msgid "Encoding of non-Unicode files:"
+msgstr "Ոչ Unicode ֆայլերի կոդավորում՝"
+
+msgid "Text size:"
+msgstr "Տեքստի չափ՝"
+
+msgid "Vertical position:"
+msgstr "Ուղղահայաց դիրք՝"
+
+msgid "OpenSubtitles.com API key:"
+msgstr "OpenSubtitles.com API բանալի՝"
+
+msgid "Use this style for plain text subtitles (applies to newly opened files):"
+msgstr "Օգտագործել այս ոճը պարզ տեքստային տողագրի համար (կիրառվում է նոր բացվող ֆայլերի վրա)՝"
+
+msgid "Bold"
+msgstr "Թավ"
+
+msgid "Text color:"
+msgstr "Տեքստի գույն՝"
+
+msgid "Outline color:"
+msgstr "Եզրագծի գույն՝"
+
+msgid "Outline width (x0.1):"
+msgstr "Եզրագծի հաստություն (x0.1)՝"
+
+msgid "Shadow depth (x0.1):"
+msgstr "Ստվերի խորություն (x0.1)՝"
+
+msgid "Reset All to Defaults"
+msgstr "Վերակայել բոլորը լռելյայնի"
+
+msgid "&Add Files..."
+msgstr "Ավելացնել ֆայլեր..."
+
+msgid "&Open Playlist..."
+msgstr "Բացել նվագացանկ..."
+
+msgid "Open Playlist"
+msgstr "Բացել նվագացանկ"
+
+msgid "Playlists (*.m3u *.m3u8 *.mpcpl)"
+msgstr "Նվագացանկեր (*.m3u *.m3u8 *.mpcpl)"
+
+msgid "Save Playlist"
+msgstr "Պահել նվագացանկը"
+
+msgid "M3U playlist (*.m3u8 *.m3u)"
+msgstr "M3U նվագացանկ (*.m3u8 *.m3u)"
+
+msgid "Open Shader Folder"
+msgstr "Բացել շեյդերների պանակը"
+
+msgid "Double-click a shader to add it to the pre-resize list. Own shaders are GLSL files (*.glsl) in the shader folder."
+msgstr "Կրկնակի սեղմեք շեյդերի վրա՝ այն չափափոխությունից առաջ ցանկում ավելացնելու համար։ Սեփական շեյդերները GLSL ֆայլեր են (*.glsl) շեյդերների պանակում։"
+
+msgid "Move the following lines too"
+msgstr "Տեղափոխել նաև հաջորդ տողերը"
+
+msgid "Search"
+msgstr "Որոնել"
+
+msgid "Match"
+msgstr "Համընկնում"
+
+msgid "Enter your OpenSubtitles.com API key in Options > Subtitles first."
+msgstr "Նախ մուտքագրեք OpenSubtitles.com API բանալին Ընտրանքներ > Տողագիր բաժնում։"
+
+msgid "Searching..."
+msgstr "Որոնում..."
+
+msgid "Exact"
+msgstr "Ճշգրիտ"
+
+msgid "%n subtitle(s) found"
+msgstr "Գտնվեց %n տողագիր"
+
+msgid "Downloading..."
+msgstr "Ներբեռնում..."
+
+msgid "the service returned no download link"
+msgstr "ծառայությունը ներբեռնման հղում չվերադարձրեց"
+
+msgid "The subtitle file could not be saved."
+msgstr "Տողագրի ֆայլը հնարավոր չեղավ պահել։"

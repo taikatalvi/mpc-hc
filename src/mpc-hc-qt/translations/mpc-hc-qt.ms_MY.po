@@ -1,0 +1,422 @@
+# Translation of the strings that only exist in the Qt version of MPC-HC.
+# The strings shared with the Windows version come from src/mpc-hc/mpcresources/PO.
+msgid ""
+msgstr ""
+"Language: ms_MY\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No title sets were found in the VIDEO_TS folder."
+msgstr "Tiada set tajuk ditemui dalam folder VIDEO_TS."
+
+msgid "No streams were found in the BDMV folder."
+msgstr "Tiada strim ditemui dalam folder BDMV."
+
+msgid "The folder contains neither a VIDEO_TS nor a BDMV directory."
+msgstr "Folder ini tidak mengandungi direktori VIDEO_TS mahupun BDMV."
+
+msgid "The file could not be opened."
+msgstr "Fail tidak dapat dibuka."
+
+msgid "File Name: %1"
+msgstr "Nama Fail: %1"
+
+msgid "File Size: %1"
+msgstr "Saiz Fail: %1"
+
+msgid "Resolution: %1x%2"
+msgstr "Resolusi: %1x%2"
+
+msgid "Duration: %1"
+msgstr "Tempoh: %1"
+
+msgid "The file has no video stream to take thumbnails from."
+msgstr "Fail tidak mempunyai strim video untuk mengambil imej kecil."
+
+msgid "This build of FFmpeg has no \"%1\" input device."
+msgstr "Binaan FFmpeg ini tidak mempunyai peranti input \"%1\"."
+
+msgid "The file contains no playable audio or video streams."
+msgstr "Fail tidak mengandungi strim audio atau video yang boleh dimainkan."
+
+msgid "Chapter %1"
+msgstr "Bab %1"
+
+msgid "Video filters: %1"
+msgstr "Penapis video: %1"
+
+msgid "Audio filters: %1"
+msgstr "Penapis audio: %1"
+
+msgid "Video and audio devices cannot be opened together: the audio device is used when no video device is selected."
+msgstr "Peranti video dan audio tidak boleh dibuka serentak: peranti audio digunakan apabila tiada peranti video dipilih."
+
+msgid "FFmpeg input device:"
+msgstr "Peranti input FFmpeg:"
+
+msgid "In"
+msgstr "Masuk"
+
+msgid "Out"
+msgstr "Keluar"
+
+msgid "Set In"
+msgstr "Tetapkan Titik Masuk"
+
+msgid "Set Out"
+msgstr "Tetapkan Titik Keluar"
+
+msgid "New Clip"
+msgstr "Klip Baharu"
+
+msgid "The edit list could not be saved."
+msgstr "Senarai suntingan tidak dapat disimpan."
+
+msgid "Edit list saved: %1"
+msgstr "Senarai suntingan disimpan: %1"
+
+msgid "Media files (%1);;Playlists (*.m3u *.m3u8 *.mpcpl);;All files (*)"
+msgstr "Fail media (%1);;Senarai main (*.m3u *.m3u8 *.mpcpl);;Semua fail (*)"
+
+msgid "Add Files"
+msgstr "Tambah Fail"
+
+msgid "&Open File/URL..."
+msgstr "&Buka Fail/URL..."
+
+msgid "Full Screen (secondary)"
+msgstr "Skrin Penuh (sekunder)"
+
+msgid "Rotate Clockwise"
+msgstr "Putar Ikut Arah Jam"
+
+msgid "Rotate Counterclockwise"
+msgstr "Putar Lawan Arah Jam"
+
+msgid "Off"
+msgstr "Mati"
+
+msgid "Bicubic"
+msgstr "Bikubik"
+
+msgid "Toggle Pre-Resize Shaders"
+msgstr "Togol Shader Pra-Ubah Saiz"
+
+msgid "Toggle Post-Resize Shaders"
+msgstr "Togol Shader Pasca-Ubah Saiz"
+
+msgid "Normalize: On"
+msgstr "Normalisasi: Hidup"
+
+msgid "Normalize: Off"
+msgstr "Normalisasi: Mati"
+
+msgid "Frame Step Back"
+msgstr "Undur Satu Bingkai"
+
+msgid "Previous Audio Track"
+msgstr "Trek Audio Sebelumnya"
+
+msgid "Previous Subtitle Track"
+msgstr "Trek Sari Kata Sebelumnya"
+
+msgid "Subtitles On/Off"
+msgstr "Sari Kata Hidup/Mati"
+
+msgid "Go to Previous Subtitle"
+msgstr "Ke Sari Kata Sebelumnya"
+
+msgid "Go to Next Subtitle"
+msgstr "Ke Sari Kata Seterusnya"
+
+msgid "Added to favorites"
+msgstr "Ditambah ke kegemaran"
+
+msgid "Deinterlacing"
+msgstr "Nyahjalinan"
+
+msgid "Color"
+msgstr "Warna"
+
+msgid "(empty)"
+msgstr "(kosong)"
+
+msgid "(none)"
+msgstr "(tiada)"
+
+msgid "&No subtitles"
+msgstr "&Tiada sari kata"
+
+msgid "Subtitles loaded"
+msgstr "Sari kata dimuatkan"
+
+msgid "Failed to load subtitles"
+msgstr "Gagal memuatkan sari kata"
+
+msgid "Invalid device address"
+msgstr "Alamat peranti tidak sah"
+
+msgid "Subtitle files (%1);;All files (*)"
+msgstr "Fail sari kata (%1);;Semua fail (*)"
+
+msgid "The subtitle file could not be loaded."
+msgstr "Fail sari kata tidak dapat dimuatkan."
+
+msgid "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+msgstr "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+
+msgid "Image saved: %1"
+msgstr "Imej disimpan: %1"
+
+msgid "Failed to save the image"
+msgstr "Gagal menyimpan imej"
+
+msgid "Failed to open %1: %2"
+msgstr "Gagal membuka %1: %2"
+
+msgid "Failed to open the file.\n\n%1\n\n%2"
+msgstr "Gagal membuka fail.\n\n%1\n\n%2"
+
+msgid "The system action could not be started"
+msgstr "Tindakan sistem tidak dapat dimulakan"
+
+msgid "Time (hh:mm:ss.ms):"
+msgstr "Masa (hh:mm:ss.ms):"
+
+msgid "Speed: %1x"
+msgstr "Kelajuan: %1x"
+
+msgid "Volume: %1%"
+msgstr "Kelantangan: %1%"
+
+msgid "Audio delay: %1 ms"
+msgstr "Lengah audio: %1 ms"
+
+msgid "Subtitle delay: %1 ms"
+msgstr "Lengah sari kata: %1 ms"
+
+msgid "Audio: %1"
+msgstr "Audio: %1"
+
+msgid "Subtitles: off"
+msgstr "Sari kata: mati"
+
+msgid "Subtitles: %1"
+msgstr "Sari kata: %1"
+
+msgid "Subtitles: on"
+msgstr "Sari kata: hidup"
+
+msgid "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema for macOS and Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>This program is free software licensed under the GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+msgstr "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema untuk macOS dan Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>Program ini ialah perisian bebas berlesen GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+
+msgid "About MPC-HC"
+msgstr "Perihal MPC-HC"
+
+msgid "Only local files can be copied"
+msgstr "Hanya fail setempat boleh disalin"
+
+msgid "Copy saved: %1"
+msgstr "Salinan disimpan: %1"
+
+msgid "Failed to save the copy"
+msgstr "Gagal menyimpan salinan"
+
+msgid "JPEG (*.jpg);;PNG (*.png)"
+msgstr "JPEG (*.jpg);;PNG (*.png)"
+
+msgid "Thumbnails saved: %1"
+msgstr "Imej kecil disimpan: %1"
+
+msgid "Only text subtitles can be saved"
+msgstr "Hanya sari kata teks boleh disimpan"
+
+msgid "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+msgstr "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+
+msgid "Subtitles saved: %1"
+msgstr "Sari kata disimpan: %1"
+
+msgid "Failed to save the subtitles"
+msgstr "Gagal menyimpan sari kata"
+
+msgid "Post-resize shaders"
+msgstr "Shader pasca-ubah saiz"
+
+msgid "Pre-resize shaders"
+msgstr "Shader pra-ubah saiz"
+
+msgid "On"
+msgstr "Hidup"
+
+msgid "Shader preset: %1"
+msgstr "Pratetap shader: %1"
+
+msgid "Volume boost: %1%"
+msgstr "Penggalak kelantangan: %1%"
+
+msgid "Album"
+msgstr "Album"
+
+msgid "Date"
+msgstr "Tarikh"
+
+msgid "Web interface: port %1 is not available"
+msgstr "Antara muka web: port %1 tidak tersedia"
+
+msgid "Web Interface"
+msgstr "Antara Muka Web"
+
+msgid "Keys"
+msgstr "Kekunci"
+
+msgid "Show OSD"
+msgstr "Papar OSD"
+
+msgid "The language changes after the player is restarted."
+msgstr "Bahasa berubah selepas pemain dimulakan semula."
+
+msgid "Use hardware video decoding when available"
+msgstr "Gunakan penyahkodan video perkakasan apabila tersedia"
+
+msgid "e.g. eng jpn"
+msgstr "cth. eng jpn"
+
+msgid "Auto (x2)"
+msgstr "Auto (x2)"
+
+msgid "Preferred audio languages:"
+msgstr "Bahasa audio pilihan:"
+
+msgid "Small jump:"
+msgstr "Lompatan kecil:"
+
+msgid "Medium jump:"
+msgstr "Lompatan sederhana:"
+
+msgid "Large jump:"
+msgstr "Lompatan besar:"
+
+msgid "Use the speaker layout of the output device (5.1 / 7.1)"
+msgstr "Gunakan susun atur pembesar suara peranti output (5.1 / 7.1)"
+
+msgid "Without this option the sound is downmixed to stereo."
+msgstr "Tanpa pilihan ini, bunyi dicampur turun ke stereo."
+
+msgid "The mapping replaces the standard downmix while the sound is played in stereo."
+msgstr "Pemetaan ini menggantikan campuran turun piawai semasa bunyi dimainkan dalam stereo."
+
+msgid "Deinterlacing:"
+msgstr "Nyahjalinan:"
+
+msgid "FFmpeg video filter chain (libavfilter syntax), applied to the decoded frames. Empty: none."
+msgstr "Rantaian penapis video FFmpeg (sintaks libavfilter), digunakan pada bingkai yang dinyahkod. Kosong: tiada."
+
+msgid "FFmpeg audio filter chain (libavfilter syntax), applied before normalization and boost. Empty: none."
+msgstr "Rantaian penapis audio FFmpeg (sintaks libavfilter), digunakan sebelum normalisasi dan penggalakan. Kosong: tiada."
+
+msgid "The filter chain is valid."
+msgstr "Rantaian penapis adalah sah."
+
+msgid "Error: %1"
+msgstr "Ralat: %1"
+
+msgid "The player can then be controlled from a browser at http://localhost:PORT/. Anyone who can reach the port can control playback, so only allow other computers on a network you trust."
+msgstr "Pemain kemudian boleh dikawal daripada pelayar di http://localhost:PORT/. Sesiapa yang boleh mencapai port ini boleh mengawal pemainan, jadi benarkan hanya komputer lain dalam rangkaian yang anda percayai."
+
+msgid "Auto-load subtitle files next to the video"
+msgstr "Muatkan fail sari kata di sebelah video secara automatik"
+
+msgid "e.g. eng rus"
+msgstr "cth. eng rus"
+
+msgid "Preferred subtitle languages:"
+msgstr "Bahasa sari kata pilihan:"
+
+msgid "Encoding of non-Unicode files:"
+msgstr "Pengekodan fail bukan Unicode:"
+
+msgid "Text size:"
+msgstr "Saiz teks:"
+
+msgid "Vertical position:"
+msgstr "Kedudukan menegak:"
+
+msgid "OpenSubtitles.com API key:"
+msgstr "Kunci API OpenSubtitles.com:"
+
+msgid "Use this style for plain text subtitles (applies to newly opened files):"
+msgstr "Gunakan gaya ini untuk sari kata teks biasa (digunakan pada fail yang baru dibuka):"
+
+msgid "Bold"
+msgstr "Tebal"
+
+msgid "Text color:"
+msgstr "Warna teks:"
+
+msgid "Outline color:"
+msgstr "Warna garis luar:"
+
+msgid "Outline width (x0.1):"
+msgstr "Lebar garis luar (x0.1):"
+
+msgid "Shadow depth (x0.1):"
+msgstr "Kedalaman bayang (x0.1):"
+
+msgid "Reset All to Defaults"
+msgstr "Set Semula Semua kepada Lalai"
+
+msgid "&Add Files..."
+msgstr "&Tambah Fail..."
+
+msgid "&Open Playlist..."
+msgstr "&Buka Senarai Main..."
+
+msgid "Open Playlist"
+msgstr "Buka Senarai Main"
+
+msgid "Playlists (*.m3u *.m3u8 *.mpcpl)"
+msgstr "Senarai main (*.m3u *.m3u8 *.mpcpl)"
+
+msgid "Save Playlist"
+msgstr "Simpan Senarai Main"
+
+msgid "M3U playlist (*.m3u8 *.m3u)"
+msgstr "Senarai main M3U (*.m3u8 *.m3u)"
+
+msgid "Open Shader Folder"
+msgstr "Buka Folder Shader"
+
+msgid "Double-click a shader to add it to the pre-resize list. Own shaders are GLSL files (*.glsl) in the shader folder."
+msgstr "Klik dua kali pada shader untuk menambahnya ke senarai pra-ubah saiz. Shader sendiri ialah fail GLSL (*.glsl) dalam folder shader."
+
+msgid "Move the following lines too"
+msgstr "Alihkan juga baris berikut"
+
+msgid "Search"
+msgstr "Cari"
+
+msgid "Match"
+msgstr "Padanan"
+
+msgid "Enter your OpenSubtitles.com API key in Options > Subtitles first."
+msgstr "Masukkan kunci API OpenSubtitles.com anda dalam Pilihan > Sari Kata terlebih dahulu."
+
+msgid "Searching..."
+msgstr "Sedang mencari..."
+
+msgid "Exact"
+msgstr "Tepat"
+
+msgid "%n subtitle(s) found"
+msgstr "%n sari kata ditemui"
+
+msgid "Downloading..."
+msgstr "Sedang memuat turun..."
+
+msgid "the service returned no download link"
+msgstr "perkhidmatan tidak memulangkan pautan muat turun"
+
+msgid "The subtitle file could not be saved."
+msgstr "Fail sari kata tidak dapat disimpan."

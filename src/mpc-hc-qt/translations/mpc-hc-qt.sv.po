@@ -1,0 +1,422 @@
+# sv translation of the strings that only exist in the Qt version of MPC-HC.
+# The strings shared with the Windows version come from src/mpc-hc/mpcresources/PO.
+msgid ""
+msgstr ""
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No title sets were found in the VIDEO_TS folder."
+msgstr "Inga titeluppsättningar hittades i mappen VIDEO_TS."
+
+msgid "No streams were found in the BDMV folder."
+msgstr "Inga strömmar hittades i mappen BDMV."
+
+msgid "The folder contains neither a VIDEO_TS nor a BDMV directory."
+msgstr "Mappen innehåller varken en VIDEO_TS- eller en BDMV-katalog."
+
+msgid "The file could not be opened."
+msgstr "Filen kunde inte öppnas."
+
+msgid "File Name: %1"
+msgstr "Filnamn: %1"
+
+msgid "File Size: %1"
+msgstr "Filstorlek: %1"
+
+msgid "Resolution: %1x%2"
+msgstr "Upplösning: %1x%2"
+
+msgid "Duration: %1"
+msgstr "Längd: %1"
+
+msgid "The file has no video stream to take thumbnails from."
+msgstr "Filen har ingen videoström att hämta miniatyrer från."
+
+msgid "This build of FFmpeg has no \"%1\" input device."
+msgstr "Den här versionen av FFmpeg har ingen \"%1\"-indataenhet."
+
+msgid "The file contains no playable audio or video streams."
+msgstr "Filen innehåller inga spelbara ljud- eller videoströmmar."
+
+msgid "Chapter %1"
+msgstr "Kapitel %1"
+
+msgid "Video filters: %1"
+msgstr "Videofilter: %1"
+
+msgid "Audio filters: %1"
+msgstr "Ljudfilter: %1"
+
+msgid "Video and audio devices cannot be opened together: the audio device is used when no video device is selected."
+msgstr "Video- och ljudenheter kan inte öppnas samtidigt: ljudenheten används när ingen videoenhet är vald."
+
+msgid "FFmpeg input device:"
+msgstr "FFmpeg-indataenhet:"
+
+msgid "In"
+msgstr "In"
+
+msgid "Out"
+msgstr "Ut"
+
+msgid "Set In"
+msgstr "Ange In"
+
+msgid "Set Out"
+msgstr "Ange Ut"
+
+msgid "New Clip"
+msgstr "Nytt klipp"
+
+msgid "The edit list could not be saved."
+msgstr "Redigeringslistan kunde inte sparas."
+
+msgid "Edit list saved: %1"
+msgstr "Redigeringslista sparad: %1"
+
+msgid "Media files (%1);;Playlists (*.m3u *.m3u8 *.mpcpl);;All files (*)"
+msgstr "Mediefiler (%1);;Spellistor (*.m3u *.m3u8 *.mpcpl);;Alla filer (*)"
+
+msgid "Add Files"
+msgstr "Lägg till filer"
+
+msgid "&Open File/URL..."
+msgstr "&Öppna fil/URL..."
+
+msgid "Full Screen (secondary)"
+msgstr "Helskärm (sekundär)"
+
+msgid "Rotate Clockwise"
+msgstr "Rotera medurs"
+
+msgid "Rotate Counterclockwise"
+msgstr "Rotera moturs"
+
+msgid "Off"
+msgstr "Av"
+
+msgid "Bicubic"
+msgstr "Bikubisk"
+
+msgid "Toggle Pre-Resize Shaders"
+msgstr "Växla shaders före storleksändring"
+
+msgid "Toggle Post-Resize Shaders"
+msgstr "Växla shaders efter storleksändring"
+
+msgid "Normalize: On"
+msgstr "Normalisera: På"
+
+msgid "Normalize: Off"
+msgstr "Normalisera: Av"
+
+msgid "Frame Step Back"
+msgstr "Bildruta bakåt"
+
+msgid "Previous Audio Track"
+msgstr "Föregående ljudspår"
+
+msgid "Previous Subtitle Track"
+msgstr "Föregående undertextspår"
+
+msgid "Subtitles On/Off"
+msgstr "Undertexter på/av"
+
+msgid "Go to Previous Subtitle"
+msgstr "Gå till föregående undertext"
+
+msgid "Go to Next Subtitle"
+msgstr "Gå till nästa undertext"
+
+msgid "Added to favorites"
+msgstr "Tillagd i favoriter"
+
+msgid "Deinterlacing"
+msgstr "Avflätning"
+
+msgid "Color"
+msgstr "Färg"
+
+msgid "(empty)"
+msgstr "(tom)"
+
+msgid "(none)"
+msgstr "(ingen)"
+
+msgid "&No subtitles"
+msgstr "&Inga undertexter"
+
+msgid "Subtitles loaded"
+msgstr "Undertexter inlästa"
+
+msgid "Failed to load subtitles"
+msgstr "Det gick inte att läsa in undertexter"
+
+msgid "Invalid device address"
+msgstr "Ogiltig enhetsadress"
+
+msgid "Subtitle files (%1);;All files (*)"
+msgstr "Undertextfiler (%1);;Alla filer (*)"
+
+msgid "The subtitle file could not be loaded."
+msgstr "Undertextfilen kunde inte läsas in."
+
+msgid "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+msgstr "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+
+msgid "Image saved: %1"
+msgstr "Bild sparad: %1"
+
+msgid "Failed to save the image"
+msgstr "Det gick inte att spara bilden"
+
+msgid "Failed to open %1: %2"
+msgstr "Det gick inte att öppna %1: %2"
+
+msgid "Failed to open the file.\n\n%1\n\n%2"
+msgstr "Det gick inte att öppna filen.\n\n%1\n\n%2"
+
+msgid "The system action could not be started"
+msgstr "Systemåtgärden kunde inte startas"
+
+msgid "Time (hh:mm:ss.ms):"
+msgstr "Tid (hh:mm:ss.ms):"
+
+msgid "Speed: %1x"
+msgstr "Hastighet: %1x"
+
+msgid "Volume: %1%"
+msgstr "Volym: %1%"
+
+msgid "Audio delay: %1 ms"
+msgstr "Ljudfördröjning: %1 ms"
+
+msgid "Subtitle delay: %1 ms"
+msgstr "Undertextfördröjning: %1 ms"
+
+msgid "Audio: %1"
+msgstr "Ljud: %1"
+
+msgid "Subtitles: off"
+msgstr "Undertexter: av"
+
+msgid "Subtitles: %1"
+msgstr "Undertexter: %1"
+
+msgid "Subtitles: on"
+msgstr "Undertexter: på"
+
+msgid "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema for macOS and Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>This program is free software licensed under the GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+msgstr "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema för macOS och Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>Det här programmet är fri programvara under licensen GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+
+msgid "About MPC-HC"
+msgstr "Om MPC-HC"
+
+msgid "Only local files can be copied"
+msgstr "Endast lokala filer kan kopieras"
+
+msgid "Copy saved: %1"
+msgstr "Kopia sparad: %1"
+
+msgid "Failed to save the copy"
+msgstr "Det gick inte att spara kopian"
+
+msgid "JPEG (*.jpg);;PNG (*.png)"
+msgstr "JPEG (*.jpg);;PNG (*.png)"
+
+msgid "Thumbnails saved: %1"
+msgstr "Miniatyrer sparade: %1"
+
+msgid "Only text subtitles can be saved"
+msgstr "Endast textundertexter kan sparas"
+
+msgid "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+msgstr "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+
+msgid "Subtitles saved: %1"
+msgstr "Undertexter sparade: %1"
+
+msgid "Failed to save the subtitles"
+msgstr "Det gick inte att spara undertexterna"
+
+msgid "Post-resize shaders"
+msgstr "Shaders efter storleksändring"
+
+msgid "Pre-resize shaders"
+msgstr "Shaders före storleksändring"
+
+msgid "On"
+msgstr "På"
+
+msgid "Shader preset: %1"
+msgstr "Shaderförval: %1"
+
+msgid "Volume boost: %1%"
+msgstr "Volymförstärkning: %1%"
+
+msgid "Album"
+msgstr "Album"
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Web interface: port %1 is not available"
+msgstr "Webbgränssnitt: port %1 är inte tillgänglig"
+
+msgid "Web Interface"
+msgstr "Webbgränssnitt"
+
+msgid "Keys"
+msgstr "Tangenter"
+
+msgid "Show OSD"
+msgstr "Visa OSD"
+
+msgid "The language changes after the player is restarted."
+msgstr "Språket ändras när spelaren har startats om."
+
+msgid "Use hardware video decoding when available"
+msgstr "Använd maskinvaruavkodning av video när det är möjligt"
+
+msgid "e.g. eng jpn"
+msgstr "t.ex. eng jpn"
+
+msgid "Auto (x2)"
+msgstr "Auto (x2)"
+
+msgid "Preferred audio languages:"
+msgstr "Önskade ljudspråk:"
+
+msgid "Small jump:"
+msgstr "Litet hopp:"
+
+msgid "Medium jump:"
+msgstr "Medelstort hopp:"
+
+msgid "Large jump:"
+msgstr "Stort hopp:"
+
+msgid "Use the speaker layout of the output device (5.1 / 7.1)"
+msgstr "Använd utdataenhetens högtalarlayout (5.1 / 7.1)"
+
+msgid "Without this option the sound is downmixed to stereo."
+msgstr "Utan det här alternativet nedmixas ljudet till stereo."
+
+msgid "The mapping replaces the standard downmix while the sound is played in stereo."
+msgstr "Mappningen ersätter standardnedmixningen när ljudet spelas upp i stereo."
+
+msgid "Deinterlacing:"
+msgstr "Avflätning:"
+
+msgid "FFmpeg video filter chain (libavfilter syntax), applied to the decoded frames. Empty: none."
+msgstr "FFmpeg-videofilterkedja (libavfilter-syntax) som tillämpas på avkodade bildrutor. Tomt: inget."
+
+msgid "FFmpeg audio filter chain (libavfilter syntax), applied before normalization and boost. Empty: none."
+msgstr "FFmpeg-ljudfilterkedja (libavfilter-syntax) som tillämpas före normalisering och förstärkning. Tomt: inget."
+
+msgid "The filter chain is valid."
+msgstr "Filterkedjan är giltig."
+
+msgid "Error: %1"
+msgstr "Fel: %1"
+
+msgid "The player can then be controlled from a browser at http://localhost:PORT/. Anyone who can reach the port can control playback, so only allow other computers on a network you trust."
+msgstr "Spelaren kan då styras från en webbläsare på http://localhost:PORT/. Alla som når porten kan styra uppspelningen, så tillåt endast andra datorer i ett nätverk du litar på."
+
+msgid "Auto-load subtitle files next to the video"
+msgstr "Läs automatiskt in undertextfiler bredvid videon"
+
+msgid "e.g. eng rus"
+msgstr "t.ex. eng rus"
+
+msgid "Preferred subtitle languages:"
+msgstr "Önskade undertextspråk:"
+
+msgid "Encoding of non-Unicode files:"
+msgstr "Kodning av icke-Unicode-filer:"
+
+msgid "Text size:"
+msgstr "Textstorlek:"
+
+msgid "Vertical position:"
+msgstr "Vertikal position:"
+
+msgid "OpenSubtitles.com API key:"
+msgstr "API-nyckel för OpenSubtitles.com:"
+
+msgid "Use this style for plain text subtitles (applies to newly opened files):"
+msgstr "Använd den här stilen för undertexter i vanlig text (gäller nyligen öppnade filer):"
+
+msgid "Bold"
+msgstr "Fet"
+
+msgid "Text color:"
+msgstr "Textfärg:"
+
+msgid "Outline color:"
+msgstr "Konturfärg:"
+
+msgid "Outline width (x0.1):"
+msgstr "Konturbredd (x0.1):"
+
+msgid "Shadow depth (x0.1):"
+msgstr "Skuggdjup (x0.1):"
+
+msgid "Reset All to Defaults"
+msgstr "Återställ allt till standard"
+
+msgid "&Add Files..."
+msgstr "&Lägg till filer..."
+
+msgid "&Open Playlist..."
+msgstr "&Öppna spellista..."
+
+msgid "Open Playlist"
+msgstr "Öppna spellista"
+
+msgid "Playlists (*.m3u *.m3u8 *.mpcpl)"
+msgstr "Spellistor (*.m3u *.m3u8 *.mpcpl)"
+
+msgid "Save Playlist"
+msgstr "Spara spellista"
+
+msgid "M3U playlist (*.m3u8 *.m3u)"
+msgstr "M3U-spellista (*.m3u8 *.m3u)"
+
+msgid "Open Shader Folder"
+msgstr "Öppna shadermappen"
+
+msgid "Double-click a shader to add it to the pre-resize list. Own shaders are GLSL files (*.glsl) in the shader folder."
+msgstr "Dubbelklicka på en shader för att lägga till den i listan före storleksändring. Egna shaders är GLSL-filer (*.glsl) i shadermappen."
+
+msgid "Move the following lines too"
+msgstr "Flytta även de följande raderna"
+
+msgid "Search"
+msgstr "Sök"
+
+msgid "Match"
+msgstr "Matchning"
+
+msgid "Enter your OpenSubtitles.com API key in Options > Subtitles first."
+msgstr "Ange först din API-nyckel för OpenSubtitles.com under Alternativ > Undertexter."
+
+msgid "Searching..."
+msgstr "Söker..."
+
+msgid "Exact"
+msgstr "Exakt"
+
+msgid "%n subtitle(s) found"
+msgstr "%n undertext(er) hittades"
+
+msgid "Downloading..."
+msgstr "Laddar ned..."
+
+msgid "the service returned no download link"
+msgstr "tjänsten returnerade ingen nedladdningslänk"
+
+msgid "The subtitle file could not be saved."
+msgstr "Undertextfilen kunde inte sparas."

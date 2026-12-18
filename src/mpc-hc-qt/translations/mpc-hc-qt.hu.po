@@ -1,0 +1,422 @@
+# hu translation of the strings that only exist in the Qt version of MPC-HC.
+# The strings shared with the Windows version come from src/mpc-hc/mpcresources/PO.
+msgid ""
+msgstr ""
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No title sets were found in the VIDEO_TS folder."
+msgstr "A VIDEO_TS mappában nem található címkészlet."
+
+msgid "No streams were found in the BDMV folder."
+msgstr "A BDMV mappában nem találhatók adatfolyamok."
+
+msgid "The folder contains neither a VIDEO_TS nor a BDMV directory."
+msgstr "A mappa nem tartalmaz sem VIDEO_TS, sem BDMV könyvtárat."
+
+msgid "The file could not be opened."
+msgstr "A fájl nem nyitható meg."
+
+msgid "File Name: %1"
+msgstr "Fájlnév: %1"
+
+msgid "File Size: %1"
+msgstr "Fájlméret: %1"
+
+msgid "Resolution: %1x%2"
+msgstr "Felbontás: %1x%2"
+
+msgid "Duration: %1"
+msgstr "Időtartam: %1"
+
+msgid "The file has no video stream to take thumbnails from."
+msgstr "A fájlban nincs videófolyam, amelyből bélyegképek készíthetők."
+
+msgid "This build of FFmpeg has no \"%1\" input device."
+msgstr "Az FFmpeg ezen buildje nem rendelkezik \"%1\" bemeneti eszközzel."
+
+msgid "The file contains no playable audio or video streams."
+msgstr "A fájl nem tartalmaz lejátszható hang- vagy videófolyamot."
+
+msgid "Chapter %1"
+msgstr "%1. fejezet"
+
+msgid "Video filters: %1"
+msgstr "Videószűrők: %1"
+
+msgid "Audio filters: %1"
+msgstr "Hangszűrők: %1"
+
+msgid "Video and audio devices cannot be opened together: the audio device is used when no video device is selected."
+msgstr "A videó- és hangeszközök nem nyithatók meg együtt: ha nincs videóeszköz kiválasztva, a hangeszköz lesz használatban."
+
+msgid "FFmpeg input device:"
+msgstr "FFmpeg bemeneti eszköz:"
+
+msgid "In"
+msgstr "Kezdet"
+
+msgid "Out"
+msgstr "Vég"
+
+msgid "Set In"
+msgstr "Kezdet beállítása"
+
+msgid "Set Out"
+msgstr "Vég beállítása"
+
+msgid "New Clip"
+msgstr "Új klip"
+
+msgid "The edit list could not be saved."
+msgstr "A szerkesztési lista nem menthető."
+
+msgid "Edit list saved: %1"
+msgstr "Szerkesztési lista mentve: %1"
+
+msgid "Media files (%1);;Playlists (*.m3u *.m3u8 *.mpcpl);;All files (*)"
+msgstr "Médiafájlok (%1);;Lejátszási listák (*.m3u *.m3u8 *.mpcpl);;Minden fájl (*)"
+
+msgid "Add Files"
+msgstr "Fájlok hozzáadása"
+
+msgid "&Open File/URL..."
+msgstr "&Fájl/URL megnyitása..."
+
+msgid "Full Screen (secondary)"
+msgstr "Teljes képernyő (másodlagos)"
+
+msgid "Rotate Clockwise"
+msgstr "Forgatás az óramutató járásával megegyezően"
+
+msgid "Rotate Counterclockwise"
+msgstr "Forgatás az óramutató járásával ellentétesen"
+
+msgid "Off"
+msgstr "Ki"
+
+msgid "Bicubic"
+msgstr "Bikubikus"
+
+msgid "Toggle Pre-Resize Shaders"
+msgstr "Átméretezés előtti shaderek be/ki"
+
+msgid "Toggle Post-Resize Shaders"
+msgstr "Átméretezés utáni shaderek be/ki"
+
+msgid "Normalize: On"
+msgstr "Normalizálás: be"
+
+msgid "Normalize: Off"
+msgstr "Normalizálás: ki"
+
+msgid "Frame Step Back"
+msgstr "Képkocka vissza"
+
+msgid "Previous Audio Track"
+msgstr "Előző hangsáv"
+
+msgid "Previous Subtitle Track"
+msgstr "Előző feliratsáv"
+
+msgid "Subtitles On/Off"
+msgstr "Feliratok be/ki"
+
+msgid "Go to Previous Subtitle"
+msgstr "Ugrás az előző feliratra"
+
+msgid "Go to Next Subtitle"
+msgstr "Ugrás a következő feliratra"
+
+msgid "Added to favorites"
+msgstr "Hozzáadva a kedvencekhez"
+
+msgid "Deinterlacing"
+msgstr "Sorfelbontás"
+
+msgid "Color"
+msgstr "Szín"
+
+msgid "(empty)"
+msgstr "(üres)"
+
+msgid "(none)"
+msgstr "(nincs)"
+
+msgid "&No subtitles"
+msgstr "&Nincs felirat"
+
+msgid "Subtitles loaded"
+msgstr "Feliratok betöltve"
+
+msgid "Failed to load subtitles"
+msgstr "A feliratok betöltése sikertelen"
+
+msgid "Invalid device address"
+msgstr "Érvénytelen eszközcím"
+
+msgid "Subtitle files (%1);;All files (*)"
+msgstr "Feliratfájlok (%1);;Minden fájl (*)"
+
+msgid "The subtitle file could not be loaded."
+msgstr "A feliratfájl nem tölthető be."
+
+msgid "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+msgstr "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+
+msgid "Image saved: %1"
+msgstr "Kép mentve: %1"
+
+msgid "Failed to save the image"
+msgstr "A kép mentése sikertelen"
+
+msgid "Failed to open %1: %2"
+msgstr "%1 megnyitása sikertelen: %2"
+
+msgid "Failed to open the file.\n\n%1\n\n%2"
+msgstr "A fájl megnyitása sikertelen.\n\n%1\n\n%2"
+
+msgid "The system action could not be started"
+msgstr "A rendszerművelet nem indítható el"
+
+msgid "Time (hh:mm:ss.ms):"
+msgstr "Idő (hh:mm:ss.ms):"
+
+msgid "Speed: %1x"
+msgstr "Sebesség: %1x"
+
+msgid "Volume: %1%"
+msgstr "Hangerő: %1%"
+
+msgid "Audio delay: %1 ms"
+msgstr "Hangkésleltetés: %1 ms"
+
+msgid "Subtitle delay: %1 ms"
+msgstr "Feliratkésleltetés: %1 ms"
+
+msgid "Audio: %1"
+msgstr "Hang: %1"
+
+msgid "Subtitles: off"
+msgstr "Feliratok: ki"
+
+msgid "Subtitles: %1"
+msgstr "Feliratok: %1"
+
+msgid "Subtitles: on"
+msgstr "Feliratok: be"
+
+msgid "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema for macOS and Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>This program is free software licensed under the GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+msgstr "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema macOS-re és Linuxra.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>Ez a program szabad szoftver, a GNU GPL v3 licenc alatt.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+
+msgid "About MPC-HC"
+msgstr "Az MPC-HC névjegye"
+
+msgid "Only local files can be copied"
+msgstr "Csak helyi fájlok másolhatók"
+
+msgid "Copy saved: %1"
+msgstr "Másolat mentve: %1"
+
+msgid "Failed to save the copy"
+msgstr "A másolat mentése sikertelen"
+
+msgid "JPEG (*.jpg);;PNG (*.png)"
+msgstr "JPEG (*.jpg);;PNG (*.png)"
+
+msgid "Thumbnails saved: %1"
+msgstr "Bélyegképek mentve: %1"
+
+msgid "Only text subtitles can be saved"
+msgstr "Csak szöveges feliratok menthetők"
+
+msgid "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+msgstr "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+
+msgid "Subtitles saved: %1"
+msgstr "Feliratok mentve: %1"
+
+msgid "Failed to save the subtitles"
+msgstr "A feliratok mentése sikertelen"
+
+msgid "Post-resize shaders"
+msgstr "Átméretezés utáni shaderek"
+
+msgid "Pre-resize shaders"
+msgstr "Átméretezés előtti shaderek"
+
+msgid "On"
+msgstr "Be"
+
+msgid "Shader preset: %1"
+msgstr "Shader-előbeállítás: %1"
+
+msgid "Volume boost: %1%"
+msgstr "Hangerő-erősítés: %1%"
+
+msgid "Album"
+msgstr "Album"
+
+msgid "Date"
+msgstr "Dátum"
+
+msgid "Web interface: port %1 is not available"
+msgstr "Webes felület: a(z) %1 port nem érhető el"
+
+msgid "Web Interface"
+msgstr "Webes felület"
+
+msgid "Keys"
+msgstr "Billentyűk"
+
+msgid "Show OSD"
+msgstr "OSD megjelenítése"
+
+msgid "The language changes after the player is restarted."
+msgstr "A nyelv a lejátszó újraindítása után változik meg."
+
+msgid "Use hardware video decoding when available"
+msgstr "Hardveres videódekódolás használata, ha elérhető"
+
+msgid "e.g. eng jpn"
+msgstr "pl. eng jpn"
+
+msgid "Auto (x2)"
+msgstr "Auto (x2)"
+
+msgid "Preferred audio languages:"
+msgstr "Előnyben részesített hangnyelvek:"
+
+msgid "Small jump:"
+msgstr "Kis ugrás:"
+
+msgid "Medium jump:"
+msgstr "Közepes ugrás:"
+
+msgid "Large jump:"
+msgstr "Nagy ugrás:"
+
+msgid "Use the speaker layout of the output device (5.1 / 7.1)"
+msgstr "A kimeneti eszköz hangszóró-kiosztásának használata (5.1 / 7.1)"
+
+msgid "Without this option the sound is downmixed to stereo."
+msgstr "Ezen beállítás nélkül a hang sztereóra van lekeverve."
+
+msgid "The mapping replaces the standard downmix while the sound is played in stereo."
+msgstr "A leképezés felváltja a szabványos lekeverést, amikor a hang sztereóban szól."
+
+msgid "Deinterlacing:"
+msgstr "Sorfelbontás:"
+
+msgid "FFmpeg video filter chain (libavfilter syntax), applied to the decoded frames. Empty: none."
+msgstr "FFmpeg videószűrő-lánc (libavfilter szintaxis), a dekódolt képkockákra alkalmazva. Üres: nincs."
+
+msgid "FFmpeg audio filter chain (libavfilter syntax), applied before normalization and boost. Empty: none."
+msgstr "FFmpeg hangszűrő-lánc (libavfilter szintaxis), a normalizálás és az erősítés előtt alkalmazva. Üres: nincs."
+
+msgid "The filter chain is valid."
+msgstr "A szűrőlánc érvényes."
+
+msgid "Error: %1"
+msgstr "Hiba: %1"
+
+msgid "The player can then be controlled from a browser at http://localhost:PORT/. Anyone who can reach the port can control playback, so only allow other computers on a network you trust."
+msgstr "A lejátszó ezután vezérelhető böngészőből a http://localhost:PORT/. címen. Bárki, aki eléri a portot, vezérelheti a lejátszást, ezért más számítógépeket csak megbízható hálózaton engedélyezzen."
+
+msgid "Auto-load subtitle files next to the video"
+msgstr "A videó melletti feliratfájlok automatikus betöltése"
+
+msgid "e.g. eng rus"
+msgstr "pl. eng rus"
+
+msgid "Preferred subtitle languages:"
+msgstr "Előnyben részesített feliratnyelvek:"
+
+msgid "Encoding of non-Unicode files:"
+msgstr "Nem Unicode fájlok kódolása:"
+
+msgid "Text size:"
+msgstr "Szövegméret:"
+
+msgid "Vertical position:"
+msgstr "Függőleges pozíció:"
+
+msgid "OpenSubtitles.com API key:"
+msgstr "OpenSubtitles.com API-kulcs:"
+
+msgid "Use this style for plain text subtitles (applies to newly opened files):"
+msgstr "Ez a stílus használata az egyszerű szöveges feliratokhoz (az újonnan megnyitott fájlokra vonatkozik):"
+
+msgid "Bold"
+msgstr "Félkövér"
+
+msgid "Text color:"
+msgstr "Szövegszín:"
+
+msgid "Outline color:"
+msgstr "Körvonalszín:"
+
+msgid "Outline width (x0.1):"
+msgstr "Körvonalvastagság (x0.1):"
+
+msgid "Shadow depth (x0.1):"
+msgstr "Árnyékmélység (x0.1):"
+
+msgid "Reset All to Defaults"
+msgstr "Minden visszaállítása alapértelmezettre"
+
+msgid "&Add Files..."
+msgstr "&Fájlok hozzáadása..."
+
+msgid "&Open Playlist..."
+msgstr "&Lejátszási lista megnyitása..."
+
+msgid "Open Playlist"
+msgstr "Lejátszási lista megnyitása"
+
+msgid "Playlists (*.m3u *.m3u8 *.mpcpl)"
+msgstr "Lejátszási listák (*.m3u *.m3u8 *.mpcpl)"
+
+msgid "Save Playlist"
+msgstr "Lejátszási lista mentése"
+
+msgid "M3U playlist (*.m3u8 *.m3u)"
+msgstr "M3U lejátszási lista (*.m3u8 *.m3u)"
+
+msgid "Open Shader Folder"
+msgstr "Shader mappa megnyitása"
+
+msgid "Double-click a shader to add it to the pre-resize list. Own shaders are GLSL files (*.glsl) in the shader folder."
+msgstr "Kattintson duplán egy shaderre, hogy felvegye az átméretezés előtti listára. A saját shaderek GLSL fájlok (*.glsl) a shader mappában."
+
+msgid "Move the following lines too"
+msgstr "A következő sorok áthelyezése is"
+
+msgid "Search"
+msgstr "Keresés"
+
+msgid "Match"
+msgstr "Egyezés"
+
+msgid "Enter your OpenSubtitles.com API key in Options > Subtitles first."
+msgstr "Először adja meg az OpenSubtitles.com API-kulcsot a Beállítások > Feliratok alatt."
+
+msgid "Searching..."
+msgstr "Keresés..."
+
+msgid "Exact"
+msgstr "Pontos"
+
+msgid "%n subtitle(s) found"
+msgstr "Talált feliratok: %n"
+
+msgid "Downloading..."
+msgstr "Letöltés..."
+
+msgid "the service returned no download link"
+msgstr "a szolgáltatás nem adott vissza letöltési hivatkozást"
+
+msgid "The subtitle file could not be saved."
+msgstr "A feliratfájl nem menthető."

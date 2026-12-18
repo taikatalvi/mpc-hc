@@ -1,0 +1,422 @@
+# ro translation of the strings that only exist in the Qt version of MPC-HC.
+# The strings shared with the Windows version come from src/mpc-hc/mpcresources/PO.
+msgid ""
+msgstr ""
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No title sets were found in the VIDEO_TS folder."
+msgstr "În folderul VIDEO_TS nu au fost găsite seturi de titluri."
+
+msgid "No streams were found in the BDMV folder."
+msgstr "În folderul BDMV nu au fost găsite fluxuri."
+
+msgid "The folder contains neither a VIDEO_TS nor a BDMV directory."
+msgstr "Folderul nu conține nici directorul VIDEO_TS, nici BDMV."
+
+msgid "The file could not be opened."
+msgstr "Fișierul nu a putut fi deschis."
+
+msgid "File Name: %1"
+msgstr "Nume fișier: %1"
+
+msgid "File Size: %1"
+msgstr "Dimensiune fișier: %1"
+
+msgid "Resolution: %1x%2"
+msgstr "Rezoluție: %1x%2"
+
+msgid "Duration: %1"
+msgstr "Durată: %1"
+
+msgid "The file has no video stream to take thumbnails from."
+msgstr "Fișierul nu are flux video din care să se poată crea miniaturi."
+
+msgid "This build of FFmpeg has no \"%1\" input device."
+msgstr "Această versiune FFmpeg nu are dispozitivul de intrare \"%1\"."
+
+msgid "The file contains no playable audio or video streams."
+msgstr "Fișierul nu conține fluxuri audio sau video redabile."
+
+msgid "Chapter %1"
+msgstr "Capitolul %1"
+
+msgid "Video filters: %1"
+msgstr "Filtre video: %1"
+
+msgid "Audio filters: %1"
+msgstr "Filtre audio: %1"
+
+msgid "Video and audio devices cannot be opened together: the audio device is used when no video device is selected."
+msgstr "Dispozitivele video și audio nu pot fi deschise împreună: când nu este selectat niciun dispozitiv video, se folosește dispozitivul audio."
+
+msgid "FFmpeg input device:"
+msgstr "Dispozitiv de intrare FFmpeg:"
+
+msgid "In"
+msgstr "Început"
+
+msgid "Out"
+msgstr "Sfârșit"
+
+msgid "Set In"
+msgstr "Setează începutul"
+
+msgid "Set Out"
+msgstr "Setează sfârșitul"
+
+msgid "New Clip"
+msgstr "Clip nou"
+
+msgid "The edit list could not be saved."
+msgstr "Lista de editare nu a putut fi salvată."
+
+msgid "Edit list saved: %1"
+msgstr "Lista de editare a fost salvată: %1"
+
+msgid "Media files (%1);;Playlists (*.m3u *.m3u8 *.mpcpl);;All files (*)"
+msgstr "Fișiere media (%1);;Liste de redare (*.m3u *.m3u8 *.mpcpl);;Toate fișierele (*)"
+
+msgid "Add Files"
+msgstr "Adaugă fișiere"
+
+msgid "&Open File/URL..."
+msgstr "&Deschide fișier/URL..."
+
+msgid "Full Screen (secondary)"
+msgstr "Ecran complet (secundar)"
+
+msgid "Rotate Clockwise"
+msgstr "Rotește în sensul acelor de ceasornic"
+
+msgid "Rotate Counterclockwise"
+msgstr "Rotește în sens invers acelor de ceasornic"
+
+msgid "Off"
+msgstr "Dezactivat"
+
+msgid "Bicubic"
+msgstr "Bicubic"
+
+msgid "Toggle Pre-Resize Shaders"
+msgstr "Comută shaderele înainte de redimensionare"
+
+msgid "Toggle Post-Resize Shaders"
+msgstr "Comută shaderele după redimensionare"
+
+msgid "Normalize: On"
+msgstr "Normalizare: activată"
+
+msgid "Normalize: Off"
+msgstr "Normalizare: dezactivată"
+
+msgid "Frame Step Back"
+msgstr "Un cadru înapoi"
+
+msgid "Previous Audio Track"
+msgstr "Pista audio anterioară"
+
+msgid "Previous Subtitle Track"
+msgstr "Pista de subtitrare anterioară"
+
+msgid "Subtitles On/Off"
+msgstr "Subtitrări activate/dezactivate"
+
+msgid "Go to Previous Subtitle"
+msgstr "Mergi la subtitrarea anterioară"
+
+msgid "Go to Next Subtitle"
+msgstr "Mergi la subtitrarea următoare"
+
+msgid "Added to favorites"
+msgstr "Adăugat la favorite"
+
+msgid "Deinterlacing"
+msgstr "Dezîntrețesere"
+
+msgid "Color"
+msgstr "Culoare"
+
+msgid "(empty)"
+msgstr "(gol)"
+
+msgid "(none)"
+msgstr "(niciuna)"
+
+msgid "&No subtitles"
+msgstr "&Fără subtitrări"
+
+msgid "Subtitles loaded"
+msgstr "Subtitrări încărcate"
+
+msgid "Failed to load subtitles"
+msgstr "Subtitrările nu au putut fi încărcate"
+
+msgid "Invalid device address"
+msgstr "Adresă de dispozitiv nevalidă"
+
+msgid "Subtitle files (%1);;All files (*)"
+msgstr "Fișiere de subtitrări (%1);;Toate fișierele (*)"
+
+msgid "The subtitle file could not be loaded."
+msgstr "Fișierul de subtitrări nu a putut fi încărcat."
+
+msgid "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+msgstr "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+
+msgid "Image saved: %1"
+msgstr "Imagine salvată: %1"
+
+msgid "Failed to save the image"
+msgstr "Imaginea nu a putut fi salvată"
+
+msgid "Failed to open %1: %2"
+msgstr "Deschiderea %1 a eșuat: %2"
+
+msgid "Failed to open the file.\n\n%1\n\n%2"
+msgstr "Fișierul nu a putut fi deschis.\n\n%1\n\n%2"
+
+msgid "The system action could not be started"
+msgstr "Acțiunea de sistem nu a putut fi pornită"
+
+msgid "Time (hh:mm:ss.ms):"
+msgstr "Timp (hh:mm:ss.ms):"
+
+msgid "Speed: %1x"
+msgstr "Viteză: %1x"
+
+msgid "Volume: %1%"
+msgstr "Volum: %1%"
+
+msgid "Audio delay: %1 ms"
+msgstr "Întârziere audio: %1 ms"
+
+msgid "Subtitle delay: %1 ms"
+msgstr "Întârziere subtitrări: %1 ms"
+
+msgid "Audio: %1"
+msgstr "Audio: %1"
+
+msgid "Subtitles: off"
+msgstr "Subtitrări: dezactivate"
+
+msgid "Subtitles: %1"
+msgstr "Subtitrări: %1"
+
+msgid "Subtitles: on"
+msgstr "Subtitrări: activate"
+
+msgid "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema for macOS and Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>This program is free software licensed under the GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+msgstr "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema pentru macOS și Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>Acest program este software liber, licențiat sub GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+
+msgid "About MPC-HC"
+msgstr "Despre MPC-HC"
+
+msgid "Only local files can be copied"
+msgstr "Pot fi copiate doar fișierele locale"
+
+msgid "Copy saved: %1"
+msgstr "Copie salvată: %1"
+
+msgid "Failed to save the copy"
+msgstr "Copia nu a putut fi salvată"
+
+msgid "JPEG (*.jpg);;PNG (*.png)"
+msgstr "JPEG (*.jpg);;PNG (*.png)"
+
+msgid "Thumbnails saved: %1"
+msgstr "Miniaturi salvate: %1"
+
+msgid "Only text subtitles can be saved"
+msgstr "Pot fi salvate doar subtitrările text"
+
+msgid "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+msgstr "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+
+msgid "Subtitles saved: %1"
+msgstr "Subtitrări salvate: %1"
+
+msgid "Failed to save the subtitles"
+msgstr "Subtitrările nu au putut fi salvate"
+
+msgid "Post-resize shaders"
+msgstr "Shadere după redimensionare"
+
+msgid "Pre-resize shaders"
+msgstr "Shadere înainte de redimensionare"
+
+msgid "On"
+msgstr "Activat"
+
+msgid "Shader preset: %1"
+msgstr "Presetare shadere: %1"
+
+msgid "Volume boost: %1%"
+msgstr "Amplificare volum: %1%"
+
+msgid "Album"
+msgstr "Album"
+
+msgid "Date"
+msgstr "Dată"
+
+msgid "Web interface: port %1 is not available"
+msgstr "Interfața web: portul %1 nu este disponibil"
+
+msgid "Web Interface"
+msgstr "Interfață web"
+
+msgid "Keys"
+msgstr "Taste"
+
+msgid "Show OSD"
+msgstr "Afișează OSD"
+
+msgid "The language changes after the player is restarted."
+msgstr "Limba se schimbă după repornirea playerului."
+
+msgid "Use hardware video decoding when available"
+msgstr "Folosește decodarea video hardware când este disponibilă"
+
+msgid "e.g. eng jpn"
+msgstr "ex. eng jpn"
+
+msgid "Auto (x2)"
+msgstr "Auto (x2)"
+
+msgid "Preferred audio languages:"
+msgstr "Limbi audio preferate:"
+
+msgid "Small jump:"
+msgstr "Salt mic:"
+
+msgid "Medium jump:"
+msgstr "Salt mediu:"
+
+msgid "Large jump:"
+msgstr "Salt mare:"
+
+msgid "Use the speaker layout of the output device (5.1 / 7.1)"
+msgstr "Folosește configurația difuzoarelor dispozitivului de ieșire (5.1 / 7.1)"
+
+msgid "Without this option the sound is downmixed to stereo."
+msgstr "Fără această opțiune sunetul este mixat în stereo."
+
+msgid "The mapping replaces the standard downmix while the sound is played in stereo."
+msgstr "Maparea înlocuiește mixarea standard când sunetul este redat în stereo."
+
+msgid "Deinterlacing:"
+msgstr "Dezîntrețesere:"
+
+msgid "FFmpeg video filter chain (libavfilter syntax), applied to the decoded frames. Empty: none."
+msgstr "Lanț de filtre video FFmpeg (sintaxă libavfilter), aplicat cadrelor decodate. Gol: niciunul."
+
+msgid "FFmpeg audio filter chain (libavfilter syntax), applied before normalization and boost. Empty: none."
+msgstr "Lanț de filtre audio FFmpeg (sintaxă libavfilter), aplicat înainte de normalizare și amplificare. Gol: niciunul."
+
+msgid "The filter chain is valid."
+msgstr "Lanțul de filtre este valid."
+
+msgid "Error: %1"
+msgstr "Eroare: %1"
+
+msgid "The player can then be controlled from a browser at http://localhost:PORT/. Anyone who can reach the port can control playback, so only allow other computers on a network you trust."
+msgstr "Playerul poate fi apoi controlat dintr-un browser la adresa http://localhost:PORT/. Oricine poate ajunge la port poate controla redarea, așa că permiteți alte computere doar într-o rețea în care aveți încredere."
+
+msgid "Auto-load subtitle files next to the video"
+msgstr "Încarcă automat fișierele de subtitrări de lângă video"
+
+msgid "e.g. eng rus"
+msgstr "ex. eng rus"
+
+msgid "Preferred subtitle languages:"
+msgstr "Limbi preferate pentru subtitrări:"
+
+msgid "Encoding of non-Unicode files:"
+msgstr "Codificarea fișierelor non-Unicode:"
+
+msgid "Text size:"
+msgstr "Dimensiune text:"
+
+msgid "Vertical position:"
+msgstr "Poziție verticală:"
+
+msgid "OpenSubtitles.com API key:"
+msgstr "Cheie API OpenSubtitles.com:"
+
+msgid "Use this style for plain text subtitles (applies to newly opened files):"
+msgstr "Folosește acest stil pentru subtitrările text simplu (se aplică fișierelor nou deschise):"
+
+msgid "Bold"
+msgstr "Aldin"
+
+msgid "Text color:"
+msgstr "Culoare text:"
+
+msgid "Outline color:"
+msgstr "Culoare contur:"
+
+msgid "Outline width (x0.1):"
+msgstr "Grosime contur (x0.1):"
+
+msgid "Shadow depth (x0.1):"
+msgstr "Adâncime umbră (x0.1):"
+
+msgid "Reset All to Defaults"
+msgstr "Resetează tot la valorile implicite"
+
+msgid "&Add Files..."
+msgstr "&Adaugă fișiere..."
+
+msgid "&Open Playlist..."
+msgstr "&Deschide lista de redare..."
+
+msgid "Open Playlist"
+msgstr "Deschide lista de redare"
+
+msgid "Playlists (*.m3u *.m3u8 *.mpcpl)"
+msgstr "Liste de redare (*.m3u *.m3u8 *.mpcpl)"
+
+msgid "Save Playlist"
+msgstr "Salvează lista de redare"
+
+msgid "M3U playlist (*.m3u8 *.m3u)"
+msgstr "Listă de redare M3U (*.m3u8 *.m3u)"
+
+msgid "Open Shader Folder"
+msgstr "Deschide folderul de shadere"
+
+msgid "Double-click a shader to add it to the pre-resize list. Own shaders are GLSL files (*.glsl) in the shader folder."
+msgstr "Faceți dublu clic pe un shader pentru a-l adăuga la lista dinaintea redimensionării. Shaderele proprii sunt fișiere GLSL (*.glsl) din folderul de shadere."
+
+msgid "Move the following lines too"
+msgstr "Mută și liniile următoare"
+
+msgid "Search"
+msgstr "Caută"
+
+msgid "Match"
+msgstr "Potrivire"
+
+msgid "Enter your OpenSubtitles.com API key in Options > Subtitles first."
+msgstr "Introduceți mai întâi cheia API OpenSubtitles.com în Opțiuni > Subtitrări."
+
+msgid "Searching..."
+msgstr "Se caută..."
+
+msgid "Exact"
+msgstr "Exact"
+
+msgid "%n subtitle(s) found"
+msgstr "Subtitrări găsite: %n"
+
+msgid "Downloading..."
+msgstr "Se descarcă..."
+
+msgid "the service returned no download link"
+msgstr "serviciul nu a returnat un link de descărcare"
+
+msgid "The subtitle file could not be saved."
+msgstr "Fișierul de subtitrări nu a putut fi salvat."

@@ -1,0 +1,422 @@
+# pa translation of the strings that only exist in the Qt version of MPC-HC.
+# The strings shared with the Windows version come from src/mpc-hc/mpcresources/PO.
+msgid ""
+msgstr ""
+"Language: pa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No title sets were found in the VIDEO_TS folder."
+msgstr "VIDEO_TS ਫੋਲਡਰ ਵਿੱਚ ਕੋਈ ਟਾਈਟਲ ਸੈੱਟ ਨਹੀਂ ਮਿਲਿਆ।"
+
+msgid "No streams were found in the BDMV folder."
+msgstr "BDMV ਫੋਲਡਰ ਵਿੱਚ ਕੋਈ ਸਟਰੀਮ ਨਹੀਂ ਮਿਲੀ।"
+
+msgid "The folder contains neither a VIDEO_TS nor a BDMV directory."
+msgstr "ਫੋਲਡਰ ਵਿੱਚ ਨਾ VIDEO_TS ਅਤੇ ਨਾ ਹੀ BDMV ਡਾਇਰੈਕਟਰੀ ਹੈ।"
+
+msgid "The file could not be opened."
+msgstr "ਫ਼ਾਈਲ ਨੂੰ ਖੋਲ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ।"
+
+msgid "File Name: %1"
+msgstr "ਫ਼ਾਈਲ ਦਾ ਨਾਂ: %1"
+
+msgid "File Size: %1"
+msgstr "ਫ਼ਾਈਲ ਦਾ ਆਕਾਰ: %1"
+
+msgid "Resolution: %1x%2"
+msgstr "ਰੈਜ਼ੋਲੂਸ਼ਨ: %1x%2"
+
+msgid "Duration: %1"
+msgstr "ਮਿਆਦ: %1"
+
+msgid "The file has no video stream to take thumbnails from."
+msgstr "ਫ਼ਾਈਲ ਵਿੱਚ ਥੰਬਨੇਲ ਲੈਣ ਲਈ ਕੋਈ ਵੀਡੀਓ ਸਟਰੀਮ ਨਹੀਂ ਹੈ।"
+
+msgid "This build of FFmpeg has no \"%1\" input device."
+msgstr "FFmpeg ਦੇ ਇਸ ਬਿਲਡ ਵਿੱਚ \"%1\" ਇਨਪੁੱਟ ਡਿਵਾਈਸ ਨਹੀਂ ਹੈ।"
+
+msgid "The file contains no playable audio or video streams."
+msgstr "ਫ਼ਾਈਲ ਵਿੱਚ ਚਲਾਉਣਯੋਗ ਆਡੀਓ ਜਾਂ ਵੀਡੀਓ ਸਟਰੀਮ ਨਹੀਂ ਹੈ।"
+
+msgid "Chapter %1"
+msgstr "ਅਧਿਆਇ %1"
+
+msgid "Video filters: %1"
+msgstr "ਵੀਡੀਓ ਫਿਲਟਰ: %1"
+
+msgid "Audio filters: %1"
+msgstr "ਆਡੀਓ ਫਿਲਟਰ: %1"
+
+msgid "Video and audio devices cannot be opened together: the audio device is used when no video device is selected."
+msgstr "ਵੀਡੀਓ ਅਤੇ ਆਡੀਓ ਡਿਵਾਈਸ ਇਕੱਠੇ ਨਹੀਂ ਖੋਲ੍ਹੇ ਜਾ ਸਕਦੇ: ਜਦੋਂ ਕੋਈ ਵੀਡੀਓ ਡਿਵਾਈਸ ਨਹੀਂ ਚੁਣਿਆ ਹੁੰਦਾ, ਤਾਂ ਆਡੀਓ ਡਿਵਾਈਸ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।"
+
+msgid "FFmpeg input device:"
+msgstr "FFmpeg ਇਨਪੁੱਟ ਡਿਵਾਈਸ:"
+
+msgid "In"
+msgstr "ਇਨ"
+
+msgid "Out"
+msgstr "ਆਊਟ"
+
+msgid "Set In"
+msgstr "ਇਨ ਸੈੱਟ ਕਰੋ"
+
+msgid "Set Out"
+msgstr "ਆਊਟ ਸੈੱਟ ਕਰੋ"
+
+msgid "New Clip"
+msgstr "ਨਵੀਂ ਕਲਿੱਪ"
+
+msgid "The edit list could not be saved."
+msgstr "ਸੰਪਾਦਨ ਸੂਚੀ ਨੂੰ ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ।"
+
+msgid "Edit list saved: %1"
+msgstr "ਸੰਪਾਦਨ ਸੂਚੀ ਸੰਭਾਲੀ ਗਈ: %1"
+
+msgid "Media files (%1);;Playlists (*.m3u *.m3u8 *.mpcpl);;All files (*)"
+msgstr "ਮੀਡੀਆ ਫ਼ਾਈਲਾਂ (%1);;ਪਲੇਅਲਿਸਟਾਂ (*.m3u *.m3u8 *.mpcpl);;ਸਭ ਫ਼ਾਈਲਾਂ (*)"
+
+msgid "Add Files"
+msgstr "ਫ਼ਾਈਲਾਂ ਸ਼ਾਮਲ ਕਰੋ"
+
+msgid "&Open File/URL..."
+msgstr "ਫ਼ਾਈਲ/URL ਖੋਲ੍ਹੋ..."
+
+msgid "Full Screen (secondary)"
+msgstr "ਪੂਰੀ ਸਕਰੀਨ (ਦੂਜੀ)"
+
+msgid "Rotate Clockwise"
+msgstr "ਘੜੀ ਦੀ ਦਿਸ਼ਾ ਵਿੱਚ ਘੁੰਮਾਓ"
+
+msgid "Rotate Counterclockwise"
+msgstr "ਘੜੀ ਦੀ ਉਲਟ ਦਿਸ਼ਾ ਵਿੱਚ ਘੁੰਮਾਓ"
+
+msgid "Off"
+msgstr "ਬੰਦ"
+
+msgid "Bicubic"
+msgstr "ਬਾਈਕਿਊਬਿਕ"
+
+msgid "Toggle Pre-Resize Shaders"
+msgstr "ਰੀਸਾਈਜ਼ ਤੋਂ ਪਹਿਲਾਂ ਵਾਲੇ ਸ਼ੇਡਰ ਟੌਗਲ ਕਰੋ"
+
+msgid "Toggle Post-Resize Shaders"
+msgstr "ਰੀਸਾਈਜ਼ ਤੋਂ ਬਾਅਦ ਵਾਲੇ ਸ਼ੇਡਰ ਟੌਗਲ ਕਰੋ"
+
+msgid "Normalize: On"
+msgstr "ਨਾਰਮਲਾਈਜ਼: ਚਾਲੂ"
+
+msgid "Normalize: Off"
+msgstr "ਨਾਰਮਲਾਈਜ਼: ਬੰਦ"
+
+msgid "Frame Step Back"
+msgstr "ਫਰੇਮ ਪਿੱਛੇ"
+
+msgid "Previous Audio Track"
+msgstr "ਪਿਛਲਾ ਆਡੀਓ ਟਰੈਕ"
+
+msgid "Previous Subtitle Track"
+msgstr "ਪਿਛਲਾ ਸਬ-ਟਾਈਟਲ ਟਰੈਕ"
+
+msgid "Subtitles On/Off"
+msgstr "ਸਬ-ਟਾਈਟਲ ਚਾਲੂ/ਬੰਦ"
+
+msgid "Go to Previous Subtitle"
+msgstr "ਪਿਛਲੇ ਸਬ-ਟਾਈਟਲ ਉੱਤੇ ਜਾਓ"
+
+msgid "Go to Next Subtitle"
+msgstr "ਅਗਲੇ ਸਬ-ਟਾਈਟਲ ਉੱਤੇ ਜਾਓ"
+
+msgid "Added to favorites"
+msgstr "ਪਸੰਦੀਦਾ ਵਿੱਚ ਸ਼ਾਮਲ ਕੀਤਾ ਗਿਆ"
+
+msgid "Deinterlacing"
+msgstr "ਡੀਇੰਟਰਲੇਸਿੰਗ"
+
+msgid "Color"
+msgstr "ਰੰਗ"
+
+msgid "(empty)"
+msgstr "(ਖਾਲੀ)"
+
+msgid "(none)"
+msgstr "(ਕੋਈ ਨਹੀਂ)"
+
+msgid "&No subtitles"
+msgstr "ਕੋਈ ਸਬ-ਟਾਈਟਲ ਨਹੀਂ"
+
+msgid "Subtitles loaded"
+msgstr "ਸਬ-ਟਾਈਟਲ ਲੋਡ ਹੋ ਗਏ"
+
+msgid "Failed to load subtitles"
+msgstr "ਸਬ-ਟਾਈਟਲ ਲੋਡ ਕਰਨ ਵਿੱਚ ਅਸਫਲ"
+
+msgid "Invalid device address"
+msgstr "ਡਿਵਾਈਸ ਦਾ ਅਵੈਧ ਪਤਾ"
+
+msgid "Subtitle files (%1);;All files (*)"
+msgstr "ਸਬ-ਟਾਈਟਲ ਫ਼ਾਈਲਾਂ (%1);;ਸਭ ਫ਼ਾਈਲਾਂ (*)"
+
+msgid "The subtitle file could not be loaded."
+msgstr "ਸਬ-ਟਾਈਟਲ ਫ਼ਾਈਲ ਲੋਡ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ।"
+
+msgid "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+msgstr "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+
+msgid "Image saved: %1"
+msgstr "ਚਿੱਤਰ ਸੰਭਾਲਿਆ ਗਿਆ: %1"
+
+msgid "Failed to save the image"
+msgstr "ਚਿੱਤਰ ਸੰਭਾਲਣ ਵਿੱਚ ਅਸਫਲ"
+
+msgid "Failed to open %1: %2"
+msgstr "%1 ਨੂੰ ਖੋਲ੍ਹਣ ਵਿੱਚ ਅਸਫਲ: %2"
+
+msgid "Failed to open the file.\n\n%1\n\n%2"
+msgstr "ਫ਼ਾਈਲ ਖੋਲ੍ਹਣ ਵਿੱਚ ਅਸਫਲ।\n\n%1\n\n%2"
+
+msgid "The system action could not be started"
+msgstr "ਸਿਸਟਮ ਕਾਰਵਾਈ ਸ਼ੁਰੂ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ"
+
+msgid "Time (hh:mm:ss.ms):"
+msgstr "ਸਮਾਂ (hh:mm:ss.ms):"
+
+msgid "Speed: %1x"
+msgstr "ਗਤੀ: %1x"
+
+msgid "Volume: %1%"
+msgstr "ਵਾਲੀਅਮ: %1%"
+
+msgid "Audio delay: %1 ms"
+msgstr "ਆਡੀਓ ਦੇਰੀ: %1 ms"
+
+msgid "Subtitle delay: %1 ms"
+msgstr "ਸਬ-ਟਾਈਟਲ ਦੇਰੀ: %1 ms"
+
+msgid "Audio: %1"
+msgstr "ਆਡੀਓ: %1"
+
+msgid "Subtitles: off"
+msgstr "ਸਬ-ਟਾਈਟਲ: ਬੰਦ"
+
+msgid "Subtitles: %1"
+msgstr "ਸਬ-ਟਾਈਟਲ: %1"
+
+msgid "Subtitles: on"
+msgstr "ਸਬ-ਟਾਈਟਲ: ਚਾਲੂ"
+
+msgid "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema for macOS and Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>This program is free software licensed under the GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+msgstr "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema, macOS ਅਤੇ Linux ਲਈ।</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>ਇਹ ਪ੍ਰੋਗਰਾਮ GNU GPL v3 ਲਾਇਸੰਸ ਅਧੀਨ ਮੁਫ਼ਤ ਸਾਫ਼ਟਵੇਅਰ ਹੈ।<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+
+msgid "About MPC-HC"
+msgstr "MPC-HC ਬਾਰੇ"
+
+msgid "Only local files can be copied"
+msgstr "ਸਿਰਫ਼ ਲੋਕਲ ਫ਼ਾਈਲਾਂ ਹੀ ਕਾਪੀ ਕੀਤੀਆਂ ਜਾ ਸਕਦੀਆਂ ਹਨ"
+
+msgid "Copy saved: %1"
+msgstr "ਕਾਪੀ ਸੰਭਾਲੀ ਗਈ: %1"
+
+msgid "Failed to save the copy"
+msgstr "ਕਾਪੀ ਸੰਭਾਲਣ ਵਿੱਚ ਅਸਫਲ"
+
+msgid "JPEG (*.jpg);;PNG (*.png)"
+msgstr "JPEG (*.jpg);;PNG (*.png)"
+
+msgid "Thumbnails saved: %1"
+msgstr "ਥੰਬਨੇਲ ਸੰਭਾਲੇ ਗਏ: %1"
+
+msgid "Only text subtitles can be saved"
+msgstr "ਸਿਰਫ਼ ਟੈਕਸਟ ਸਬ-ਟਾਈਟਲ ਹੀ ਸੰਭਾਲੇ ਜਾ ਸਕਦੇ ਹਨ"
+
+msgid "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+msgstr "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+
+msgid "Subtitles saved: %1"
+msgstr "ਸਬ-ਟਾਈਟਲ ਸੰਭਾਲੇ ਗਏ: %1"
+
+msgid "Failed to save the subtitles"
+msgstr "ਸਬ-ਟਾਈਟਲ ਸੰਭਾਲਣ ਵਿੱਚ ਅਸਫਲ"
+
+msgid "Post-resize shaders"
+msgstr "ਰੀਸਾਈਜ਼ ਤੋਂ ਬਾਅਦ ਵਾਲੇ ਸ਼ੇਡਰ"
+
+msgid "Pre-resize shaders"
+msgstr "ਰੀਸਾਈਜ਼ ਤੋਂ ਪਹਿਲਾਂ ਵਾਲੇ ਸ਼ੇਡਰ"
+
+msgid "On"
+msgstr "ਚਾਲੂ"
+
+msgid "Shader preset: %1"
+msgstr "ਸ਼ੇਡਰ ਪ੍ਰੀਸੈੱਟ: %1"
+
+msgid "Volume boost: %1%"
+msgstr "ਵਾਲੀਅਮ ਬੂਸਟ: %1%"
+
+msgid "Album"
+msgstr "ਐਲਬਮ"
+
+msgid "Date"
+msgstr "ਮਿਤੀ"
+
+msgid "Web interface: port %1 is not available"
+msgstr "ਵੈੱਬ ਇੰਟਰਫੇਸ: ਪੋਰਟ %1 ਉਪਲਬਧ ਨਹੀਂ ਹੈ"
+
+msgid "Web Interface"
+msgstr "ਵੈੱਬ ਇੰਟਰਫੇਸ"
+
+msgid "Keys"
+msgstr "ਕੁੰਜੀਆਂ"
+
+msgid "Show OSD"
+msgstr "OSD ਵਿਖਾਓ"
+
+msgid "The language changes after the player is restarted."
+msgstr "ਪਲੇਅਰ ਨੂੰ ਮੁੜ-ਚਾਲੂ ਕਰਨ ਤੋਂ ਬਾਅਦ ਭਾਸ਼ਾ ਬਦਲੇਗੀ।"
+
+msgid "Use hardware video decoding when available"
+msgstr "ਸੰਭਵ ਹੋਵੇ ਤਾਂ ਹਾਰਡਵੇਅਰ ਵੀਡੀਓ ਡੀਕੋਡਿੰਗ ਵਰਤੋ"
+
+msgid "e.g. eng jpn"
+msgstr "ਜਿਵੇਂ eng jpn"
+
+msgid "Auto (x2)"
+msgstr "ਆਟੋ (x2)"
+
+msgid "Preferred audio languages:"
+msgstr "ਪਸੰਦੀਦਾ ਆਡੀਓ ਭਾਸ਼ਾਵਾਂ:"
+
+msgid "Small jump:"
+msgstr "ਛੋਟੀ ਛਾਲ:"
+
+msgid "Medium jump:"
+msgstr "ਦਰਮਿਆਨੀ ਛਾਲ:"
+
+msgid "Large jump:"
+msgstr "ਵੱਡੀ ਛਾਲ:"
+
+msgid "Use the speaker layout of the output device (5.1 / 7.1)"
+msgstr "ਆਊਟਪੁੱਟ ਡਿਵਾਈਸ ਦਾ ਸਪੀਕਰ ਲੇਆਊਟ ਵਰਤੋ (5.1 / 7.1)"
+
+msgid "Without this option the sound is downmixed to stereo."
+msgstr "ਇਸ ਵਿਕਲਪ ਤੋਂ ਬਿਨਾਂ ਆਵਾਜ਼ ਨੂੰ ਸਟੀਰੀਓ ਵਿੱਚ ਡਾਊਨਮਿਕਸ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।"
+
+msgid "The mapping replaces the standard downmix while the sound is played in stereo."
+msgstr "ਜਦੋਂ ਆਵਾਜ਼ ਸਟੀਰੀਓ ਵਿੱਚ ਚਲਾਈ ਜਾਂਦੀ ਹੈ ਤਾਂ ਮੈਪਿੰਗ ਮਿਆਰੀ ਡਾਊਨਮਿਕਸ ਦੀ ਥਾਂ ਲੈਂਦੀ ਹੈ।"
+
+msgid "Deinterlacing:"
+msgstr "ਡੀਇੰਟਰਲੇਸਿੰਗ:"
+
+msgid "FFmpeg video filter chain (libavfilter syntax), applied to the decoded frames. Empty: none."
+msgstr "FFmpeg ਵੀਡੀਓ ਫਿਲਟਰ ਲੜੀ (libavfilter ਸਿੰਟੈਕਸ), ਡੀਕੋਡ ਕੀਤੇ ਫਰੇਮਾਂ ਉੱਤੇ ਲਾਗੂ ਹੁੰਦੀ ਹੈ। ਖਾਲੀ: ਕੋਈ ਨਹੀਂ।"
+
+msgid "FFmpeg audio filter chain (libavfilter syntax), applied before normalization and boost. Empty: none."
+msgstr "FFmpeg ਆਡੀਓ ਫਿਲਟਰ ਲੜੀ (libavfilter ਸਿੰਟੈਕਸ), ਨਾਰਮਲਾਈਜ਼ੇਸ਼ਨ ਅਤੇ ਬੂਸਟ ਤੋਂ ਪਹਿਲਾਂ ਲਾਗੂ ਹੁੰਦੀ ਹੈ। ਖਾਲੀ: ਕੋਈ ਨਹੀਂ।"
+
+msgid "The filter chain is valid."
+msgstr "ਫਿਲਟਰ ਲੜੀ ਵੈਧ ਹੈ।"
+
+msgid "Error: %1"
+msgstr "ਗਲਤੀ: %1"
+
+msgid "The player can then be controlled from a browser at http://localhost:PORT/. Anyone who can reach the port can control playback, so only allow other computers on a network you trust."
+msgstr "ਫਿਰ ਪਲੇਅਰ ਨੂੰ ਬ੍ਰਾਊਜ਼ਰ ਤੋਂ ਇਸ ਪਤੇ ਉੱਤੇ ਕੰਟਰੋਲ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ: http://localhost:PORT/. ਪੋਰਟ ਤੱਕ ਪਹੁੰਚ ਸਕਣ ਵਾਲਾ ਕੋਈ ਵੀ ਪਲੇਬੈਕ ਕੰਟਰੋਲ ਕਰ ਸਕਦਾ ਹੈ, ਇਸ ਲਈ ਸਿਰਫ਼ ਆਪਣੇ ਭਰੋਸੇਯੋਗ ਨੈੱਟਵਰਕ ਦੇ ਹੋਰ ਕੰਪਿਊਟਰਾਂ ਨੂੰ ਹੀ ਇਜਾਜ਼ਤ ਦਿਓ।"
+
+msgid "Auto-load subtitle files next to the video"
+msgstr "ਵੀਡੀਓ ਦੇ ਕੋਲ ਪਈਆਂ ਸਬ-ਟਾਈਟਲ ਫ਼ਾਈਲਾਂ ਆਪਣੇ-ਆਪ ਲੋਡ ਕਰੋ"
+
+msgid "e.g. eng rus"
+msgstr "ਜਿਵੇਂ eng rus"
+
+msgid "Preferred subtitle languages:"
+msgstr "ਪਸੰਦੀਦਾ ਸਬ-ਟਾਈਟਲ ਭਾਸ਼ਾਵਾਂ:"
+
+msgid "Encoding of non-Unicode files:"
+msgstr "ਗ਼ੈਰ-ਯੂਨੀਕੋਡ ਫ਼ਾਈਲਾਂ ਦੀ ਏਨਕੋਡਿੰਗ:"
+
+msgid "Text size:"
+msgstr "ਟੈਕਸਟ ਦਾ ਆਕਾਰ:"
+
+msgid "Vertical position:"
+msgstr "ਖੜ੍ਹਵੀਂ ਸਥਿਤੀ:"
+
+msgid "OpenSubtitles.com API key:"
+msgstr "OpenSubtitles.com API ਕੁੰਜੀ:"
+
+msgid "Use this style for plain text subtitles (applies to newly opened files):"
+msgstr "ਸਾਦੇ ਟੈਕਸਟ ਵਾਲੇ ਸਬ-ਟਾਈਟਲਾਂ ਲਈ ਇਹ ਸ਼ੈਲੀ ਵਰਤੋ (ਨਵੀਆਂ ਖੋਲ੍ਹੀਆਂ ਫ਼ਾਈਲਾਂ ਉੱਤੇ ਲਾਗੂ ਹੁੰਦੀ ਹੈ):"
+
+msgid "Bold"
+msgstr "ਗੂੜ੍ਹਾ"
+
+msgid "Text color:"
+msgstr "ਟੈਕਸਟ ਦਾ ਰੰਗ:"
+
+msgid "Outline color:"
+msgstr "ਰੇਖਾ-ਚਿੱਤਰ ਦਾ ਰੰਗ:"
+
+msgid "Outline width (x0.1):"
+msgstr "ਰੇਖਾ-ਚਿੱਤਰ ਦੀ ਚੌੜਾਈ (x0.1):"
+
+msgid "Shadow depth (x0.1):"
+msgstr "ਪਰਛਾਵੇਂ ਦੀ ਡੂੰਘਾਈ (x0.1):"
+
+msgid "Reset All to Defaults"
+msgstr "ਸਭ ਨੂੰ ਮੂਲ ਮੁੱਲਾਂ ਉੱਤੇ ਮੁੜ-ਸੈੱਟ ਕਰੋ"
+
+msgid "&Add Files..."
+msgstr "ਫ਼ਾਈਲਾਂ ਸ਼ਾਮਲ ਕਰੋ..."
+
+msgid "&Open Playlist..."
+msgstr "ਪਲੇਅਲਿਸਟ ਖੋਲ੍ਹੋ..."
+
+msgid "Open Playlist"
+msgstr "ਪਲੇਅਲਿਸਟ ਖੋਲ੍ਹੋ"
+
+msgid "Playlists (*.m3u *.m3u8 *.mpcpl)"
+msgstr "ਪਲੇਅਲਿਸਟਾਂ (*.m3u *.m3u8 *.mpcpl)"
+
+msgid "Save Playlist"
+msgstr "ਪਲੇਅਲਿਸਟ ਸੰਭਾਲੋ"
+
+msgid "M3U playlist (*.m3u8 *.m3u)"
+msgstr "M3U ਪਲੇਅਲਿਸਟ (*.m3u8 *.m3u)"
+
+msgid "Open Shader Folder"
+msgstr "ਸ਼ੇਡਰ ਫੋਲਡਰ ਖੋਲ੍ਹੋ"
+
+msgid "Double-click a shader to add it to the pre-resize list. Own shaders are GLSL files (*.glsl) in the shader folder."
+msgstr "ਰੀਸਾਈਜ਼ ਤੋਂ ਪਹਿਲਾਂ ਵਾਲੀ ਸੂਚੀ ਵਿੱਚ ਜੋੜਨ ਲਈ ਕਿਸੇ ਸ਼ੇਡਰ ਉੱਤੇ ਡਬਲ-ਕਲਿੱਕ ਕਰੋ। ਆਪਣੇ ਸ਼ੇਡਰ ਸ਼ੇਡਰ ਫੋਲਡਰ ਵਿੱਚ ਮੌਜੂਦ GLSL ਫ਼ਾਈਲਾਂ (*.glsl) ਹਨ।"
+
+msgid "Move the following lines too"
+msgstr "ਅਗਲੀਆਂ ਲਾਈਨਾਂ ਨੂੰ ਵੀ ਹਿਲਾਓ"
+
+msgid "Search"
+msgstr "ਖੋਜੋ"
+
+msgid "Match"
+msgstr "ਮਿਲਾਨ"
+
+msgid "Enter your OpenSubtitles.com API key in Options > Subtitles first."
+msgstr "ਪਹਿਲਾਂ ਚੋਣਾਂ > ਸਬ-ਟਾਈਟਲ ਵਿੱਚ ਆਪਣੀ OpenSubtitles.com API ਕੁੰਜੀ ਦਾਖ਼ਲ ਕਰੋ।"
+
+msgid "Searching..."
+msgstr "ਖੋਜ ਜਾਰੀ ਹੈ..."
+
+msgid "Exact"
+msgstr "ਠੀਕ ਮੇਲ"
+
+msgid "%n subtitle(s) found"
+msgstr "%n ਸਬ-ਟਾਈਟਲ ਮਿਲੇ"
+
+msgid "Downloading..."
+msgstr "ਡਾਊਨਲੋਡ ਹੋ ਰਿਹਾ ਹੈ..."
+
+msgid "the service returned no download link"
+msgstr "ਸੇਵਾ ਨੇ ਕੋਈ ਡਾਊਨਲੋਡ ਲਿੰਕ ਨਹੀਂ ਦਿੱਤਾ"
+
+msgid "The subtitle file could not be saved."
+msgstr "ਸਬ-ਟਾਈਟਲ ਫ਼ਾਈਲ ਸੰਭਾਲੀ ਨਹੀਂ ਜਾ ਸਕੀ।"

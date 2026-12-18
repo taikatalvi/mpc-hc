@@ -1,0 +1,422 @@
+# Translation of the strings that only exist in the Qt version of MPC-HC.
+# The strings shared with the Windows version come from src/mpc-hc/mpcresources/PO.
+msgid ""
+msgstr ""
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No title sets were found in the VIDEO_TS folder."
+msgstr "Không tìm thấy bộ tiêu đề nào trong thư mục VIDEO_TS."
+
+msgid "No streams were found in the BDMV folder."
+msgstr "Không tìm thấy luồng nào trong thư mục BDMV."
+
+msgid "The folder contains neither a VIDEO_TS nor a BDMV directory."
+msgstr "Thư mục không chứa thư mục VIDEO_TS lẫn BDMV."
+
+msgid "The file could not be opened."
+msgstr "Không thể mở tệp."
+
+msgid "File Name: %1"
+msgstr "Tên tệp: %1"
+
+msgid "File Size: %1"
+msgstr "Kích thước tệp: %1"
+
+msgid "Resolution: %1x%2"
+msgstr "Độ phân giải: %1x%2"
+
+msgid "Duration: %1"
+msgstr "Thời lượng: %1"
+
+msgid "The file has no video stream to take thumbnails from."
+msgstr "Tệp không có luồng video để tạo ảnh thu nhỏ."
+
+msgid "This build of FFmpeg has no \"%1\" input device."
+msgstr "Bản dựng FFmpeg này không có thiết bị đầu vào \"%1\"."
+
+msgid "The file contains no playable audio or video streams."
+msgstr "Tệp không chứa luồng âm thanh hoặc video nào có thể phát."
+
+msgid "Chapter %1"
+msgstr "Chương %1"
+
+msgid "Video filters: %1"
+msgstr "Bộ lọc video: %1"
+
+msgid "Audio filters: %1"
+msgstr "Bộ lọc âm thanh: %1"
+
+msgid "Video and audio devices cannot be opened together: the audio device is used when no video device is selected."
+msgstr "Không thể mở đồng thời thiết bị video và âm thanh: thiết bị âm thanh được dùng khi chưa chọn thiết bị video."
+
+msgid "FFmpeg input device:"
+msgstr "Thiết bị đầu vào FFmpeg:"
+
+msgid "In"
+msgstr "Vào"
+
+msgid "Out"
+msgstr "Ra"
+
+msgid "Set In"
+msgstr "Đặt điểm vào"
+
+msgid "Set Out"
+msgstr "Đặt điểm ra"
+
+msgid "New Clip"
+msgstr "Đoạn mới"
+
+msgid "The edit list could not be saved."
+msgstr "Không thể lưu danh sách chỉnh sửa."
+
+msgid "Edit list saved: %1"
+msgstr "Đã lưu danh sách chỉnh sửa: %1"
+
+msgid "Media files (%1);;Playlists (*.m3u *.m3u8 *.mpcpl);;All files (*)"
+msgstr "Tệp phương tiện (%1);;Danh sách phát (*.m3u *.m3u8 *.mpcpl);;Tất cả tệp (*)"
+
+msgid "Add Files"
+msgstr "Thêm tệp"
+
+msgid "&Open File/URL..."
+msgstr "&Mở tệp/URL..."
+
+msgid "Full Screen (secondary)"
+msgstr "Toàn màn hình (phụ)"
+
+msgid "Rotate Clockwise"
+msgstr "Xoay theo chiều kim đồng hồ"
+
+msgid "Rotate Counterclockwise"
+msgstr "Xoay ngược chiều kim đồng hồ"
+
+msgid "Off"
+msgstr "Tắt"
+
+msgid "Bicubic"
+msgstr "Bicubic"
+
+msgid "Toggle Pre-Resize Shaders"
+msgstr "Bật/tắt shader trước khi đổi kích thước"
+
+msgid "Toggle Post-Resize Shaders"
+msgstr "Bật/tắt shader sau khi đổi kích thước"
+
+msgid "Normalize: On"
+msgstr "Chuẩn hóa: Bật"
+
+msgid "Normalize: Off"
+msgstr "Chuẩn hóa: Tắt"
+
+msgid "Frame Step Back"
+msgstr "Lùi một khung hình"
+
+msgid "Previous Audio Track"
+msgstr "Rãnh âm thanh trước"
+
+msgid "Previous Subtitle Track"
+msgstr "Rãnh phụ đề trước"
+
+msgid "Subtitles On/Off"
+msgstr "Bật/tắt phụ đề"
+
+msgid "Go to Previous Subtitle"
+msgstr "Đến phụ đề trước"
+
+msgid "Go to Next Subtitle"
+msgstr "Đến phụ đề tiếp theo"
+
+msgid "Added to favorites"
+msgstr "Đã thêm vào mục yêu thích"
+
+msgid "Deinterlacing"
+msgstr "Khử xen kẽ"
+
+msgid "Color"
+msgstr "Màu sắc"
+
+msgid "(empty)"
+msgstr "(trống)"
+
+msgid "(none)"
+msgstr "(không có)"
+
+msgid "&No subtitles"
+msgstr "&Không phụ đề"
+
+msgid "Subtitles loaded"
+msgstr "Đã tải phụ đề"
+
+msgid "Failed to load subtitles"
+msgstr "Không tải được phụ đề"
+
+msgid "Invalid device address"
+msgstr "Địa chỉ thiết bị không hợp lệ"
+
+msgid "Subtitle files (%1);;All files (*)"
+msgstr "Tệp phụ đề (%1);;Tất cả tệp (*)"
+
+msgid "The subtitle file could not be loaded."
+msgstr "Không thể tải tệp phụ đề."
+
+msgid "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+msgstr "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+
+msgid "Image saved: %1"
+msgstr "Đã lưu ảnh: %1"
+
+msgid "Failed to save the image"
+msgstr "Không lưu được ảnh"
+
+msgid "Failed to open %1: %2"
+msgstr "Không mở được %1: %2"
+
+msgid "Failed to open the file.\n\n%1\n\n%2"
+msgstr "Không mở được tệp.\n\n%1\n\n%2"
+
+msgid "The system action could not be started"
+msgstr "Không thể bắt đầu tác vụ hệ thống"
+
+msgid "Time (hh:mm:ss.ms):"
+msgstr "Thời gian (hh:mm:ss.ms):"
+
+msgid "Speed: %1x"
+msgstr "Tốc độ: %1x"
+
+msgid "Volume: %1%"
+msgstr "Âm lượng: %1%"
+
+msgid "Audio delay: %1 ms"
+msgstr "Độ trễ âm thanh: %1 ms"
+
+msgid "Subtitle delay: %1 ms"
+msgstr "Độ trễ phụ đề: %1 ms"
+
+msgid "Audio: %1"
+msgstr "Âm thanh: %1"
+
+msgid "Subtitles: off"
+msgstr "Phụ đề: tắt"
+
+msgid "Subtitles: %1"
+msgstr "Phụ đề: %1"
+
+msgid "Subtitles: on"
+msgstr "Phụ đề: bật"
+
+msgid "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema for macOS and Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>This program is free software licensed under the GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+msgstr "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema cho macOS và Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>Đây là phần mềm miễn phí được cấp phép theo GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+
+msgid "About MPC-HC"
+msgstr "Giới thiệu MPC-HC"
+
+msgid "Only local files can be copied"
+msgstr "Chỉ có thể sao chép tệp cục bộ"
+
+msgid "Copy saved: %1"
+msgstr "Đã lưu bản sao: %1"
+
+msgid "Failed to save the copy"
+msgstr "Không lưu được bản sao"
+
+msgid "JPEG (*.jpg);;PNG (*.png)"
+msgstr "JPEG (*.jpg);;PNG (*.png)"
+
+msgid "Thumbnails saved: %1"
+msgstr "Đã lưu ảnh thu nhỏ: %1"
+
+msgid "Only text subtitles can be saved"
+msgstr "Chỉ có thể lưu phụ đề dạng văn bản"
+
+msgid "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+msgstr "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+
+msgid "Subtitles saved: %1"
+msgstr "Đã lưu phụ đề: %1"
+
+msgid "Failed to save the subtitles"
+msgstr "Không lưu được phụ đề"
+
+msgid "Post-resize shaders"
+msgstr "Shader sau khi đổi kích thước"
+
+msgid "Pre-resize shaders"
+msgstr "Shader trước khi đổi kích thước"
+
+msgid "On"
+msgstr "Bật"
+
+msgid "Shader preset: %1"
+msgstr "Cấu hình shader: %1"
+
+msgid "Volume boost: %1%"
+msgstr "Tăng âm lượng: %1%"
+
+msgid "Album"
+msgstr "Album"
+
+msgid "Date"
+msgstr "Ngày"
+
+msgid "Web interface: port %1 is not available"
+msgstr "Giao diện web: cổng %1 không khả dụng"
+
+msgid "Web Interface"
+msgstr "Giao diện web"
+
+msgid "Keys"
+msgstr "Phím"
+
+msgid "Show OSD"
+msgstr "Hiện OSD"
+
+msgid "The language changes after the player is restarted."
+msgstr "Ngôn ngữ sẽ thay đổi sau khi khởi động lại trình phát."
+
+msgid "Use hardware video decoding when available"
+msgstr "Dùng giải mã video bằng phần cứng khi có thể"
+
+msgid "e.g. eng jpn"
+msgstr "ví dụ: eng jpn"
+
+msgid "Auto (x2)"
+msgstr "Tự động (x2)"
+
+msgid "Preferred audio languages:"
+msgstr "Ngôn ngữ âm thanh ưu tiên:"
+
+msgid "Small jump:"
+msgstr "Bước nhảy nhỏ:"
+
+msgid "Medium jump:"
+msgstr "Bước nhảy vừa:"
+
+msgid "Large jump:"
+msgstr "Bước nhảy lớn:"
+
+msgid "Use the speaker layout of the output device (5.1 / 7.1)"
+msgstr "Dùng bố cục loa của thiết bị đầu ra (5.1 / 7.1)"
+
+msgid "Without this option the sound is downmixed to stereo."
+msgstr "Nếu không bật tùy chọn này, âm thanh sẽ được trộn xuống thành âm thanh nổi (stereo)."
+
+msgid "The mapping replaces the standard downmix while the sound is played in stereo."
+msgstr "Ánh xạ này thay thế cách trộn xuống tiêu chuẩn khi âm thanh được phát ở dạng stereo."
+
+msgid "Deinterlacing:"
+msgstr "Khử xen kẽ:"
+
+msgid "FFmpeg video filter chain (libavfilter syntax), applied to the decoded frames. Empty: none."
+msgstr "Chuỗi bộ lọc video FFmpeg (cú pháp libavfilter), áp dụng cho các khung hình đã giải mã. Để trống: không có."
+
+msgid "FFmpeg audio filter chain (libavfilter syntax), applied before normalization and boost. Empty: none."
+msgstr "Chuỗi bộ lọc âm thanh FFmpeg (cú pháp libavfilter), áp dụng trước khi chuẩn hóa và tăng âm lượng. Để trống: không có."
+
+msgid "The filter chain is valid."
+msgstr "Chuỗi bộ lọc hợp lệ."
+
+msgid "Error: %1"
+msgstr "Lỗi: %1"
+
+msgid "The player can then be controlled from a browser at http://localhost:PORT/. Anyone who can reach the port can control playback, so only allow other computers on a network you trust."
+msgstr "Khi đó có thể điều khiển trình phát từ trình duyệt tại http://localhost:PORT/. Bất kỳ ai truy cập được cổng này đều có thể điều khiển việc phát, vì vậy chỉ cho phép các máy tính khác trong mạng mà bạn tin cậy."
+
+msgid "Auto-load subtitle files next to the video"
+msgstr "Tự động tải tệp phụ đề cạnh video"
+
+msgid "e.g. eng rus"
+msgstr "ví dụ: eng rus"
+
+msgid "Preferred subtitle languages:"
+msgstr "Ngôn ngữ phụ đề ưu tiên:"
+
+msgid "Encoding of non-Unicode files:"
+msgstr "Bảng mã của tệp không phải Unicode:"
+
+msgid "Text size:"
+msgstr "Cỡ chữ:"
+
+msgid "Vertical position:"
+msgstr "Vị trí dọc:"
+
+msgid "OpenSubtitles.com API key:"
+msgstr "Khóa API OpenSubtitles.com:"
+
+msgid "Use this style for plain text subtitles (applies to newly opened files):"
+msgstr "Dùng kiểu này cho phụ đề văn bản thuần (áp dụng cho tệp mở mới):"
+
+msgid "Bold"
+msgstr "Đậm"
+
+msgid "Text color:"
+msgstr "Màu chữ:"
+
+msgid "Outline color:"
+msgstr "Màu viền:"
+
+msgid "Outline width (x0.1):"
+msgstr "Độ rộng viền (x0.1):"
+
+msgid "Shadow depth (x0.1):"
+msgstr "Độ sâu bóng (x0.1):"
+
+msgid "Reset All to Defaults"
+msgstr "Đặt lại tất cả về mặc định"
+
+msgid "&Add Files..."
+msgstr "&Thêm tệp..."
+
+msgid "&Open Playlist..."
+msgstr "&Mở danh sách phát..."
+
+msgid "Open Playlist"
+msgstr "Mở danh sách phát"
+
+msgid "Playlists (*.m3u *.m3u8 *.mpcpl)"
+msgstr "Danh sách phát (*.m3u *.m3u8 *.mpcpl)"
+
+msgid "Save Playlist"
+msgstr "Lưu danh sách phát"
+
+msgid "M3U playlist (*.m3u8 *.m3u)"
+msgstr "Danh sách phát M3U (*.m3u8 *.m3u)"
+
+msgid "Open Shader Folder"
+msgstr "Mở thư mục shader"
+
+msgid "Double-click a shader to add it to the pre-resize list. Own shaders are GLSL files (*.glsl) in the shader folder."
+msgstr "Nhấp đúp vào shader để thêm vào danh sách trước khi đổi kích thước. Shader riêng là các tệp GLSL (*.glsl) trong thư mục shader."
+
+msgid "Move the following lines too"
+msgstr "Di chuyển cả các dòng sau"
+
+msgid "Search"
+msgstr "Tìm kiếm"
+
+msgid "Match"
+msgstr "Khớp"
+
+msgid "Enter your OpenSubtitles.com API key in Options > Subtitles first."
+msgstr "Trước tiên hãy nhập khóa API OpenSubtitles.com của bạn trong Tùy chọn > Phụ đề."
+
+msgid "Searching..."
+msgstr "Đang tìm kiếm..."
+
+msgid "Exact"
+msgstr "Chính xác"
+
+msgid "%n subtitle(s) found"
+msgstr "Tìm thấy %n phụ đề"
+
+msgid "Downloading..."
+msgstr "Đang tải xuống..."
+
+msgid "the service returned no download link"
+msgstr "dịch vụ không trả về liên kết tải xuống"
+
+msgid "The subtitle file could not be saved."
+msgstr "Không thể lưu tệp phụ đề."

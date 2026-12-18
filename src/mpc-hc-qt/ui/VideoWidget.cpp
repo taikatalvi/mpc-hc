@@ -891,6 +891,13 @@ void VideoWidget::drawVideo(const QRectF& rect)
     m_videoProgram->release();
 }
 
+QByteArray VideoWidget::shaderSource(const QString& code, bool gles)
+{
+    const QByteArray header = gles ? QByteArray("#version 300 es\nprecision highp float;\n")
+                              : QByteArray("#version 330 core\n");
+    return header + kShaderPrefix + code.toUtf8() + kShaderSuffix;
+}
+
 // Builds the programs of the selected shaders and collects the errors.
 void VideoWidget::compileShaders()
 {
@@ -905,7 +912,7 @@ void VideoWidget::compileShaders()
             auto* program = new QOpenGLShaderProgram;
             const bool ok = program->addShaderFromSourceCode(QOpenGLShader::Vertex, header + kVertexShader)
                             && program->addShaderFromSourceCode(QOpenGLShader::Fragment,
-                                                                header + kShaderPrefix + pass.code.toUtf8() + kShaderSuffix);
+                                                                shaderSource(pass.code, m_isGles));
             program->bindAttributeLocation("position", 0);
             if (ok && program->link()) {
                 pass.program = program;

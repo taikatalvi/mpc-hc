@@ -1,0 +1,422 @@
+# fi translation of the strings that only exist in the Qt version of MPC-HC.
+# The strings shared with the Windows version come from src/mpc-hc/mpcresources/PO.
+msgid ""
+msgstr ""
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No title sets were found in the VIDEO_TS folder."
+msgstr "VIDEO_TS-kansiosta ei löytynyt yhtään nimikejoukkoa."
+
+msgid "No streams were found in the BDMV folder."
+msgstr "BDMV-kansiosta ei löytynyt yhtään virtaa."
+
+msgid "The folder contains neither a VIDEO_TS nor a BDMV directory."
+msgstr "Kansio ei sisällä VIDEO_TS- eikä BDMV-hakemistoa."
+
+msgid "The file could not be opened."
+msgstr "Tiedostoa ei voitu avata."
+
+msgid "File Name: %1"
+msgstr "Tiedostonimi: %1"
+
+msgid "File Size: %1"
+msgstr "Tiedostokoko: %1"
+
+msgid "Resolution: %1x%2"
+msgstr "Tarkkuus: %1x%2"
+
+msgid "Duration: %1"
+msgstr "Kesto: %1"
+
+msgid "The file has no video stream to take thumbnails from."
+msgstr "Tiedostossa ei ole videovirtaa, josta voisi ottaa pikkukuvia."
+
+msgid "This build of FFmpeg has no \"%1\" input device."
+msgstr "Tässä FFmpeg-versiossa ei ole \"%1\"-syötelaitetta."
+
+msgid "The file contains no playable audio or video streams."
+msgstr "Tiedostossa ei ole toistettavia ääni- tai videovirtoja."
+
+msgid "Chapter %1"
+msgstr "Kappale %1"
+
+msgid "Video filters: %1"
+msgstr "Videosuodattimet: %1"
+
+msgid "Audio filters: %1"
+msgstr "Äänisuodattimet: %1"
+
+msgid "Video and audio devices cannot be opened together: the audio device is used when no video device is selected."
+msgstr "Video- ja äänilaitteita ei voi avata yhdessä: äänilaitetta käytetään, kun videolaitetta ei ole valittu."
+
+msgid "FFmpeg input device:"
+msgstr "FFmpeg-syötelaite:"
+
+msgid "In"
+msgstr "Alku"
+
+msgid "Out"
+msgstr "Loppu"
+
+msgid "Set In"
+msgstr "Aseta alku"
+
+msgid "Set Out"
+msgstr "Aseta loppu"
+
+msgid "New Clip"
+msgstr "Uusi pätkä"
+
+msgid "The edit list could not be saved."
+msgstr "Muokkausluetteloa ei voitu tallentaa."
+
+msgid "Edit list saved: %1"
+msgstr "Muokkausluettelo tallennettu: %1"
+
+msgid "Media files (%1);;Playlists (*.m3u *.m3u8 *.mpcpl);;All files (*)"
+msgstr "Mediatiedostot (%1);;Soittolistat (*.m3u *.m3u8 *.mpcpl);;Kaikki tiedostot (*)"
+
+msgid "Add Files"
+msgstr "Lisää tiedostoja"
+
+msgid "&Open File/URL..."
+msgstr "&Avaa tiedosto/URL..."
+
+msgid "Full Screen (secondary)"
+msgstr "Koko näyttö (toissijainen)"
+
+msgid "Rotate Clockwise"
+msgstr "Kierrä myötäpäivään"
+
+msgid "Rotate Counterclockwise"
+msgstr "Kierrä vastapäivään"
+
+msgid "Off"
+msgstr "Pois"
+
+msgid "Bicubic"
+msgstr "Bikuubinen"
+
+msgid "Toggle Pre-Resize Shaders"
+msgstr "Vaihda koonmuutosta edeltävät varjostimet päälle/pois"
+
+msgid "Toggle Post-Resize Shaders"
+msgstr "Vaihda koonmuutoksen jälkeiset varjostimet päälle/pois"
+
+msgid "Normalize: On"
+msgstr "Normalisointi: päällä"
+
+msgid "Normalize: Off"
+msgstr "Normalisointi: pois"
+
+msgid "Frame Step Back"
+msgstr "Kuva taaksepäin"
+
+msgid "Previous Audio Track"
+msgstr "Edellinen ääniraita"
+
+msgid "Previous Subtitle Track"
+msgstr "Edellinen tekstitysraita"
+
+msgid "Subtitles On/Off"
+msgstr "Tekstitys päälle/pois"
+
+msgid "Go to Previous Subtitle"
+msgstr "Siirry edelliseen tekstitykseen"
+
+msgid "Go to Next Subtitle"
+msgstr "Siirry seuraavaan tekstitykseen"
+
+msgid "Added to favorites"
+msgstr "Lisätty suosikkeihin"
+
+msgid "Deinterlacing"
+msgstr "Lomituksen poisto"
+
+msgid "Color"
+msgstr "Väri"
+
+msgid "(empty)"
+msgstr "(tyhjä)"
+
+msgid "(none)"
+msgstr "(ei mitään)"
+
+msgid "&No subtitles"
+msgstr "&Ei tekstityksiä"
+
+msgid "Subtitles loaded"
+msgstr "Tekstitys ladattu"
+
+msgid "Failed to load subtitles"
+msgstr "Tekstityksen lataaminen epäonnistui"
+
+msgid "Invalid device address"
+msgstr "Virheellinen laiteosoite"
+
+msgid "Subtitle files (%1);;All files (*)"
+msgstr "Tekstitystiedostot (%1);;Kaikki tiedostot (*)"
+
+msgid "The subtitle file could not be loaded."
+msgstr "Tekstitystiedostoa ei voitu ladata."
+
+msgid "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+msgstr "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+
+msgid "Image saved: %1"
+msgstr "Kuva tallennettu: %1"
+
+msgid "Failed to save the image"
+msgstr "Kuvan tallentaminen epäonnistui"
+
+msgid "Failed to open %1: %2"
+msgstr "Kohteen %1 avaaminen epäonnistui: %2"
+
+msgid "Failed to open the file.\n\n%1\n\n%2"
+msgstr "Tiedoston avaaminen epäonnistui.\n\n%1\n\n%2"
+
+msgid "The system action could not be started"
+msgstr "Järjestelmätoimintoa ei voitu käynnistää"
+
+msgid "Time (hh:mm:ss.ms):"
+msgstr "Aika (hh:mm:ss.ms):"
+
+msgid "Speed: %1x"
+msgstr "Nopeus: %1x"
+
+msgid "Volume: %1%"
+msgstr "Äänenvoimakkuus: %1%"
+
+msgid "Audio delay: %1 ms"
+msgstr "Äänen viive: %1 ms"
+
+msgid "Subtitle delay: %1 ms"
+msgstr "Tekstityksen viive: %1 ms"
+
+msgid "Audio: %1"
+msgstr "Ääni: %1"
+
+msgid "Subtitles: off"
+msgstr "Tekstitys: pois"
+
+msgid "Subtitles: %1"
+msgstr "Tekstitys: %1"
+
+msgid "Subtitles: on"
+msgstr "Tekstitys: päällä"
+
+msgid "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema for macOS and Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>This program is free software licensed under the GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+msgstr "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema macOS:lle ja Linuxille.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>Tämä ohjelma on vapaa ohjelmisto, jota levitetään GNU GPL v3 -lisenssillä.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+
+msgid "About MPC-HC"
+msgstr "Tietoja: MPC-HC"
+
+msgid "Only local files can be copied"
+msgstr "Vain paikallisia tiedostoja voi kopioida"
+
+msgid "Copy saved: %1"
+msgstr "Kopio tallennettu: %1"
+
+msgid "Failed to save the copy"
+msgstr "Kopion tallentaminen epäonnistui"
+
+msgid "JPEG (*.jpg);;PNG (*.png)"
+msgstr "JPEG (*.jpg);;PNG (*.png)"
+
+msgid "Thumbnails saved: %1"
+msgstr "Pikkukuvat tallennettu: %1"
+
+msgid "Only text subtitles can be saved"
+msgstr "Vain tekstitekstitykset voi tallentaa"
+
+msgid "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+msgstr "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+
+msgid "Subtitles saved: %1"
+msgstr "Tekstitys tallennettu: %1"
+
+msgid "Failed to save the subtitles"
+msgstr "Tekstityksen tallentaminen epäonnistui"
+
+msgid "Post-resize shaders"
+msgstr "Koonmuutoksen jälkeiset varjostimet"
+
+msgid "Pre-resize shaders"
+msgstr "Koonmuutosta edeltävät varjostimet"
+
+msgid "On"
+msgstr "Päällä"
+
+msgid "Shader preset: %1"
+msgstr "Varjostinasetus: %1"
+
+msgid "Volume boost: %1%"
+msgstr "Äänenvahvistus: %1%"
+
+msgid "Album"
+msgstr "Albumi"
+
+msgid "Date"
+msgstr "Päivämäärä"
+
+msgid "Web interface: port %1 is not available"
+msgstr "Verkkokäyttöliittymä: portti %1 ei ole käytettävissä"
+
+msgid "Web Interface"
+msgstr "Verkkokäyttöliittymä"
+
+msgid "Keys"
+msgstr "Näppäimet"
+
+msgid "Show OSD"
+msgstr "Näytä OSD"
+
+msgid "The language changes after the player is restarted."
+msgstr "Kieli vaihtuu, kun soitin käynnistetään uudelleen."
+
+msgid "Use hardware video decoding when available"
+msgstr "Käytä laitteistovideodekoodausta, kun mahdollista"
+
+msgid "e.g. eng jpn"
+msgstr "esim. eng jpn"
+
+msgid "Auto (x2)"
+msgstr "Auto (x2)"
+
+msgid "Preferred audio languages:"
+msgstr "Ensisijaiset äänikielet:"
+
+msgid "Small jump:"
+msgstr "Pieni hyppy:"
+
+msgid "Medium jump:"
+msgstr "Keskikokoinen hyppy:"
+
+msgid "Large jump:"
+msgstr "Suuri hyppy:"
+
+msgid "Use the speaker layout of the output device (5.1 / 7.1)"
+msgstr "Käytä tulostuslaitteen kaiutinasettelua (5.1 / 7.1)"
+
+msgid "Without this option the sound is downmixed to stereo."
+msgstr "Ilman tätä asetusta ääni miksataan stereoksi."
+
+msgid "The mapping replaces the standard downmix while the sound is played in stereo."
+msgstr "Kartoitus korvaa vakiomiksauksen, kun ääni toistetaan stereona."
+
+msgid "Deinterlacing:"
+msgstr "Lomituksen poisto:"
+
+msgid "FFmpeg video filter chain (libavfilter syntax), applied to the decoded frames. Empty: none."
+msgstr "FFmpegin videosuodatinketju (libavfilter-syntaksi), jota käytetään dekoodattuihin kuviin. Tyhjä: ei mitään."
+
+msgid "FFmpeg audio filter chain (libavfilter syntax), applied before normalization and boost. Empty: none."
+msgstr "FFmpegin äänisuodatinketju (libavfilter-syntaksi), jota käytetään ennen normalisointia ja vahvistusta. Tyhjä: ei mitään."
+
+msgid "The filter chain is valid."
+msgstr "Suodatinketju on kelvollinen."
+
+msgid "Error: %1"
+msgstr "Virhe: %1"
+
+msgid "The player can then be controlled from a browser at http://localhost:PORT/. Anyone who can reach the port can control playback, so only allow other computers on a network you trust."
+msgstr "Soitinta voi tällöin ohjata selaimesta osoitteessa http://localhost:PORT/. Kuka tahansa, joka yltää porttiin, voi ohjata toistoa, joten salli muut tietokoneet vain luotettavassa verkossa."
+
+msgid "Auto-load subtitle files next to the video"
+msgstr "Lataa tekstitystiedostot automaattisesti videon vierestä"
+
+msgid "e.g. eng rus"
+msgstr "esim. eng rus"
+
+msgid "Preferred subtitle languages:"
+msgstr "Ensisijaiset tekstityskielet:"
+
+msgid "Encoding of non-Unicode files:"
+msgstr "Muiden kuin Unicode-tiedostojen merkistö:"
+
+msgid "Text size:"
+msgstr "Tekstin koko:"
+
+msgid "Vertical position:"
+msgstr "Pystysuuntainen sijainti:"
+
+msgid "OpenSubtitles.com API key:"
+msgstr "OpenSubtitles.com API -avain:"
+
+msgid "Use this style for plain text subtitles (applies to newly opened files):"
+msgstr "Käytä tätä tyyliä pelkän tekstin tekstityksiin (koskee uusia avattavia tiedostoja):"
+
+msgid "Bold"
+msgstr "Lihavointi"
+
+msgid "Text color:"
+msgstr "Tekstin väri:"
+
+msgid "Outline color:"
+msgstr "Ääriviivan väri:"
+
+msgid "Outline width (x0.1):"
+msgstr "Ääriviivan leveys (x0.1):"
+
+msgid "Shadow depth (x0.1):"
+msgstr "Varjon syvyys (x0.1):"
+
+msgid "Reset All to Defaults"
+msgstr "Palauta kaikki oletuksiin"
+
+msgid "&Add Files..."
+msgstr "&Lisää tiedostoja..."
+
+msgid "&Open Playlist..."
+msgstr "&Avaa soittolista..."
+
+msgid "Open Playlist"
+msgstr "Avaa soittolista"
+
+msgid "Playlists (*.m3u *.m3u8 *.mpcpl)"
+msgstr "Soittolistat (*.m3u *.m3u8 *.mpcpl)"
+
+msgid "Save Playlist"
+msgstr "Tallenna soittolista"
+
+msgid "M3U playlist (*.m3u8 *.m3u)"
+msgstr "M3U-soittolista (*.m3u8 *.m3u)"
+
+msgid "Open Shader Folder"
+msgstr "Avaa varjostinkansio"
+
+msgid "Double-click a shader to add it to the pre-resize list. Own shaders are GLSL files (*.glsl) in the shader folder."
+msgstr "Lisää varjostin koonmuutosta edeltävään luetteloon kaksoisnapsauttamalla sitä. Omat varjostimet ovat GLSL-tiedostoja (*.glsl) varjostinkansiossa."
+
+msgid "Move the following lines too"
+msgstr "Siirrä myös seuraavat rivit"
+
+msgid "Search"
+msgstr "Haku"
+
+msgid "Match"
+msgstr "Osuma"
+
+msgid "Enter your OpenSubtitles.com API key in Options > Subtitles first."
+msgstr "Anna ensin OpenSubtitles.com API -avaimesi kohdassa Asetukset > Tekstitykset."
+
+msgid "Searching..."
+msgstr "Haetaan..."
+
+msgid "Exact"
+msgstr "Täsmällinen"
+
+msgid "%n subtitle(s) found"
+msgstr "%n tekstitystä löytyi"
+
+msgid "Downloading..."
+msgstr "Ladataan..."
+
+msgid "the service returned no download link"
+msgstr "palvelu ei palauttanut latauslinkkiä"
+
+msgid "The subtitle file could not be saved."
+msgstr "Tekstitystiedostoa ei voitu tallentaa."

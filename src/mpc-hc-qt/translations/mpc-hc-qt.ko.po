@@ -1,0 +1,422 @@
+# Translation of the strings that only exist in the Qt version of MPC-HC.
+# The strings shared with the Windows version come from src/mpc-hc/mpcresources/PO.
+msgid ""
+msgstr ""
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No title sets were found in the VIDEO_TS folder."
+msgstr "VIDEO_TS 폴더에서 타이틀 세트를 찾을 수 없습니다."
+
+msgid "No streams were found in the BDMV folder."
+msgstr "BDMV 폴더에서 스트림을 찾을 수 없습니다."
+
+msgid "The folder contains neither a VIDEO_TS nor a BDMV directory."
+msgstr "이 폴더에는 VIDEO_TS 디렉터리도 BDMV 디렉터리도 없습니다."
+
+msgid "The file could not be opened."
+msgstr "파일을 열 수 없습니다."
+
+msgid "File Name: %1"
+msgstr "파일 이름: %1"
+
+msgid "File Size: %1"
+msgstr "파일 크기: %1"
+
+msgid "Resolution: %1x%2"
+msgstr "해상도: %1x%2"
+
+msgid "Duration: %1"
+msgstr "재생 시간: %1"
+
+msgid "The file has no video stream to take thumbnails from."
+msgstr "이 파일에는 미리보기를 만들 비디오 스트림이 없습니다."
+
+msgid "This build of FFmpeg has no \"%1\" input device."
+msgstr "이 FFmpeg 빌드에는 \"%1\" 입력 장치가 없습니다."
+
+msgid "The file contains no playable audio or video streams."
+msgstr "이 파일에는 재생할 수 있는 오디오 또는 비디오 스트림이 없습니다."
+
+msgid "Chapter %1"
+msgstr "챕터 %1"
+
+msgid "Video filters: %1"
+msgstr "비디오 필터: %1"
+
+msgid "Audio filters: %1"
+msgstr "오디오 필터: %1"
+
+msgid "Video and audio devices cannot be opened together: the audio device is used when no video device is selected."
+msgstr "비디오 장치와 오디오 장치를 함께 열 수 없습니다. 비디오 장치를 선택하지 않으면 오디오 장치가 사용됩니다."
+
+msgid "FFmpeg input device:"
+msgstr "FFmpeg 입력 장치:"
+
+msgid "In"
+msgstr "시작"
+
+msgid "Out"
+msgstr "끝"
+
+msgid "Set In"
+msgstr "시작점 설정"
+
+msgid "Set Out"
+msgstr "끝점 설정"
+
+msgid "New Clip"
+msgstr "새 클립"
+
+msgid "The edit list could not be saved."
+msgstr "편집 목록을 저장할 수 없습니다."
+
+msgid "Edit list saved: %1"
+msgstr "편집 목록을 저장했습니다: %1"
+
+msgid "Media files (%1);;Playlists (*.m3u *.m3u8 *.mpcpl);;All files (*)"
+msgstr "미디어 파일 (%1);;재생 목록 (*.m3u *.m3u8 *.mpcpl);;모든 파일 (*)"
+
+msgid "Add Files"
+msgstr "파일 추가"
+
+msgid "&Open File/URL..."
+msgstr "파일/URL 열기..."
+
+msgid "Full Screen (secondary)"
+msgstr "전체 화면 (보조)"
+
+msgid "Rotate Clockwise"
+msgstr "시계 방향으로 회전"
+
+msgid "Rotate Counterclockwise"
+msgstr "시계 반대 방향으로 회전"
+
+msgid "Off"
+msgstr "끔"
+
+msgid "Bicubic"
+msgstr "바이큐빅"
+
+msgid "Toggle Pre-Resize Shaders"
+msgstr "리사이즈 전 셰이더 전환"
+
+msgid "Toggle Post-Resize Shaders"
+msgstr "리사이즈 후 셰이더 전환"
+
+msgid "Normalize: On"
+msgstr "노멀라이즈: 켬"
+
+msgid "Normalize: Off"
+msgstr "노멀라이즈: 끔"
+
+msgid "Frame Step Back"
+msgstr "프레임 뒤로"
+
+msgid "Previous Audio Track"
+msgstr "이전 오디오 트랙"
+
+msgid "Previous Subtitle Track"
+msgstr "이전 자막 트랙"
+
+msgid "Subtitles On/Off"
+msgstr "자막 켜기/끄기"
+
+msgid "Go to Previous Subtitle"
+msgstr "이전 자막으로 이동"
+
+msgid "Go to Next Subtitle"
+msgstr "다음 자막으로 이동"
+
+msgid "Added to favorites"
+msgstr "즐겨찾기에 추가했습니다"
+
+msgid "Deinterlacing"
+msgstr "디인터레이싱"
+
+msgid "Color"
+msgstr "색상"
+
+msgid "(empty)"
+msgstr "(비어 있음)"
+
+msgid "(none)"
+msgstr "(없음)"
+
+msgid "&No subtitles"
+msgstr "자막 없음"
+
+msgid "Subtitles loaded"
+msgstr "자막을 불러왔습니다"
+
+msgid "Failed to load subtitles"
+msgstr "자막을 불러오지 못했습니다"
+
+msgid "Invalid device address"
+msgstr "잘못된 장치 주소"
+
+msgid "Subtitle files (%1);;All files (*)"
+msgstr "자막 파일 (%1);;모든 파일 (*)"
+
+msgid "The subtitle file could not be loaded."
+msgstr "자막 파일을 불러올 수 없습니다."
+
+msgid "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+msgstr "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+
+msgid "Image saved: %1"
+msgstr "이미지를 저장했습니다: %1"
+
+msgid "Failed to save the image"
+msgstr "이미지를 저장하지 못했습니다"
+
+msgid "Failed to open %1: %2"
+msgstr "%1을(를) 열지 못했습니다: %2"
+
+msgid "Failed to open the file.\n\n%1\n\n%2"
+msgstr "파일을 열지 못했습니다.\n\n%1\n\n%2"
+
+msgid "The system action could not be started"
+msgstr "시스템 동작을 시작할 수 없습니다"
+
+msgid "Time (hh:mm:ss.ms):"
+msgstr "시간 (hh:mm:ss.ms):"
+
+msgid "Speed: %1x"
+msgstr "속도: %1x"
+
+msgid "Volume: %1%"
+msgstr "볼륨: %1%"
+
+msgid "Audio delay: %1 ms"
+msgstr "오디오 지연: %1 ms"
+
+msgid "Subtitle delay: %1 ms"
+msgstr "자막 지연: %1 ms"
+
+msgid "Audio: %1"
+msgstr "오디오: %1"
+
+msgid "Subtitles: off"
+msgstr "자막: 끔"
+
+msgid "Subtitles: %1"
+msgstr "자막: %1"
+
+msgid "Subtitles: on"
+msgstr "자막: 켬"
+
+msgid "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema for macOS and Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>This program is free software licensed under the GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+msgstr "<h3>MPC-HC %1</h3><p>macOS 및 Linux용 Media Player Classic - Home Cinema.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>이 프로그램은 GNU GPL v3에 따라 라이선스된 자유 소프트웨어입니다.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+
+msgid "About MPC-HC"
+msgstr "MPC-HC 정보"
+
+msgid "Only local files can be copied"
+msgstr "로컬 파일만 복사할 수 있습니다"
+
+msgid "Copy saved: %1"
+msgstr "복사본을 저장했습니다: %1"
+
+msgid "Failed to save the copy"
+msgstr "복사본을 저장하지 못했습니다"
+
+msgid "JPEG (*.jpg);;PNG (*.png)"
+msgstr "JPEG (*.jpg);;PNG (*.png)"
+
+msgid "Thumbnails saved: %1"
+msgstr "미리보기를 저장했습니다: %1"
+
+msgid "Only text subtitles can be saved"
+msgstr "텍스트 자막만 저장할 수 있습니다"
+
+msgid "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+msgstr "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+
+msgid "Subtitles saved: %1"
+msgstr "자막을 저장했습니다: %1"
+
+msgid "Failed to save the subtitles"
+msgstr "자막을 저장하지 못했습니다"
+
+msgid "Post-resize shaders"
+msgstr "리사이즈 후 셰이더"
+
+msgid "Pre-resize shaders"
+msgstr "리사이즈 전 셰이더"
+
+msgid "On"
+msgstr "켬"
+
+msgid "Shader preset: %1"
+msgstr "셰이더 프리셋: %1"
+
+msgid "Volume boost: %1%"
+msgstr "볼륨 부스트: %1%"
+
+msgid "Album"
+msgstr "앨범"
+
+msgid "Date"
+msgstr "날짜"
+
+msgid "Web interface: port %1 is not available"
+msgstr "웹 인터페이스: 포트 %1을(를) 사용할 수 없습니다"
+
+msgid "Web Interface"
+msgstr "웹 인터페이스"
+
+msgid "Keys"
+msgstr "키"
+
+msgid "Show OSD"
+msgstr "OSD 표시"
+
+msgid "The language changes after the player is restarted."
+msgstr "언어는 플레이어를 다시 시작한 후에 변경됩니다."
+
+msgid "Use hardware video decoding when available"
+msgstr "가능한 경우 하드웨어 비디오 디코딩 사용"
+
+msgid "e.g. eng jpn"
+msgstr "예: eng jpn"
+
+msgid "Auto (x2)"
+msgstr "자동 (x2)"
+
+msgid "Preferred audio languages:"
+msgstr "선호하는 오디오 언어:"
+
+msgid "Small jump:"
+msgstr "작은 이동:"
+
+msgid "Medium jump:"
+msgstr "중간 이동:"
+
+msgid "Large jump:"
+msgstr "큰 이동:"
+
+msgid "Use the speaker layout of the output device (5.1 / 7.1)"
+msgstr "출력 장치의 스피커 레이아웃 사용 (5.1 / 7.1)"
+
+msgid "Without this option the sound is downmixed to stereo."
+msgstr "이 옵션을 사용하지 않으면 소리가 스테레오로 다운믹스됩니다."
+
+msgid "The mapping replaces the standard downmix while the sound is played in stereo."
+msgstr "이 매핑은 스테레오로 재생되는 동안 표준 다운믹스를 대체합니다."
+
+msgid "Deinterlacing:"
+msgstr "디인터레이싱:"
+
+msgid "FFmpeg video filter chain (libavfilter syntax), applied to the decoded frames. Empty: none."
+msgstr "디코딩된 프레임에 적용되는 FFmpeg 비디오 필터 체인 (libavfilter 구문). 비어 있으면 없음."
+
+msgid "FFmpeg audio filter chain (libavfilter syntax), applied before normalization and boost. Empty: none."
+msgstr "노멀라이즈와 부스트 전에 적용되는 FFmpeg 오디오 필터 체인 (libavfilter 구문). 비어 있으면 없음."
+
+msgid "The filter chain is valid."
+msgstr "필터 체인이 올바릅니다."
+
+msgid "Error: %1"
+msgstr "오류: %1"
+
+msgid "The player can then be controlled from a browser at http://localhost:PORT/. Anyone who can reach the port can control playback, so only allow other computers on a network you trust."
+msgstr "이렇게 하면 브라우저에서 http://localhost:PORT/. 로 플레이어를 제어할 수 있습니다. 포트에 접근할 수 있는 사람은 누구나 재생을 제어할 수 있으므로 신뢰할 수 있는 네트워크의 다른 컴퓨터만 허용하세요."
+
+msgid "Auto-load subtitle files next to the video"
+msgstr "동영상과 같은 위치의 자막 파일 자동으로 불러오기"
+
+msgid "e.g. eng rus"
+msgstr "예: eng rus"
+
+msgid "Preferred subtitle languages:"
+msgstr "선호하는 자막 언어:"
+
+msgid "Encoding of non-Unicode files:"
+msgstr "유니코드가 아닌 파일의 인코딩:"
+
+msgid "Text size:"
+msgstr "텍스트 크기:"
+
+msgid "Vertical position:"
+msgstr "세로 위치:"
+
+msgid "OpenSubtitles.com API key:"
+msgstr "OpenSubtitles.com API 키:"
+
+msgid "Use this style for plain text subtitles (applies to newly opened files):"
+msgstr "일반 텍스트 자막에 이 스타일 사용 (새로 여는 파일에 적용):"
+
+msgid "Bold"
+msgstr "굵게"
+
+msgid "Text color:"
+msgstr "텍스트 색상:"
+
+msgid "Outline color:"
+msgstr "외곽선 색상:"
+
+msgid "Outline width (x0.1):"
+msgstr "외곽선 두께 (x0.1):"
+
+msgid "Shadow depth (x0.1):"
+msgstr "그림자 깊이 (x0.1):"
+
+msgid "Reset All to Defaults"
+msgstr "모두 기본값으로 재설정"
+
+msgid "&Add Files..."
+msgstr "파일 추가..."
+
+msgid "&Open Playlist..."
+msgstr "재생 목록 열기..."
+
+msgid "Open Playlist"
+msgstr "재생 목록 열기"
+
+msgid "Playlists (*.m3u *.m3u8 *.mpcpl)"
+msgstr "재생 목록 (*.m3u *.m3u8 *.mpcpl)"
+
+msgid "Save Playlist"
+msgstr "재생 목록 저장"
+
+msgid "M3U playlist (*.m3u8 *.m3u)"
+msgstr "M3U 재생 목록 (*.m3u8 *.m3u)"
+
+msgid "Open Shader Folder"
+msgstr "셰이더 폴더 열기"
+
+msgid "Double-click a shader to add it to the pre-resize list. Own shaders are GLSL files (*.glsl) in the shader folder."
+msgstr "셰이더를 두 번 클릭하면 리사이즈 전 목록에 추가됩니다. 직접 만든 셰이더는 셰이더 폴더의 GLSL 파일 (*.glsl)입니다."
+
+msgid "Move the following lines too"
+msgstr "다음 줄도 함께 이동"
+
+msgid "Search"
+msgstr "검색"
+
+msgid "Match"
+msgstr "일치도"
+
+msgid "Enter your OpenSubtitles.com API key in Options > Subtitles first."
+msgstr "먼저 옵션 > 자막에서 OpenSubtitles.com API 키를 입력하세요."
+
+msgid "Searching..."
+msgstr "검색 중..."
+
+msgid "Exact"
+msgstr "정확"
+
+msgid "%n subtitle(s) found"
+msgstr "자막 %n개를 찾았습니다"
+
+msgid "Downloading..."
+msgstr "다운로드 중..."
+
+msgid "the service returned no download link"
+msgstr "서비스에서 다운로드 링크를 반환하지 않았습니다"
+
+msgid "The subtitle file could not be saved."
+msgstr "자막 파일을 저장할 수 없습니다."

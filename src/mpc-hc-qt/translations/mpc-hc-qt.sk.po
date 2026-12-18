@@ -1,0 +1,422 @@
+# sk translation of the strings that only exist in the Qt version of MPC-HC.
+# The strings shared with the Windows version come from src/mpc-hc/mpcresources/PO.
+msgid ""
+msgstr ""
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No title sets were found in the VIDEO_TS folder."
+msgstr "V priečinku VIDEO_TS sa nenašli žiadne sady titulov."
+
+msgid "No streams were found in the BDMV folder."
+msgstr "V priečinku BDMV sa nenašli žiadne streamy."
+
+msgid "The folder contains neither a VIDEO_TS nor a BDMV directory."
+msgstr "Priečinok neobsahuje adresár VIDEO_TS ani BDMV."
+
+msgid "The file could not be opened."
+msgstr "Súbor sa nepodarilo otvoriť."
+
+msgid "File Name: %1"
+msgstr "Názov súboru: %1"
+
+msgid "File Size: %1"
+msgstr "Veľkosť súboru: %1"
+
+msgid "Resolution: %1x%2"
+msgstr "Rozlíšenie: %1x%2"
+
+msgid "Duration: %1"
+msgstr "Trvanie: %1"
+
+msgid "The file has no video stream to take thumbnails from."
+msgstr "Súbor neobsahuje video stream, z ktorého by sa dali vytvoriť miniatúry."
+
+msgid "This build of FFmpeg has no \"%1\" input device."
+msgstr "Tento build FFmpeg nemá vstupné zariadenie \"%1\"."
+
+msgid "The file contains no playable audio or video streams."
+msgstr "Súbor neobsahuje žiadne prehrateľné audio ani video streamy."
+
+msgid "Chapter %1"
+msgstr "Kapitola %1"
+
+msgid "Video filters: %1"
+msgstr "Video filtre: %1"
+
+msgid "Audio filters: %1"
+msgstr "Audio filtre: %1"
+
+msgid "Video and audio devices cannot be opened together: the audio device is used when no video device is selected."
+msgstr "Video a audio zariadenia nie je možné otvoriť spoločne: ak nie je vybrané video zariadenie, použije sa audio zariadenie."
+
+msgid "FFmpeg input device:"
+msgstr "Vstupné zariadenie FFmpeg:"
+
+msgid "In"
+msgstr "Začiatok"
+
+msgid "Out"
+msgstr "Koniec"
+
+msgid "Set In"
+msgstr "Nastaviť začiatok"
+
+msgid "Set Out"
+msgstr "Nastaviť koniec"
+
+msgid "New Clip"
+msgstr "Nový klip"
+
+msgid "The edit list could not be saved."
+msgstr "Zoznam úprav sa nepodarilo uložiť."
+
+msgid "Edit list saved: %1"
+msgstr "Zoznam úprav uložený: %1"
+
+msgid "Media files (%1);;Playlists (*.m3u *.m3u8 *.mpcpl);;All files (*)"
+msgstr "Multimediálne súbory (%1);;Zoznamy skladieb (*.m3u *.m3u8 *.mpcpl);;Všetky súbory (*)"
+
+msgid "Add Files"
+msgstr "Pridať súbory"
+
+msgid "&Open File/URL..."
+msgstr "&Otvoriť súbor/URL..."
+
+msgid "Full Screen (secondary)"
+msgstr "Celá obrazovka (sekundárna)"
+
+msgid "Rotate Clockwise"
+msgstr "Otočiť v smere hodín"
+
+msgid "Rotate Counterclockwise"
+msgstr "Otočiť proti smeru hodín"
+
+msgid "Off"
+msgstr "Vypnuté"
+
+msgid "Bicubic"
+msgstr "Bikubické"
+
+msgid "Toggle Pre-Resize Shaders"
+msgstr "Prepnúť shadery pred zmenou veľkosti"
+
+msgid "Toggle Post-Resize Shaders"
+msgstr "Prepnúť shadery po zmene veľkosti"
+
+msgid "Normalize: On"
+msgstr "Normalizácia: zapnutá"
+
+msgid "Normalize: Off"
+msgstr "Normalizácia: vypnutá"
+
+msgid "Frame Step Back"
+msgstr "Krok o snímku späť"
+
+msgid "Previous Audio Track"
+msgstr "Predchádzajúca zvuková stopa"
+
+msgid "Previous Subtitle Track"
+msgstr "Predchádzajúca stopa titulkov"
+
+msgid "Subtitles On/Off"
+msgstr "Titulky zap./vyp."
+
+msgid "Go to Previous Subtitle"
+msgstr "Prejsť na predchádzajúci titulok"
+
+msgid "Go to Next Subtitle"
+msgstr "Prejsť na ďalší titulok"
+
+msgid "Added to favorites"
+msgstr "Pridané do obľúbených"
+
+msgid "Deinterlacing"
+msgstr "Odstránenie prekladania"
+
+msgid "Color"
+msgstr "Farba"
+
+msgid "(empty)"
+msgstr "(prázdne)"
+
+msgid "(none)"
+msgstr "(žiadne)"
+
+msgid "&No subtitles"
+msgstr "&Bez titulkov"
+
+msgid "Subtitles loaded"
+msgstr "Titulky načítané"
+
+msgid "Failed to load subtitles"
+msgstr "Titulky sa nepodarilo načítať"
+
+msgid "Invalid device address"
+msgstr "Neplatná adresa zariadenia"
+
+msgid "Subtitle files (%1);;All files (*)"
+msgstr "Súbory titulkov (%1);;Všetky súbory (*)"
+
+msgid "The subtitle file could not be loaded."
+msgstr "Súbor titulkov sa nepodarilo načítať."
+
+msgid "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+msgstr "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+
+msgid "Image saved: %1"
+msgstr "Obrázok uložený: %1"
+
+msgid "Failed to save the image"
+msgstr "Obrázok sa nepodarilo uložiť"
+
+msgid "Failed to open %1: %2"
+msgstr "Nepodarilo sa otvoriť %1: %2"
+
+msgid "Failed to open the file.\n\n%1\n\n%2"
+msgstr "Súbor sa nepodarilo otvoriť.\n\n%1\n\n%2"
+
+msgid "The system action could not be started"
+msgstr "Systémovú akciu sa nepodarilo spustiť"
+
+msgid "Time (hh:mm:ss.ms):"
+msgstr "Čas (hh:mm:ss.ms):"
+
+msgid "Speed: %1x"
+msgstr "Rýchlosť: %1x"
+
+msgid "Volume: %1%"
+msgstr "Hlasitosť: %1%"
+
+msgid "Audio delay: %1 ms"
+msgstr "Oneskorenie zvuku: %1 ms"
+
+msgid "Subtitle delay: %1 ms"
+msgstr "Oneskorenie titulkov: %1 ms"
+
+msgid "Audio: %1"
+msgstr "Zvuk: %1"
+
+msgid "Subtitles: off"
+msgstr "Titulky: vypnuté"
+
+msgid "Subtitles: %1"
+msgstr "Titulky: %1"
+
+msgid "Subtitles: on"
+msgstr "Titulky: zapnuté"
+
+msgid "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema for macOS and Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>This program is free software licensed under the GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+msgstr "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema pre macOS a Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>Tento program je slobodný softvér licencovaný pod GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+
+msgid "About MPC-HC"
+msgstr "O programe MPC-HC"
+
+msgid "Only local files can be copied"
+msgstr "Kopírovať možno iba lokálne súbory"
+
+msgid "Copy saved: %1"
+msgstr "Kópia uložená: %1"
+
+msgid "Failed to save the copy"
+msgstr "Kópiu sa nepodarilo uložiť"
+
+msgid "JPEG (*.jpg);;PNG (*.png)"
+msgstr "JPEG (*.jpg);;PNG (*.png)"
+
+msgid "Thumbnails saved: %1"
+msgstr "Miniatúry uložené: %1"
+
+msgid "Only text subtitles can be saved"
+msgstr "Uložiť možno iba textové titulky"
+
+msgid "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+msgstr "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+
+msgid "Subtitles saved: %1"
+msgstr "Titulky uložené: %1"
+
+msgid "Failed to save the subtitles"
+msgstr "Titulky sa nepodarilo uložiť"
+
+msgid "Post-resize shaders"
+msgstr "Shadery po zmene veľkosti"
+
+msgid "Pre-resize shaders"
+msgstr "Shadery pred zmenou veľkosti"
+
+msgid "On"
+msgstr "Zapnuté"
+
+msgid "Shader preset: %1"
+msgstr "Predvoľba shaderov: %1"
+
+msgid "Volume boost: %1%"
+msgstr "Zosilnenie hlasitosti: %1%"
+
+msgid "Album"
+msgstr "Album"
+
+msgid "Date"
+msgstr "Dátum"
+
+msgid "Web interface: port %1 is not available"
+msgstr "Webové rozhranie: port %1 nie je dostupný"
+
+msgid "Web Interface"
+msgstr "Webové rozhranie"
+
+msgid "Keys"
+msgstr "Klávesy"
+
+msgid "Show OSD"
+msgstr "Zobraziť OSD"
+
+msgid "The language changes after the player is restarted."
+msgstr "Jazyk sa zmení po reštartovaní prehrávača."
+
+msgid "Use hardware video decoding when available"
+msgstr "Používať hardvérové dekódovanie videa, ak je dostupné"
+
+msgid "e.g. eng jpn"
+msgstr "napr. eng jpn"
+
+msgid "Auto (x2)"
+msgstr "Auto (x2)"
+
+msgid "Preferred audio languages:"
+msgstr "Preferované jazyky zvuku:"
+
+msgid "Small jump:"
+msgstr "Malý skok:"
+
+msgid "Medium jump:"
+msgstr "Stredný skok:"
+
+msgid "Large jump:"
+msgstr "Veľký skok:"
+
+msgid "Use the speaker layout of the output device (5.1 / 7.1)"
+msgstr "Použiť rozloženie reproduktorov výstupného zariadenia (5.1 / 7.1)"
+
+msgid "Without this option the sound is downmixed to stereo."
+msgstr "Bez tejto voľby sa zvuk prevedie na stereo."
+
+msgid "The mapping replaces the standard downmix while the sound is played in stereo."
+msgstr "Mapovanie nahradí štandardný prevod, keď sa zvuk prehráva v stereu."
+
+msgid "Deinterlacing:"
+msgstr "Odstránenie prekladania:"
+
+msgid "FFmpeg video filter chain (libavfilter syntax), applied to the decoded frames. Empty: none."
+msgstr "Reťazec video filtrov FFmpeg (syntax libavfilter) použitý na dekódované snímky. Prázdne: žiadny."
+
+msgid "FFmpeg audio filter chain (libavfilter syntax), applied before normalization and boost. Empty: none."
+msgstr "Reťazec audio filtrov FFmpeg (syntax libavfilter) použitý pred normalizáciou a zosilnením. Prázdne: žiadny."
+
+msgid "The filter chain is valid."
+msgstr "Reťazec filtrov je platný."
+
+msgid "Error: %1"
+msgstr "Chyba: %1"
+
+msgid "The player can then be controlled from a browser at http://localhost:PORT/. Anyone who can reach the port can control playback, so only allow other computers on a network you trust."
+msgstr "Prehrávač je potom možné ovládať z prehliadača na adrese http://localhost:PORT/. Ktokoľvek, kto sa dostane na port, môže ovládať prehrávanie, preto povoľte ostatné počítače iba v sieti, ktorej dôverujete."
+
+msgid "Auto-load subtitle files next to the video"
+msgstr "Automaticky načítať súbory titulkov vedľa videa"
+
+msgid "e.g. eng rus"
+msgstr "napr. eng rus"
+
+msgid "Preferred subtitle languages:"
+msgstr "Preferované jazyky titulkov:"
+
+msgid "Encoding of non-Unicode files:"
+msgstr "Kódovanie súborov, ktoré nie sú v Unicode:"
+
+msgid "Text size:"
+msgstr "Veľkosť textu:"
+
+msgid "Vertical position:"
+msgstr "Zvislá poloha:"
+
+msgid "OpenSubtitles.com API key:"
+msgstr "Kľúč API OpenSubtitles.com:"
+
+msgid "Use this style for plain text subtitles (applies to newly opened files):"
+msgstr "Použiť tento štýl pre titulky v čistom texte (platí pre novo otvorené súbory):"
+
+msgid "Bold"
+msgstr "Tučné"
+
+msgid "Text color:"
+msgstr "Farba textu:"
+
+msgid "Outline color:"
+msgstr "Farba obrysu:"
+
+msgid "Outline width (x0.1):"
+msgstr "Šírka obrysu (x0.1):"
+
+msgid "Shadow depth (x0.1):"
+msgstr "Hĺbka tieňa (x0.1):"
+
+msgid "Reset All to Defaults"
+msgstr "Obnoviť všetko na predvolené hodnoty"
+
+msgid "&Add Files..."
+msgstr "&Pridať súbory..."
+
+msgid "&Open Playlist..."
+msgstr "&Otvoriť zoznam skladieb..."
+
+msgid "Open Playlist"
+msgstr "Otvoriť zoznam skladieb"
+
+msgid "Playlists (*.m3u *.m3u8 *.mpcpl)"
+msgstr "Zoznamy skladieb (*.m3u *.m3u8 *.mpcpl)"
+
+msgid "Save Playlist"
+msgstr "Uložiť zoznam skladieb"
+
+msgid "M3U playlist (*.m3u8 *.m3u)"
+msgstr "Zoznam skladieb M3U (*.m3u8 *.m3u)"
+
+msgid "Open Shader Folder"
+msgstr "Otvoriť priečinok shaderov"
+
+msgid "Double-click a shader to add it to the pre-resize list. Own shaders are GLSL files (*.glsl) in the shader folder."
+msgstr "Dvojitým kliknutím na shader ho pridáte do zoznamu pred zmenou veľkosti. Vlastné shadery sú súbory GLSL (*.glsl) v priečinku shaderov."
+
+msgid "Move the following lines too"
+msgstr "Presunúť aj nasledujúce riadky"
+
+msgid "Search"
+msgstr "Hľadať"
+
+msgid "Match"
+msgstr "Zhoda"
+
+msgid "Enter your OpenSubtitles.com API key in Options > Subtitles first."
+msgstr "Najprv zadajte kľúč API OpenSubtitles.com v Možnosti > Titulky."
+
+msgid "Searching..."
+msgstr "Vyhľadávanie..."
+
+msgid "Exact"
+msgstr "Presne"
+
+msgid "%n subtitle(s) found"
+msgstr "Nájdené titulky: %n"
+
+msgid "Downloading..."
+msgstr "Sťahovanie..."
+
+msgid "the service returned no download link"
+msgstr "služba nevrátila odkaz na stiahnutie"
+
+msgid "The subtitle file could not be saved."
+msgstr "Súbor titulkov sa nepodarilo uložiť."

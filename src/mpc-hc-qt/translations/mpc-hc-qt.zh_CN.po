@@ -1,0 +1,422 @@
+# Translation of the strings that only exist in the Qt version of MPC-HC.
+# The strings shared with the Windows version come from src/mpc-hc/mpcresources/PO.
+msgid ""
+msgstr ""
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No title sets were found in the VIDEO_TS folder."
+msgstr "在 VIDEO_TS 文件夹中未找到标题集。"
+
+msgid "No streams were found in the BDMV folder."
+msgstr "在 BDMV 文件夹中未找到流。"
+
+msgid "The folder contains neither a VIDEO_TS nor a BDMV directory."
+msgstr "该文件夹中既没有 VIDEO_TS 目录，也没有 BDMV 目录。"
+
+msgid "The file could not be opened."
+msgstr "无法打开该文件。"
+
+msgid "File Name: %1"
+msgstr "文件名：%1"
+
+msgid "File Size: %1"
+msgstr "文件大小：%1"
+
+msgid "Resolution: %1x%2"
+msgstr "分辨率：%1x%2"
+
+msgid "Duration: %1"
+msgstr "时长：%1"
+
+msgid "The file has no video stream to take thumbnails from."
+msgstr "该文件没有可用于截取缩略图的视频流。"
+
+msgid "This build of FFmpeg has no \"%1\" input device."
+msgstr "此 FFmpeg 版本没有“%1”输入设备。"
+
+msgid "The file contains no playable audio or video streams."
+msgstr "该文件不包含可播放的音频或视频流。"
+
+msgid "Chapter %1"
+msgstr "章节 %1"
+
+msgid "Video filters: %1"
+msgstr "视频滤镜：%1"
+
+msgid "Audio filters: %1"
+msgstr "音频滤镜：%1"
+
+msgid "Video and audio devices cannot be opened together: the audio device is used when no video device is selected."
+msgstr "无法同时打开视频和音频设备：未选择视频设备时将使用音频设备。"
+
+msgid "FFmpeg input device:"
+msgstr "FFmpeg 输入设备："
+
+msgid "In"
+msgstr "入点"
+
+msgid "Out"
+msgstr "出点"
+
+msgid "Set In"
+msgstr "设置入点"
+
+msgid "Set Out"
+msgstr "设置出点"
+
+msgid "New Clip"
+msgstr "新建片段"
+
+msgid "The edit list could not be saved."
+msgstr "无法保存编辑列表。"
+
+msgid "Edit list saved: %1"
+msgstr "编辑列表已保存：%1"
+
+msgid "Media files (%1);;Playlists (*.m3u *.m3u8 *.mpcpl);;All files (*)"
+msgstr "媒体文件 (%1);;播放列表 (*.m3u *.m3u8 *.mpcpl);;所有文件 (*)"
+
+msgid "Add Files"
+msgstr "添加文件"
+
+msgid "&Open File/URL..."
+msgstr "打开文件/URL..."
+
+msgid "Full Screen (secondary)"
+msgstr "全屏（副屏）"
+
+msgid "Rotate Clockwise"
+msgstr "顺时针旋转"
+
+msgid "Rotate Counterclockwise"
+msgstr "逆时针旋转"
+
+msgid "Off"
+msgstr "关闭"
+
+msgid "Bicubic"
+msgstr "双三次"
+
+msgid "Toggle Pre-Resize Shaders"
+msgstr "切换缩放前着色器"
+
+msgid "Toggle Post-Resize Shaders"
+msgstr "切换缩放后着色器"
+
+msgid "Normalize: On"
+msgstr "音量标准化：开"
+
+msgid "Normalize: Off"
+msgstr "音量标准化：关"
+
+msgid "Frame Step Back"
+msgstr "逐帧后退"
+
+msgid "Previous Audio Track"
+msgstr "上一个音轨"
+
+msgid "Previous Subtitle Track"
+msgstr "上一个字幕轨"
+
+msgid "Subtitles On/Off"
+msgstr "字幕开/关"
+
+msgid "Go to Previous Subtitle"
+msgstr "转到上一条字幕"
+
+msgid "Go to Next Subtitle"
+msgstr "转到下一条字幕"
+
+msgid "Added to favorites"
+msgstr "已添加到收藏夹"
+
+msgid "Deinterlacing"
+msgstr "去隔行"
+
+msgid "Color"
+msgstr "颜色"
+
+msgid "(empty)"
+msgstr "（空）"
+
+msgid "(none)"
+msgstr "（无）"
+
+msgid "&No subtitles"
+msgstr "无字幕"
+
+msgid "Subtitles loaded"
+msgstr "字幕已加载"
+
+msgid "Failed to load subtitles"
+msgstr "加载字幕失败"
+
+msgid "Invalid device address"
+msgstr "设备地址无效"
+
+msgid "Subtitle files (%1);;All files (*)"
+msgstr "字幕文件 (%1);;所有文件 (*)"
+
+msgid "The subtitle file could not be loaded."
+msgstr "无法加载该字幕文件。"
+
+msgid "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+msgstr "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+
+msgid "Image saved: %1"
+msgstr "图像已保存：%1"
+
+msgid "Failed to save the image"
+msgstr "保存图像失败"
+
+msgid "Failed to open %1: %2"
+msgstr "无法打开 %1：%2"
+
+msgid "Failed to open the file.\n\n%1\n\n%2"
+msgstr "无法打开该文件。\n\n%1\n\n%2"
+
+msgid "The system action could not be started"
+msgstr "无法启动该系统操作"
+
+msgid "Time (hh:mm:ss.ms):"
+msgstr "时间 (hh:mm:ss.ms)："
+
+msgid "Speed: %1x"
+msgstr "速度：%1x"
+
+msgid "Volume: %1%"
+msgstr "音量：%1%"
+
+msgid "Audio delay: %1 ms"
+msgstr "音频延迟：%1 毫秒"
+
+msgid "Subtitle delay: %1 ms"
+msgstr "字幕延迟：%1 毫秒"
+
+msgid "Audio: %1"
+msgstr "音频：%1"
+
+msgid "Subtitles: off"
+msgstr "字幕：关"
+
+msgid "Subtitles: %1"
+msgstr "字幕：%1"
+
+msgid "Subtitles: on"
+msgstr "字幕：开"
+
+msgid "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema for macOS and Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>This program is free software licensed under the GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+msgstr "<h3>MPC-HC %1</h3><p>适用于 macOS 和 Linux 的 Media Player Classic - Home Cinema。</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>本程序是依据 GNU GPL v3 授权的自由软件。<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+
+msgid "About MPC-HC"
+msgstr "关于 MPC-HC"
+
+msgid "Only local files can be copied"
+msgstr "只能复制本地文件"
+
+msgid "Copy saved: %1"
+msgstr "副本已保存：%1"
+
+msgid "Failed to save the copy"
+msgstr "保存副本失败"
+
+msgid "JPEG (*.jpg);;PNG (*.png)"
+msgstr "JPEG (*.jpg);;PNG (*.png)"
+
+msgid "Thumbnails saved: %1"
+msgstr "缩略图已保存：%1"
+
+msgid "Only text subtitles can be saved"
+msgstr "只能保存文本字幕"
+
+msgid "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+msgstr "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+
+msgid "Subtitles saved: %1"
+msgstr "字幕已保存：%1"
+
+msgid "Failed to save the subtitles"
+msgstr "保存字幕失败"
+
+msgid "Post-resize shaders"
+msgstr "缩放后着色器"
+
+msgid "Pre-resize shaders"
+msgstr "缩放前着色器"
+
+msgid "On"
+msgstr "开"
+
+msgid "Shader preset: %1"
+msgstr "着色器预设：%1"
+
+msgid "Volume boost: %1%"
+msgstr "音量增强：%1%"
+
+msgid "Album"
+msgstr "专辑"
+
+msgid "Date"
+msgstr "日期"
+
+msgid "Web interface: port %1 is not available"
+msgstr "Web 界面：端口 %1 不可用"
+
+msgid "Web Interface"
+msgstr "Web 界面"
+
+msgid "Keys"
+msgstr "按键"
+
+msgid "Show OSD"
+msgstr "显示 OSD"
+
+msgid "The language changes after the player is restarted."
+msgstr "语言将在播放器重新启动后更改。"
+
+msgid "Use hardware video decoding when available"
+msgstr "可用时使用硬件视频解码"
+
+msgid "e.g. eng jpn"
+msgstr "例如 eng jpn"
+
+msgid "Auto (x2)"
+msgstr "自动 (x2)"
+
+msgid "Preferred audio languages:"
+msgstr "首选音频语言："
+
+msgid "Small jump:"
+msgstr "小幅跳转："
+
+msgid "Medium jump:"
+msgstr "中幅跳转："
+
+msgid "Large jump:"
+msgstr "大幅跳转："
+
+msgid "Use the speaker layout of the output device (5.1 / 7.1)"
+msgstr "使用输出设备的扬声器布局 (5.1 / 7.1)"
+
+msgid "Without this option the sound is downmixed to stereo."
+msgstr "不启用此选项时，声音将被下混为立体声。"
+
+msgid "The mapping replaces the standard downmix while the sound is played in stereo."
+msgstr "在以立体声播放时，该映射将取代标准下混。"
+
+msgid "Deinterlacing:"
+msgstr "去隔行："
+
+msgid "FFmpeg video filter chain (libavfilter syntax), applied to the decoded frames. Empty: none."
+msgstr "FFmpeg 视频滤镜链（libavfilter 语法），应用于解码后的帧。留空：无。"
+
+msgid "FFmpeg audio filter chain (libavfilter syntax), applied before normalization and boost. Empty: none."
+msgstr "FFmpeg 音频滤镜链（libavfilter 语法），在音量标准化和增强之前应用。留空：无。"
+
+msgid "The filter chain is valid."
+msgstr "滤镜链有效。"
+
+msgid "Error: %1"
+msgstr "错误：%1"
+
+msgid "The player can then be controlled from a browser at http://localhost:PORT/. Anyone who can reach the port can control playback, so only allow other computers on a network you trust."
+msgstr "之后可在浏览器中控制播放器，地址为 http://localhost:PORT/. 任何能访问该端口的人都可以控制播放，因此只允许来自可信网络的其他计算机访问。"
+
+msgid "Auto-load subtitle files next to the video"
+msgstr "自动加载视频旁的字幕文件"
+
+msgid "e.g. eng rus"
+msgstr "例如 eng rus"
+
+msgid "Preferred subtitle languages:"
+msgstr "首选字幕语言："
+
+msgid "Encoding of non-Unicode files:"
+msgstr "非 Unicode 文件的编码："
+
+msgid "Text size:"
+msgstr "文字大小："
+
+msgid "Vertical position:"
+msgstr "垂直位置："
+
+msgid "OpenSubtitles.com API key:"
+msgstr "OpenSubtitles.com API 密钥："
+
+msgid "Use this style for plain text subtitles (applies to newly opened files):"
+msgstr "对纯文本字幕使用此样式（应用于新打开的文件）："
+
+msgid "Bold"
+msgstr "粗体"
+
+msgid "Text color:"
+msgstr "文字颜色："
+
+msgid "Outline color:"
+msgstr "轮廓颜色："
+
+msgid "Outline width (x0.1):"
+msgstr "轮廓宽度 (x0.1)："
+
+msgid "Shadow depth (x0.1):"
+msgstr "阴影深度 (x0.1)："
+
+msgid "Reset All to Defaults"
+msgstr "全部重置为默认值"
+
+msgid "&Add Files..."
+msgstr "添加文件..."
+
+msgid "&Open Playlist..."
+msgstr "打开播放列表..."
+
+msgid "Open Playlist"
+msgstr "打开播放列表"
+
+msgid "Playlists (*.m3u *.m3u8 *.mpcpl)"
+msgstr "播放列表 (*.m3u *.m3u8 *.mpcpl)"
+
+msgid "Save Playlist"
+msgstr "保存播放列表"
+
+msgid "M3U playlist (*.m3u8 *.m3u)"
+msgstr "M3U 播放列表 (*.m3u8 *.m3u)"
+
+msgid "Open Shader Folder"
+msgstr "打开着色器文件夹"
+
+msgid "Double-click a shader to add it to the pre-resize list. Own shaders are GLSL files (*.glsl) in the shader folder."
+msgstr "双击着色器可将其添加到缩放前列表。自定义着色器是着色器文件夹中的 GLSL 文件 (*.glsl)。"
+
+msgid "Move the following lines too"
+msgstr "同时移动后面的行"
+
+msgid "Search"
+msgstr "搜索"
+
+msgid "Match"
+msgstr "匹配度"
+
+msgid "Enter your OpenSubtitles.com API key in Options > Subtitles first."
+msgstr "请先在“选项 > 字幕”中输入您的 OpenSubtitles.com API 密钥。"
+
+msgid "Searching..."
+msgstr "正在搜索..."
+
+msgid "Exact"
+msgstr "精确"
+
+msgid "%n subtitle(s) found"
+msgstr "找到 %n 个字幕"
+
+msgid "Downloading..."
+msgstr "正在下载..."
+
+msgid "the service returned no download link"
+msgstr "服务未返回下载链接"
+
+msgid "The subtitle file could not be saved."
+msgstr "无法保存该字幕文件。"

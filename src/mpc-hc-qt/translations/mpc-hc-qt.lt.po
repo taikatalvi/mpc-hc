@@ -1,0 +1,422 @@
+# lt translation of the strings that only exist in the Qt version of MPC-HC.
+# The strings shared with the Windows version come from src/mpc-hc/mpcresources/PO.
+msgid ""
+msgstr ""
+"Language: lt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No title sets were found in the VIDEO_TS folder."
+msgstr "Aplanke VIDEO_TS nerasta pavadinimų rinkinių."
+
+msgid "No streams were found in the BDMV folder."
+msgstr "Aplanke BDMV nerasta srautų."
+
+msgid "The folder contains neither a VIDEO_TS nor a BDMV directory."
+msgstr "Aplanke nėra nei VIDEO_TS, nei BDMV katalogo."
+
+msgid "The file could not be opened."
+msgstr "Nepavyko atidaryti failo."
+
+msgid "File Name: %1"
+msgstr "Failo pavadinimas: %1"
+
+msgid "File Size: %1"
+msgstr "Failo dydis: %1"
+
+msgid "Resolution: %1x%2"
+msgstr "Skiriamoji geba: %1x%2"
+
+msgid "Duration: %1"
+msgstr "Trukmė: %1"
+
+msgid "The file has no video stream to take thumbnails from."
+msgstr "Faile nėra vaizdo srauto miniatiūroms gauti."
+
+msgid "This build of FFmpeg has no \"%1\" input device."
+msgstr "Šioje FFmpeg versijoje nėra įvesties įrenginio „%1“."
+
+msgid "The file contains no playable audio or video streams."
+msgstr "Faile nėra grojamų garso ar vaizdo srautų."
+
+msgid "Chapter %1"
+msgstr "%1 skyrius"
+
+msgid "Video filters: %1"
+msgstr "Vaizdo filtrai: %1"
+
+msgid "Audio filters: %1"
+msgstr "Garso filtrai: %1"
+
+msgid "Video and audio devices cannot be opened together: the audio device is used when no video device is selected."
+msgstr "Vaizdo ir garso įrenginių negalima atidaryti kartu: kai vaizdo įrenginys nepasirinktas, naudojamas garso įrenginys."
+
+msgid "FFmpeg input device:"
+msgstr "FFmpeg įvesties įrenginys:"
+
+msgid "In"
+msgstr "Pradžia"
+
+msgid "Out"
+msgstr "Pabaiga"
+
+msgid "Set In"
+msgstr "Nustatyti pradžią"
+
+msgid "Set Out"
+msgstr "Nustatyti pabaigą"
+
+msgid "New Clip"
+msgstr "Naujas fragmentas"
+
+msgid "The edit list could not be saved."
+msgstr "Nepavyko įrašyti redagavimo sąrašo."
+
+msgid "Edit list saved: %1"
+msgstr "Redagavimo sąrašas įrašytas: %1"
+
+msgid "Media files (%1);;Playlists (*.m3u *.m3u8 *.mpcpl);;All files (*)"
+msgstr "Medijos failai (%1);;Grojaraščiai (*.m3u *.m3u8 *.mpcpl);;Visi failai (*)"
+
+msgid "Add Files"
+msgstr "Pridėti failų"
+
+msgid "&Open File/URL..."
+msgstr "&Atverti failą/URL..."
+
+msgid "Full Screen (secondary)"
+msgstr "Visas ekranas (antrinis)"
+
+msgid "Rotate Clockwise"
+msgstr "Sukti pagal laikrodžio rodyklę"
+
+msgid "Rotate Counterclockwise"
+msgstr "Sukti prieš laikrodžio rodyklę"
+
+msgid "Off"
+msgstr "Išjungta"
+
+msgid "Bicubic"
+msgstr "Bikubinis"
+
+msgid "Toggle Pre-Resize Shaders"
+msgstr "Perjungti šešėliuoklius prieš dydžio keitimą"
+
+msgid "Toggle Post-Resize Shaders"
+msgstr "Perjungti šešėliuoklius po dydžio keitimo"
+
+msgid "Normalize: On"
+msgstr "Normalizavimas: įjungtas"
+
+msgid "Normalize: Off"
+msgstr "Normalizavimas: išjungtas"
+
+msgid "Frame Step Back"
+msgstr "Kadras atgal"
+
+msgid "Previous Audio Track"
+msgstr "Ankstesnis garso takelis"
+
+msgid "Previous Subtitle Track"
+msgstr "Ankstesnis subtitrų takelis"
+
+msgid "Subtitles On/Off"
+msgstr "Subtitrai įjungti/išjungti"
+
+msgid "Go to Previous Subtitle"
+msgstr "Eiti į ankstesnius subtitrus"
+
+msgid "Go to Next Subtitle"
+msgstr "Eiti į kitus subtitrus"
+
+msgid "Added to favorites"
+msgstr "Pridėta prie mėgstamiausių"
+
+msgid "Deinterlacing"
+msgstr "Dviejų pusrėmių naikinimas"
+
+msgid "Color"
+msgstr "Spalva"
+
+msgid "(empty)"
+msgstr "(tuščia)"
+
+msgid "(none)"
+msgstr "(nėra)"
+
+msgid "&No subtitles"
+msgstr "&Be subtitrų"
+
+msgid "Subtitles loaded"
+msgstr "Subtitrai įkelti"
+
+msgid "Failed to load subtitles"
+msgstr "Nepavyko įkelti subtitrų"
+
+msgid "Invalid device address"
+msgstr "Neteisingas įrenginio adresas"
+
+msgid "Subtitle files (%1);;All files (*)"
+msgstr "Subtitrų failai (%1);;Visi failai (*)"
+
+msgid "The subtitle file could not be loaded."
+msgstr "Nepavyko įkelti subtitrų failo."
+
+msgid "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+msgstr "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+
+msgid "Image saved: %1"
+msgstr "Vaizdas įrašytas: %1"
+
+msgid "Failed to save the image"
+msgstr "Nepavyko įrašyti vaizdo"
+
+msgid "Failed to open %1: %2"
+msgstr "Nepavyko atidaryti %1: %2"
+
+msgid "Failed to open the file.\n\n%1\n\n%2"
+msgstr "Nepavyko atidaryti failo.\n\n%1\n\n%2"
+
+msgid "The system action could not be started"
+msgstr "Nepavyko paleisti sistemos veiksmo"
+
+msgid "Time (hh:mm:ss.ms):"
+msgstr "Laikas (hh:mm:ss.ms):"
+
+msgid "Speed: %1x"
+msgstr "Greitis: %1x"
+
+msgid "Volume: %1%"
+msgstr "Garsumas: %1%"
+
+msgid "Audio delay: %1 ms"
+msgstr "Garso delsa: %1 ms"
+
+msgid "Subtitle delay: %1 ms"
+msgstr "Subtitrų delsa: %1 ms"
+
+msgid "Audio: %1"
+msgstr "Garsas: %1"
+
+msgid "Subtitles: off"
+msgstr "Subtitrai: išjungti"
+
+msgid "Subtitles: %1"
+msgstr "Subtitrai: %1"
+
+msgid "Subtitles: on"
+msgstr "Subtitrai: įjungti"
+
+msgid "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema for macOS and Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>This program is free software licensed under the GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+msgstr "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema, skirta macOS ir Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>Ši programa yra laisvoji programinė įranga, licencijuota pagal GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+
+msgid "About MPC-HC"
+msgstr "Apie MPC-HC"
+
+msgid "Only local files can be copied"
+msgstr "Kopijuoti galima tik vietinius failus"
+
+msgid "Copy saved: %1"
+msgstr "Kopija įrašyta: %1"
+
+msgid "Failed to save the copy"
+msgstr "Nepavyko įrašyti kopijos"
+
+msgid "JPEG (*.jpg);;PNG (*.png)"
+msgstr "JPEG (*.jpg);;PNG (*.png)"
+
+msgid "Thumbnails saved: %1"
+msgstr "Miniatiūros įrašytos: %1"
+
+msgid "Only text subtitles can be saved"
+msgstr "Įrašyti galima tik tekstinius subtitrus"
+
+msgid "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+msgstr "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+
+msgid "Subtitles saved: %1"
+msgstr "Subtitrai įrašyti: %1"
+
+msgid "Failed to save the subtitles"
+msgstr "Nepavyko įrašyti subtitrų"
+
+msgid "Post-resize shaders"
+msgstr "Šešėliuokliai po dydžio keitimo"
+
+msgid "Pre-resize shaders"
+msgstr "Šešėliuokliai prieš dydžio keitimą"
+
+msgid "On"
+msgstr "Įjungta"
+
+msgid "Shader preset: %1"
+msgstr "Šešėliuoklių rinkinys: %1"
+
+msgid "Volume boost: %1%"
+msgstr "Garsumo stiprinimas: %1%"
+
+msgid "Album"
+msgstr "Albumas"
+
+msgid "Date"
+msgstr "Data"
+
+msgid "Web interface: port %1 is not available"
+msgstr "Žiniatinklio sąsaja: prievadas %1 nepasiekiamas"
+
+msgid "Web Interface"
+msgstr "Žiniatinklio sąsaja"
+
+msgid "Keys"
+msgstr "Klavišai"
+
+msgid "Show OSD"
+msgstr "Rodyti OSD"
+
+msgid "The language changes after the player is restarted."
+msgstr "Kalba pasikeis iš naujo paleidus grotuvą."
+
+msgid "Use hardware video decoding when available"
+msgstr "Naudoti aparatinį vaizdo dekodavimą, kai įmanoma"
+
+msgid "e.g. eng jpn"
+msgstr "pvz., eng jpn"
+
+msgid "Auto (x2)"
+msgstr "Auto (x2)"
+
+msgid "Preferred audio languages:"
+msgstr "Pageidaujamos garso kalbos:"
+
+msgid "Small jump:"
+msgstr "Mažas šuolis:"
+
+msgid "Medium jump:"
+msgstr "Vidutinis šuolis:"
+
+msgid "Large jump:"
+msgstr "Didelis šuolis:"
+
+msgid "Use the speaker layout of the output device (5.1 / 7.1)"
+msgstr "Naudoti išvesties įrenginio garsiakalbių išdėstymą (5.1 / 7.1)"
+
+msgid "Without this option the sound is downmixed to stereo."
+msgstr "Be šios parinkties garsas sumaišomas į stereo."
+
+msgid "The mapping replaces the standard downmix while the sound is played in stereo."
+msgstr "Susiejimas pakeičia standartinį sumaišymą, kai garsas grojamas stereo režimu."
+
+msgid "Deinterlacing:"
+msgstr "Dviejų pusrėmių naikinimas:"
+
+msgid "FFmpeg video filter chain (libavfilter syntax), applied to the decoded frames. Empty: none."
+msgstr "FFmpeg vaizdo filtrų grandinė (libavfilter sintaksė), taikoma dekoduotiems kadrams. Tuščia: nėra."
+
+msgid "FFmpeg audio filter chain (libavfilter syntax), applied before normalization and boost. Empty: none."
+msgstr "FFmpeg garso filtrų grandinė (libavfilter sintaksė), taikoma prieš normalizavimą ir stiprinimą. Tuščia: nėra."
+
+msgid "The filter chain is valid."
+msgstr "Filtrų grandinė teisinga."
+
+msgid "Error: %1"
+msgstr "Klaida: %1"
+
+msgid "The player can then be controlled from a browser at http://localhost:PORT/. Anyone who can reach the port can control playback, so only allow other computers on a network you trust."
+msgstr "Tada grotuvą galima valdyti iš naršyklės adresu http://localhost:PORT/. Bet kas, galintis pasiekti prievadą, gali valdyti atkūrimą, todėl leiskite kitus kompiuterius tik jums patikimame tinkle."
+
+msgid "Auto-load subtitle files next to the video"
+msgstr "Automatiškai įkelti šalia vaizdo esančius subtitrų failus"
+
+msgid "e.g. eng rus"
+msgstr "pvz., eng rus"
+
+msgid "Preferred subtitle languages:"
+msgstr "Pageidaujamos subtitrų kalbos:"
+
+msgid "Encoding of non-Unicode files:"
+msgstr "Ne Unicode failų koduotė:"
+
+msgid "Text size:"
+msgstr "Teksto dydis:"
+
+msgid "Vertical position:"
+msgstr "Vertikali padėtis:"
+
+msgid "OpenSubtitles.com API key:"
+msgstr "OpenSubtitles.com API raktas:"
+
+msgid "Use this style for plain text subtitles (applies to newly opened files):"
+msgstr "Naudoti šį stilių paprasto teksto subtitrams (taikoma naujai atidarytiems failams):"
+
+msgid "Bold"
+msgstr "Pusjuodis"
+
+msgid "Text color:"
+msgstr "Teksto spalva:"
+
+msgid "Outline color:"
+msgstr "Kontūro spalva:"
+
+msgid "Outline width (x0.1):"
+msgstr "Kontūro plotis (x0.1):"
+
+msgid "Shadow depth (x0.1):"
+msgstr "Šešėlio gylis (x0.1):"
+
+msgid "Reset All to Defaults"
+msgstr "Atkurti visus numatytuosius"
+
+msgid "&Add Files..."
+msgstr "&Pridėti failų..."
+
+msgid "&Open Playlist..."
+msgstr "&Atverti grojaraštį..."
+
+msgid "Open Playlist"
+msgstr "Atverti grojaraštį"
+
+msgid "Playlists (*.m3u *.m3u8 *.mpcpl)"
+msgstr "Grojaraščiai (*.m3u *.m3u8 *.mpcpl)"
+
+msgid "Save Playlist"
+msgstr "Įrašyti grojaraštį"
+
+msgid "M3U playlist (*.m3u8 *.m3u)"
+msgstr "M3U grojaraštis (*.m3u8 *.m3u)"
+
+msgid "Open Shader Folder"
+msgstr "Atverti šešėliuoklių aplanką"
+
+msgid "Double-click a shader to add it to the pre-resize list. Own shaders are GLSL files (*.glsl) in the shader folder."
+msgstr "Dukart spustelėkite šešėliuoklį, kad pridėtumėte jį prie sąrašo prieš dydžio keitimą. Savi šešėliuokliai yra GLSL failai (*.glsl) šešėliuoklių aplanke."
+
+msgid "Move the following lines too"
+msgstr "Perkelti ir toliau einančias eilutes"
+
+msgid "Search"
+msgstr "Ieškoti"
+
+msgid "Match"
+msgstr "Atitikimas"
+
+msgid "Enter your OpenSubtitles.com API key in Options > Subtitles first."
+msgstr "Pirmiausia įveskite savo OpenSubtitles.com API raktą skiltyje Parinktys > Subtitrai."
+
+msgid "Searching..."
+msgstr "Ieškoma..."
+
+msgid "Exact"
+msgstr "Tikslus"
+
+msgid "%n subtitle(s) found"
+msgstr "Rasta subtitrų: %n"
+
+msgid "Downloading..."
+msgstr "Atsisiunčiama..."
+
+msgid "the service returned no download link"
+msgstr "paslauga negrąžino atsisiuntimo nuorodos"
+
+msgid "The subtitle file could not be saved."
+msgstr "Nepavyko įrašyti subtitrų failo."

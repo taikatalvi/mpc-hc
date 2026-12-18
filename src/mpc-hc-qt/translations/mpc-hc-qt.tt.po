@@ -1,0 +1,422 @@
+# Translation of the strings that only exist in the Qt version of MPC-HC.
+# The strings shared with the Windows version come from src/mpc-hc/mpcresources/PO.
+msgid ""
+msgstr ""
+"Language: tt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No title sets were found in the VIDEO_TS folder."
+msgstr "VIDEO_TS папкасында исемлек җыелмалары табылмады."
+
+msgid "No streams were found in the BDMV folder."
+msgstr "BDMV папкасында агымнар табылмады."
+
+msgid "The folder contains neither a VIDEO_TS nor a BDMV directory."
+msgstr "Папкада VIDEO_TS та, BDMV каталогы да юк."
+
+msgid "The file could not be opened."
+msgstr "Файлны ачып булмады."
+
+msgid "File Name: %1"
+msgstr "Файл исеме: %1"
+
+msgid "File Size: %1"
+msgstr "Файл күләме: %1"
+
+msgid "Resolution: %1x%2"
+msgstr "Ачыклык: %1x%2"
+
+msgid "Duration: %1"
+msgstr "Озынлыгы: %1"
+
+msgid "The file has no video stream to take thumbnails from."
+msgstr "Файлда кечкенә рәсемнәр алу өчен видео агымы юк."
+
+msgid "This build of FFmpeg has no \"%1\" input device."
+msgstr "FFmpeg-ның бу җыелмасында \"%1\" кертү җайланмасы юк."
+
+msgid "The file contains no playable audio or video streams."
+msgstr "Файлда уйнатырлык аудио яки видео агымнары юк."
+
+msgid "Chapter %1"
+msgstr "Бүлек %1"
+
+msgid "Video filters: %1"
+msgstr "Видео сөзгечләре: %1"
+
+msgid "Audio filters: %1"
+msgstr "Аудио сөзгечләре: %1"
+
+msgid "Video and audio devices cannot be opened together: the audio device is used when no video device is selected."
+msgstr "Видео һәм аудио җайланмаларын бергә ачып булмый: видео җайланмасы сайланмаган булса, аудио җайланмасы кулланыла."
+
+msgid "FFmpeg input device:"
+msgstr "FFmpeg кертү җайланмасы:"
+
+msgid "In"
+msgstr "Керү"
+
+msgid "Out"
+msgstr "Чыгу"
+
+msgid "Set In"
+msgstr "Керү ноктасын билгеләү"
+
+msgid "Set Out"
+msgstr "Чыгу ноктасын билгеләү"
+
+msgid "New Clip"
+msgstr "Яңа клип"
+
+msgid "The edit list could not be saved."
+msgstr "Төзәтүләр исемлеген саклап булмады."
+
+msgid "Edit list saved: %1"
+msgstr "Төзәтүләр исемлеге сакланды: %1"
+
+msgid "Media files (%1);;Playlists (*.m3u *.m3u8 *.mpcpl);;All files (*)"
+msgstr "Медиа файллар (%1);;Уйнату исемлекләре (*.m3u *.m3u8 *.mpcpl);;Барлык файллар (*)"
+
+msgid "Add Files"
+msgstr "Файллар өстәү"
+
+msgid "&Open File/URL..."
+msgstr "Файлны/URL-ны &ачу..."
+
+msgid "Full Screen (secondary)"
+msgstr "Тулы экран (икенчел)"
+
+msgid "Rotate Clockwise"
+msgstr "Сәгать угы буйлап әйләндерү"
+
+msgid "Rotate Counterclockwise"
+msgstr "Сәгать угына каршы әйләндерү"
+
+msgid "Off"
+msgstr "Сүндерелгән"
+
+msgid "Bicubic"
+msgstr "Бикубик"
+
+msgid "Toggle Pre-Resize Shaders"
+msgstr "Зурайтуга кадәрге шейдерларны күчерү"
+
+msgid "Toggle Post-Resize Shaders"
+msgstr "Зурайтудан соңгы шейдерларны күчерү"
+
+msgid "Normalize: On"
+msgstr "Нормалләштерү: кабызылган"
+
+msgid "Normalize: Off"
+msgstr "Нормалләштерү: сүндерелгән"
+
+msgid "Frame Step Back"
+msgstr "Бер кадр артка"
+
+msgid "Previous Audio Track"
+msgstr "Алдагы аудио юл"
+
+msgid "Previous Subtitle Track"
+msgstr "Алдагы субтитр юлы"
+
+msgid "Subtitles On/Off"
+msgstr "Субтитрларны кабызу/сүндерү"
+
+msgid "Go to Previous Subtitle"
+msgstr "Алдагы субтитрга күчү"
+
+msgid "Go to Next Subtitle"
+msgstr "Киләсе субтитрга күчү"
+
+msgid "Added to favorites"
+msgstr "Сайланмаларга өстәлде"
+
+msgid "Deinterlacing"
+msgstr "Чылбырсызлау"
+
+msgid "Color"
+msgstr "Төс"
+
+msgid "(empty)"
+msgstr "(буш)"
+
+msgid "(none)"
+msgstr "(юк)"
+
+msgid "&No subtitles"
+msgstr "&Субтитрлар юк"
+
+msgid "Subtitles loaded"
+msgstr "Субтитрлар йөкләнде"
+
+msgid "Failed to load subtitles"
+msgstr "Субтитрларны йөкләп булмады"
+
+msgid "Invalid device address"
+msgstr "Җайланма адресы дөрес түгел"
+
+msgid "Subtitle files (%1);;All files (*)"
+msgstr "Субтитр файллары (%1);;Барлык файллар (*)"
+
+msgid "The subtitle file could not be loaded."
+msgstr "Субтитр файлын йөкләп булмады."
+
+msgid "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+msgstr "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+
+msgid "Image saved: %1"
+msgstr "Рәсем сакланды: %1"
+
+msgid "Failed to save the image"
+msgstr "Рәсемне саклап булмады"
+
+msgid "Failed to open %1: %2"
+msgstr "%1 ачып булмады: %2"
+
+msgid "Failed to open the file.\n\n%1\n\n%2"
+msgstr "Файлны ачып булмады.\n\n%1\n\n%2"
+
+msgid "The system action could not be started"
+msgstr "Системалы гамәлне башлап булмады"
+
+msgid "Time (hh:mm:ss.ms):"
+msgstr "Вакыт (сс:мм:сс.мс):"
+
+msgid "Speed: %1x"
+msgstr "Тизлек: %1x"
+
+msgid "Volume: %1%"
+msgstr "Тавыш көче: %1%"
+
+msgid "Audio delay: %1 ms"
+msgstr "Аудио тоткарлануы: %1 мс"
+
+msgid "Subtitle delay: %1 ms"
+msgstr "Субтитр тоткарлануы: %1 мс"
+
+msgid "Audio: %1"
+msgstr "Аудио: %1"
+
+msgid "Subtitles: off"
+msgstr "Субтитрлар: сүндерелгән"
+
+msgid "Subtitles: %1"
+msgstr "Субтитрлар: %1"
+
+msgid "Subtitles: on"
+msgstr "Субтитрлар: кабызылган"
+
+msgid "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema for macOS and Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>This program is free software licensed under the GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+msgstr "<h3>MPC-HC %1</h3><p>macOS һәм Linux өчен Media Player Classic - Home Cinema.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>Бу программа GNU GPL v3 буенча лицензияләнгән ирекле программа тәэминатыдыр.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+
+msgid "About MPC-HC"
+msgstr "MPC-HC турында"
+
+msgid "Only local files can be copied"
+msgstr "Җирле файллар гына күчереп була"
+
+msgid "Copy saved: %1"
+msgstr "Күчермә сакланды: %1"
+
+msgid "Failed to save the copy"
+msgstr "Күчермәне саклап булмады"
+
+msgid "JPEG (*.jpg);;PNG (*.png)"
+msgstr "JPEG (*.jpg);;PNG (*.png)"
+
+msgid "Thumbnails saved: %1"
+msgstr "Кечкенә рәсемнәр сакланды: %1"
+
+msgid "Only text subtitles can be saved"
+msgstr "Текстлы субтитрларны гына саклап була"
+
+msgid "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+msgstr "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+
+msgid "Subtitles saved: %1"
+msgstr "Субтитрлар сакланды: %1"
+
+msgid "Failed to save the subtitles"
+msgstr "Субтитрларны саклап булмады"
+
+msgid "Post-resize shaders"
+msgstr "Зурайтудан соңгы шейдерлар"
+
+msgid "Pre-resize shaders"
+msgstr "Зурайтуга кадәрге шейдерлар"
+
+msgid "On"
+msgstr "Кабызылган"
+
+msgid "Shader preset: %1"
+msgstr "Шейдер шаблоны: %1"
+
+msgid "Volume boost: %1%"
+msgstr "Тавышны көчәйтү: %1%"
+
+msgid "Album"
+msgstr "Альбом"
+
+msgid "Date"
+msgstr "Дата"
+
+msgid "Web interface: port %1 is not available"
+msgstr "Веб-интерфейс: %1 порты бар түгел"
+
+msgid "Web Interface"
+msgstr "Веб-интерфейс"
+
+msgid "Keys"
+msgstr "Төймәләр"
+
+msgid "Show OSD"
+msgstr "OSD күрсәтү"
+
+msgid "The language changes after the player is restarted."
+msgstr "Тел плеер яңадан җибәрелгәннән соң үзгәрә."
+
+msgid "Use hardware video decoding when available"
+msgstr "Мөмкин булганда видеоны аппарат ярдәмендә декодлау"
+
+msgid "e.g. eng jpn"
+msgstr "мәс. eng jpn"
+
+msgid "Auto (x2)"
+msgstr "Автомат (x2)"
+
+msgid "Preferred audio languages:"
+msgstr "Мәгъкул аудио телләре:"
+
+msgid "Small jump:"
+msgstr "Кечкенә сикереш:"
+
+msgid "Medium jump:"
+msgstr "Урта сикереш:"
+
+msgid "Large jump:"
+msgstr "Зур сикереш:"
+
+msgid "Use the speaker layout of the output device (5.1 / 7.1)"
+msgstr "Чыгару җайланмасының тавыш көчәйткечләре урнашуын куллану (5.1 / 7.1)"
+
+msgid "Without this option the sound is downmixed to stereo."
+msgstr "Бу параметрсыз тавыш стереога кадәр кыскартыла."
+
+msgid "The mapping replaces the standard downmix while the sound is played in stereo."
+msgstr "Тавыш стерео уйнатылганда, бу карталаштыру стандарт кыскартуны алыштыра."
+
+msgid "Deinterlacing:"
+msgstr "Чылбырсызлау:"
+
+msgid "FFmpeg video filter chain (libavfilter syntax), applied to the decoded frames. Empty: none."
+msgstr "Декодланган кадрларга кулланыла торган FFmpeg видео сөзгечләре чылбыры (libavfilter синтаксисы). Буш: юк."
+
+msgid "FFmpeg audio filter chain (libavfilter syntax), applied before normalization and boost. Empty: none."
+msgstr "Нормалләштерү һәм көчәйтүгә кадәр кулланыла торган FFmpeg аудио сөзгечләре чылбыры (libavfilter синтаксисы). Буш: юк."
+
+msgid "The filter chain is valid."
+msgstr "Сөзгечләр чылбыры дөрес."
+
+msgid "Error: %1"
+msgstr "Хата: %1"
+
+msgid "The player can then be controlled from a browser at http://localhost:PORT/. Anyone who can reach the port can control playback, so only allow other computers on a network you trust."
+msgstr "Шуннан соң плеерны браузердан http://localhost:PORT/. адресы буенча идарә итеп була. Порт аша керә алган һәрке уйнатуны идарә итә ала, шуңа күрә ышанычлы челтәрдәге башка компьютерларга гына рөхсәт бирегез."
+
+msgid "Auto-load subtitle files next to the video"
+msgstr "Видео янындагы субтитр файлларын үзеннән-үзе йөкләү"
+
+msgid "e.g. eng rus"
+msgstr "мәс. eng rus"
+
+msgid "Preferred subtitle languages:"
+msgstr "Мәгъқул субтитр телләре:"
+
+msgid "Encoding of non-Unicode files:"
+msgstr "Unicode булмаган файлларның кодлавы:"
+
+msgid "Text size:"
+msgstr "Текст зурлыгы:"
+
+msgid "Vertical position:"
+msgstr "Вертикаль урын:"
+
+msgid "OpenSubtitles.com API key:"
+msgstr "OpenSubtitles.com API ачкычы:"
+
+msgid "Use this style for plain text subtitles (applies to newly opened files):"
+msgstr "Гади текстлы субтитрлар өчен бу стильне куллану (яңа ачылган файлларга кулланыла):"
+
+msgid "Bold"
+msgstr "Калын"
+
+msgid "Text color:"
+msgstr "Текст төсе:"
+
+msgid "Outline color:"
+msgstr "Контур төсе:"
+
+msgid "Outline width (x0.1):"
+msgstr "Контур киңлеге (x0.1):"
+
+msgid "Shadow depth (x0.1):"
+msgstr "Күләгә тирәнлеге (x0.1):"
+
+msgid "Reset All to Defaults"
+msgstr "Барысын да килешенгәнгә кайтару"
+
+msgid "&Add Files..."
+msgstr "Файллар &өстәү..."
+
+msgid "&Open Playlist..."
+msgstr "Уйнату исемлеген &ачу..."
+
+msgid "Open Playlist"
+msgstr "Уйнату исемлеген ачу"
+
+msgid "Playlists (*.m3u *.m3u8 *.mpcpl)"
+msgstr "Уйнату исемлекләре (*.m3u *.m3u8 *.mpcpl)"
+
+msgid "Save Playlist"
+msgstr "Уйнату исемлеген саклау"
+
+msgid "M3U playlist (*.m3u8 *.m3u)"
+msgstr "M3U уйнату исемлеге (*.m3u8 *.m3u)"
+
+msgid "Open Shader Folder"
+msgstr "Шейдерлар папкасын ачу"
+
+msgid "Double-click a shader to add it to the pre-resize list. Own shaders are GLSL files (*.glsl) in the shader folder."
+msgstr "Шейдерны зурайтуга кадәрге исемлеккә өстәр өчен ике тапкыр чирттерегез. Үз шейдерларыгыз - шейдерлар папкасындагы GLSL файллары (*.glsl)."
+
+msgid "Move the following lines too"
+msgstr "Түбәндәге юлларны да күчерү"
+
+msgid "Search"
+msgstr "Эзләү"
+
+msgid "Match"
+msgstr "Туры килү"
+
+msgid "Enter your OpenSubtitles.com API key in Options > Subtitles first."
+msgstr "Башта Көйләүләр > Субтитрлар бүлегендә OpenSubtitles.com API ачкычын кертегез."
+
+msgid "Searching..."
+msgstr "Эзләнә..."
+
+msgid "Exact"
+msgstr "Төгәл"
+
+msgid "%n subtitle(s) found"
+msgstr "%n субтитр табылды"
+
+msgid "Downloading..."
+msgstr "Йөкләнә..."
+
+msgid "the service returned no download link"
+msgstr "хезмәт йөкләү сылтамасын кайтармады"
+
+msgid "The subtitle file could not be saved."
+msgstr "Субтитр файлын саклап булмады."

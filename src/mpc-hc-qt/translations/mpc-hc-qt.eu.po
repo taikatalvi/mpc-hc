@@ -1,0 +1,422 @@
+# Translation of the strings that only exist in the Qt version of MPC-HC.
+# The strings shared with the Windows version come from src/mpc-hc/mpcresources/PO.
+msgid ""
+msgstr ""
+"Language: eu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No title sets were found in the VIDEO_TS folder."
+msgstr "Ez da izenburu-multzorik aurkitu VIDEO_TS karpetan."
+
+msgid "No streams were found in the BDMV folder."
+msgstr "Ez da fluxurik aurkitu BDMV karpetan."
+
+msgid "The folder contains neither a VIDEO_TS nor a BDMV directory."
+msgstr "Karpetak ez dauka VIDEO_TS ez BDMV direktoriorik."
+
+msgid "The file could not be opened."
+msgstr "Ezin izan da fitxategia ireki."
+
+msgid "File Name: %1"
+msgstr "Fitxategi-izena: %1"
+
+msgid "File Size: %1"
+msgstr "Fitxategi-tamaina: %1"
+
+msgid "Resolution: %1x%2"
+msgstr "Bereizmena: %1x%2"
+
+msgid "Duration: %1"
+msgstr "Iraupena: %1"
+
+msgid "The file has no video stream to take thumbnails from."
+msgstr "Fitxategiak ez dauka miniaturak hartzeko bideo-fluxurik."
+
+msgid "This build of FFmpeg has no \"%1\" input device."
+msgstr "FFmpeg-en konpilazio honek ez dauka \"%1\" sarrera-gailurik."
+
+msgid "The file contains no playable audio or video streams."
+msgstr "Fitxategiak ez dauka erreproduzitu daitekeen audio- edo bideo-fluxurik."
+
+msgid "Chapter %1"
+msgstr "%1. kapitulua"
+
+msgid "Video filters: %1"
+msgstr "Bideo-iragazkiak: %1"
+
+msgid "Audio filters: %1"
+msgstr "Audio-iragazkiak: %1"
+
+msgid "Video and audio devices cannot be opened together: the audio device is used when no video device is selected."
+msgstr "Bideo- eta audio-gailuak ezin dira batera ireki: bideo-gailurik hautatzen ez bada, audio-gailua erabiltzen da."
+
+msgid "FFmpeg input device:"
+msgstr "FFmpeg sarrera-gailua:"
+
+msgid "In"
+msgstr "Hasiera"
+
+msgid "Out"
+msgstr "Amaiera"
+
+msgid "Set In"
+msgstr "Ezarri hasiera"
+
+msgid "Set Out"
+msgstr "Ezarri amaiera"
+
+msgid "New Clip"
+msgstr "Klip berria"
+
+msgid "The edit list could not be saved."
+msgstr "Ezin izan da edizio-zerrenda gorde."
+
+msgid "Edit list saved: %1"
+msgstr "Edizio-zerrenda gordeta: %1"
+
+msgid "Media files (%1);;Playlists (*.m3u *.m3u8 *.mpcpl);;All files (*)"
+msgstr "Multimedia-fitxategiak (%1);;Erreprodukzio-zerrendak (*.m3u *.m3u8 *.mpcpl);;Fitxategi guztiak (*)"
+
+msgid "Add Files"
+msgstr "Gehitu fitxategiak"
+
+msgid "&Open File/URL..."
+msgstr "&Ireki fitxategia/URLa..."
+
+msgid "Full Screen (secondary)"
+msgstr "Pantaila osoa (bigarren mailakoa)"
+
+msgid "Rotate Clockwise"
+msgstr "Biratu erlojuaren norantzan"
+
+msgid "Rotate Counterclockwise"
+msgstr "Biratu erlojuaren aurkako norantzan"
+
+msgid "Off"
+msgstr "Desaktibatuta"
+
+msgid "Bicubic"
+msgstr "Bikubikoa"
+
+msgid "Toggle Pre-Resize Shaders"
+msgstr "Aktibatu/desaktibatu tamaina aldatu aurreko shaderrak"
+
+msgid "Toggle Post-Resize Shaders"
+msgstr "Aktibatu/desaktibatu tamaina aldatu ondorengo shaderrak"
+
+msgid "Normalize: On"
+msgstr "Normalizatu: aktibatuta"
+
+msgid "Normalize: Off"
+msgstr "Normalizatu: desaktibatuta"
+
+msgid "Frame Step Back"
+msgstr "Atzeratu fotograma"
+
+msgid "Previous Audio Track"
+msgstr "Aurreko audio-pista"
+
+msgid "Previous Subtitle Track"
+msgstr "Aurreko azpitituluen pista"
+
+msgid "Subtitles On/Off"
+msgstr "Azpitituluak aktibatu/desaktibatu"
+
+msgid "Go to Previous Subtitle"
+msgstr "Joan aurreko azpitituluara"
+
+msgid "Go to Next Subtitle"
+msgstr "Joan hurrengo azpitituluara"
+
+msgid "Added to favorites"
+msgstr "Gogokoetara gehituta"
+
+msgid "Deinterlacing"
+msgstr "Desinterlazioa"
+
+msgid "Color"
+msgstr "Kolorea"
+
+msgid "(empty)"
+msgstr "(hutsik)"
+
+msgid "(none)"
+msgstr "(bat ere ez)"
+
+msgid "&No subtitles"
+msgstr "&Azpititulurik ez"
+
+msgid "Subtitles loaded"
+msgstr "Azpitituluak kargatuta"
+
+msgid "Failed to load subtitles"
+msgstr "Ezin izan dira azpitituluak kargatu"
+
+msgid "Invalid device address"
+msgstr "Gailuaren helbide baliogabea"
+
+msgid "Subtitle files (%1);;All files (*)"
+msgstr "Azpititulu-fitxategiak (%1);;Fitxategi guztiak (*)"
+
+msgid "The subtitle file could not be loaded."
+msgstr "Ezin izan da azpititulu-fitxategia kargatu."
+
+msgid "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+msgstr "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+
+msgid "Image saved: %1"
+msgstr "Irudia gordeta: %1"
+
+msgid "Failed to save the image"
+msgstr "Ezin izan da irudia gorde"
+
+msgid "Failed to open %1: %2"
+msgstr "Ezin izan da %1 ireki: %2"
+
+msgid "Failed to open the file.\n\n%1\n\n%2"
+msgstr "Ezin izan da fitxategia ireki.\n\n%1\n\n%2"
+
+msgid "The system action could not be started"
+msgstr "Ezin izan da sistemaren ekintza abiarazi"
+
+msgid "Time (hh:mm:ss.ms):"
+msgstr "Denbora (hh:mm:ss.ms):"
+
+msgid "Speed: %1x"
+msgstr "Abiadura: %1x"
+
+msgid "Volume: %1%"
+msgstr "Bolumena: %1%"
+
+msgid "Audio delay: %1 ms"
+msgstr "Audioaren atzerapena: %1 ms"
+
+msgid "Subtitle delay: %1 ms"
+msgstr "Azpitituluen atzerapena: %1 ms"
+
+msgid "Audio: %1"
+msgstr "Audioa: %1"
+
+msgid "Subtitles: off"
+msgstr "Azpitituluak: desaktibatuta"
+
+msgid "Subtitles: %1"
+msgstr "Azpitituluak: %1"
+
+msgid "Subtitles: on"
+msgstr "Azpitituluak: aktibatuta"
+
+msgid "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema for macOS and Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>This program is free software licensed under the GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+msgstr "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema macOS eta Linux sistemetarako.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>Programa hau software librea da, GNU GPL v3 lizentziapean.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+
+msgid "About MPC-HC"
+msgstr "MPC-HC programari buruz"
+
+msgid "Only local files can be copied"
+msgstr "Fitxategi lokalak bakarrik kopia daitezke"
+
+msgid "Copy saved: %1"
+msgstr "Kopia gordeta: %1"
+
+msgid "Failed to save the copy"
+msgstr "Ezin izan da kopia gorde"
+
+msgid "JPEG (*.jpg);;PNG (*.png)"
+msgstr "JPEG (*.jpg);;PNG (*.png)"
+
+msgid "Thumbnails saved: %1"
+msgstr "Miniaturak gordeta: %1"
+
+msgid "Only text subtitles can be saved"
+msgstr "Testuzko azpitituluak bakarrik gorde daitezke"
+
+msgid "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+msgstr "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+
+msgid "Subtitles saved: %1"
+msgstr "Azpitituluak gordeta: %1"
+
+msgid "Failed to save the subtitles"
+msgstr "Ezin izan dira azpitituluak gorde"
+
+msgid "Post-resize shaders"
+msgstr "Tamaina aldatu ondorengo shaderrak"
+
+msgid "Pre-resize shaders"
+msgstr "Tamaina aldatu aurreko shaderrak"
+
+msgid "On"
+msgstr "Aktibatuta"
+
+msgid "Shader preset: %1"
+msgstr "Shader-aurrezarpena: %1"
+
+msgid "Volume boost: %1%"
+msgstr "Bolumen-indartzea: %1%"
+
+msgid "Album"
+msgstr "Albuma"
+
+msgid "Date"
+msgstr "Data"
+
+msgid "Web interface: port %1 is not available"
+msgstr "Web interfazea: %1 ataka ez dago erabilgarri"
+
+msgid "Web Interface"
+msgstr "Web interfazea"
+
+msgid "Keys"
+msgstr "Teklak"
+
+msgid "Show OSD"
+msgstr "Erakutsi OSDa"
+
+msgid "The language changes after the player is restarted."
+msgstr "Hizkuntza erreproduzigailua berrabiarazi ondoren aldatuko da."
+
+msgid "Use hardware video decoding when available"
+msgstr "Erabili hardware bidezko bideo-deskodeketa erabilgarri dagoenean"
+
+msgid "e.g. eng jpn"
+msgstr "adib. eng jpn"
+
+msgid "Auto (x2)"
+msgstr "Automatikoa (x2)"
+
+msgid "Preferred audio languages:"
+msgstr "Hobetsitako audio-hizkuntzak:"
+
+msgid "Small jump:"
+msgstr "Jauzi txikia:"
+
+msgid "Medium jump:"
+msgstr "Jauzi ertaina:"
+
+msgid "Large jump:"
+msgstr "Jauzi handia:"
+
+msgid "Use the speaker layout of the output device (5.1 / 7.1)"
+msgstr "Erabili irteera-gailuaren bozgorailu-diseinua (5.1 / 7.1)"
+
+msgid "Without this option the sound is downmixed to stereo."
+msgstr "Aukera hau gabe, soinua estereora nahasten da."
+
+msgid "The mapping replaces the standard downmix while the sound is played in stereo."
+msgstr "Mapaketak ohiko nahasketa ordezkatzen du soinua estereoan erreproduzitzen den bitartean."
+
+msgid "Deinterlacing:"
+msgstr "Desinterlazioa:"
+
+msgid "FFmpeg video filter chain (libavfilter syntax), applied to the decoded frames. Empty: none."
+msgstr "FFmpeg-en bideo-iragazkien katea (libavfilter sintaxia), deskodetutako fotogramei aplikatzen zaie. Hutsik: bat ere ez."
+
+msgid "FFmpeg audio filter chain (libavfilter syntax), applied before normalization and boost. Empty: none."
+msgstr "FFmpeg-en audio-iragazkien katea (libavfilter sintaxia), normalizazioaren eta indartzearen aurretik aplikatzen da. Hutsik: bat ere ez."
+
+msgid "The filter chain is valid."
+msgstr "Iragazki-katea baliozkoa da."
+
+msgid "Error: %1"
+msgstr "Errorea: %1"
+
+msgid "The player can then be controlled from a browser at http://localhost:PORT/. Anyone who can reach the port can control playback, so only allow other computers on a network you trust."
+msgstr "Orduan erreproduzigailua nabigatzaile batetik kontrola daiteke: http://localhost:PORT/. Atakara iritsi daitekeen edonork kontrola dezake erreprodukzioa, beraz, onartu beste ordenagailuak konfiantzazko sare batean soilik."
+
+msgid "Auto-load subtitle files next to the video"
+msgstr "Kargatu automatikoki bideoaren ondoko azpititulu-fitxategiak"
+
+msgid "e.g. eng rus"
+msgstr "adib. eng rus"
+
+msgid "Preferred subtitle languages:"
+msgstr "Hobetsitako azpititulu-hizkuntzak:"
+
+msgid "Encoding of non-Unicode files:"
+msgstr "Unicode ez diren fitxategien kodeketa:"
+
+msgid "Text size:"
+msgstr "Testuaren tamaina:"
+
+msgid "Vertical position:"
+msgstr "Posizio bertikala:"
+
+msgid "OpenSubtitles.com API key:"
+msgstr "OpenSubtitles.com API gakoa:"
+
+msgid "Use this style for plain text subtitles (applies to newly opened files):"
+msgstr "Erabili estilo hau testu soileko azpitituluentzat (ondoren irekitako fitxategiei aplikatzen zaie):"
+
+msgid "Bold"
+msgstr "Lodia"
+
+msgid "Text color:"
+msgstr "Testuaren kolorea:"
+
+msgid "Outline color:"
+msgstr "Ertzaren kolorea:"
+
+msgid "Outline width (x0.1):"
+msgstr "Ertzaren zabalera (x0.1):"
+
+msgid "Shadow depth (x0.1):"
+msgstr "Itzalaren sakonera (x0.1):"
+
+msgid "Reset All to Defaults"
+msgstr "Berrezarri guztia lehenespenetara"
+
+msgid "&Add Files..."
+msgstr "&Gehitu fitxategiak..."
+
+msgid "&Open Playlist..."
+msgstr "&Ireki erreprodukzio-zerrenda..."
+
+msgid "Open Playlist"
+msgstr "Ireki erreprodukzio-zerrenda"
+
+msgid "Playlists (*.m3u *.m3u8 *.mpcpl)"
+msgstr "Erreprodukzio-zerrendak (*.m3u *.m3u8 *.mpcpl)"
+
+msgid "Save Playlist"
+msgstr "Gorde erreprodukzio-zerrenda"
+
+msgid "M3U playlist (*.m3u8 *.m3u)"
+msgstr "M3U erreprodukzio-zerrenda (*.m3u8 *.m3u)"
+
+msgid "Open Shader Folder"
+msgstr "Ireki shaderren karpeta"
+
+msgid "Double-click a shader to add it to the pre-resize list. Own shaders are GLSL files (*.glsl) in the shader folder."
+msgstr "Egin klik bikoitza shader batean tamaina aldatu aurreko zerrendara gehitzeko. Shader propioak shaderren karpetako GLSL fitxategiak (*.glsl) dira."
+
+msgid "Move the following lines too"
+msgstr "Eraman hurrengo lerroak ere"
+
+msgid "Search"
+msgstr "Bilatu"
+
+msgid "Match"
+msgstr "Parekatzea"
+
+msgid "Enter your OpenSubtitles.com API key in Options > Subtitles first."
+msgstr "Sartu lehenik zure OpenSubtitles.com API gakoa Aukerak > Azpitituluak atalean."
+
+msgid "Searching..."
+msgstr "Bilatzen..."
+
+msgid "Exact"
+msgstr "Zehatza"
+
+msgid "%n subtitle(s) found"
+msgstr "%n azpititulu aurkitu dira"
+
+msgid "Downloading..."
+msgstr "Deskargatzen..."
+
+msgid "the service returned no download link"
+msgstr "zerbitzuak ez du deskarga-estekarik itzuli"
+
+msgid "The subtitle file could not be saved."
+msgstr "Ezin izan da azpititulu-fitxategia gorde."

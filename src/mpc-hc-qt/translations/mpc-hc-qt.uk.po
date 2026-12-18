@@ -1,0 +1,422 @@
+# uk translation of the strings that only exist in the Qt version of MPC-HC.
+# The strings shared with the Windows version come from src/mpc-hc/mpcresources/PO.
+msgid ""
+msgstr ""
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No title sets were found in the VIDEO_TS folder."
+msgstr "У папці VIDEO_TS не знайдено жодного набору заголовків."
+
+msgid "No streams were found in the BDMV folder."
+msgstr "У папці BDMV не знайдено жодного потоку."
+
+msgid "The folder contains neither a VIDEO_TS nor a BDMV directory."
+msgstr "У папці немає ні каталогу VIDEO_TS, ні BDMV."
+
+msgid "The file could not be opened."
+msgstr "Не вдалося відкрити файл."
+
+msgid "File Name: %1"
+msgstr "Назва файлу: %1"
+
+msgid "File Size: %1"
+msgstr "Розмір файлу: %1"
+
+msgid "Resolution: %1x%2"
+msgstr "Роздільна здатність: %1x%2"
+
+msgid "Duration: %1"
+msgstr "Тривалість: %1"
+
+msgid "The file has no video stream to take thumbnails from."
+msgstr "У файлі немає відеопотоку, з якого можна створити мініатюри."
+
+msgid "This build of FFmpeg has no \"%1\" input device."
+msgstr "У цій збірці FFmpeg немає пристрою введення \"%1\"."
+
+msgid "The file contains no playable audio or video streams."
+msgstr "У файлі немає потоків аудіо чи відео, які можна відтворити."
+
+msgid "Chapter %1"
+msgstr "Розділ %1"
+
+msgid "Video filters: %1"
+msgstr "Відеофільтри: %1"
+
+msgid "Audio filters: %1"
+msgstr "Аудіофільтри: %1"
+
+msgid "Video and audio devices cannot be opened together: the audio device is used when no video device is selected."
+msgstr "Відео- та аудіопристрої не можна відкрити разом: якщо відеопристрій не вибрано, використовується аудіопристрій."
+
+msgid "FFmpeg input device:"
+msgstr "Пристрій введення FFmpeg:"
+
+msgid "In"
+msgstr "Початок"
+
+msgid "Out"
+msgstr "Кінець"
+
+msgid "Set In"
+msgstr "Установити початок"
+
+msgid "Set Out"
+msgstr "Установити кінець"
+
+msgid "New Clip"
+msgstr "Новий фрагмент"
+
+msgid "The edit list could not be saved."
+msgstr "Не вдалося зберегти список редагування."
+
+msgid "Edit list saved: %1"
+msgstr "Список редагування збережено: %1"
+
+msgid "Media files (%1);;Playlists (*.m3u *.m3u8 *.mpcpl);;All files (*)"
+msgstr "Медіафайли (%1);;Списки відтворення (*.m3u *.m3u8 *.mpcpl);;Усі файли (*)"
+
+msgid "Add Files"
+msgstr "Додати файли"
+
+msgid "&Open File/URL..."
+msgstr "&Відкрити файл/URL..."
+
+msgid "Full Screen (secondary)"
+msgstr "Повний екран (додатковий)"
+
+msgid "Rotate Clockwise"
+msgstr "Повернути за годинниковою стрілкою"
+
+msgid "Rotate Counterclockwise"
+msgstr "Повернути проти годинникової стрілки"
+
+msgid "Off"
+msgstr "Вимкнено"
+
+msgid "Bicubic"
+msgstr "Бікубічна"
+
+msgid "Toggle Pre-Resize Shaders"
+msgstr "Перемкнути шейдери до зміни розміру"
+
+msgid "Toggle Post-Resize Shaders"
+msgstr "Перемкнути шейдери після зміни розміру"
+
+msgid "Normalize: On"
+msgstr "Нормалізація: увімкнено"
+
+msgid "Normalize: Off"
+msgstr "Нормалізація: вимкнено"
+
+msgid "Frame Step Back"
+msgstr "Крок кадру назад"
+
+msgid "Previous Audio Track"
+msgstr "Попередня звукова доріжка"
+
+msgid "Previous Subtitle Track"
+msgstr "Попередня доріжка субтитрів"
+
+msgid "Subtitles On/Off"
+msgstr "Субтитри вкл./викл."
+
+msgid "Go to Previous Subtitle"
+msgstr "Перейти до попереднього субтитру"
+
+msgid "Go to Next Subtitle"
+msgstr "Перейти до наступного субтитру"
+
+msgid "Added to favorites"
+msgstr "Додано до вибраного"
+
+msgid "Deinterlacing"
+msgstr "Усунення черезрядковості"
+
+msgid "Color"
+msgstr "Колір"
+
+msgid "(empty)"
+msgstr "(порожньо)"
+
+msgid "(none)"
+msgstr "(немає)"
+
+msgid "&No subtitles"
+msgstr "&Без субтитрів"
+
+msgid "Subtitles loaded"
+msgstr "Субтитри завантажено"
+
+msgid "Failed to load subtitles"
+msgstr "Не вдалося завантажити субтитри"
+
+msgid "Invalid device address"
+msgstr "Недійсна адреса пристрою"
+
+msgid "Subtitle files (%1);;All files (*)"
+msgstr "Файли субтитрів (%1);;Усі файли (*)"
+
+msgid "The subtitle file could not be loaded."
+msgstr "Не вдалося завантажити файл субтитрів."
+
+msgid "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+msgstr "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+
+msgid "Image saved: %1"
+msgstr "Зображення збережено: %1"
+
+msgid "Failed to save the image"
+msgstr "Не вдалося зберегти зображення"
+
+msgid "Failed to open %1: %2"
+msgstr "Не вдалося відкрити %1: %2"
+
+msgid "Failed to open the file.\n\n%1\n\n%2"
+msgstr "Не вдалося відкрити файл.\n\n%1\n\n%2"
+
+msgid "The system action could not be started"
+msgstr "Не вдалося запустити системну дію"
+
+msgid "Time (hh:mm:ss.ms):"
+msgstr "Час (hh:mm:ss.ms):"
+
+msgid "Speed: %1x"
+msgstr "Швидкість: %1x"
+
+msgid "Volume: %1%"
+msgstr "Гучність: %1%"
+
+msgid "Audio delay: %1 ms"
+msgstr "Затримка звуку: %1 мс"
+
+msgid "Subtitle delay: %1 ms"
+msgstr "Затримка субтитрів: %1 мс"
+
+msgid "Audio: %1"
+msgstr "Звук: %1"
+
+msgid "Subtitles: off"
+msgstr "Субтитри: вимкнено"
+
+msgid "Subtitles: %1"
+msgstr "Субтитри: %1"
+
+msgid "Subtitles: on"
+msgstr "Субтитри: увімкнено"
+
+msgid "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema for macOS and Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>This program is free software licensed under the GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+msgstr "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema для macOS і Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>Ця програма є вільним програмним забезпеченням, що поширюється за ліцензією GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+
+msgid "About MPC-HC"
+msgstr "Про MPC-HC"
+
+msgid "Only local files can be copied"
+msgstr "Копіювати можна лише локальні файли"
+
+msgid "Copy saved: %1"
+msgstr "Копію збережено: %1"
+
+msgid "Failed to save the copy"
+msgstr "Не вдалося зберегти копію"
+
+msgid "JPEG (*.jpg);;PNG (*.png)"
+msgstr "JPEG (*.jpg);;PNG (*.png)"
+
+msgid "Thumbnails saved: %1"
+msgstr "Мініатюри збережено: %1"
+
+msgid "Only text subtitles can be saved"
+msgstr "Зберегти можна лише текстові субтитри"
+
+msgid "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+msgstr "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+
+msgid "Subtitles saved: %1"
+msgstr "Субтитри збережено: %1"
+
+msgid "Failed to save the subtitles"
+msgstr "Не вдалося зберегти субтитри"
+
+msgid "Post-resize shaders"
+msgstr "Шейдери після зміни розміру"
+
+msgid "Pre-resize shaders"
+msgstr "Шейдери до зміни розміру"
+
+msgid "On"
+msgstr "Увімкнено"
+
+msgid "Shader preset: %1"
+msgstr "Набір шейдерів: %1"
+
+msgid "Volume boost: %1%"
+msgstr "Підсилення гучності: %1%"
+
+msgid "Album"
+msgstr "Альбом"
+
+msgid "Date"
+msgstr "Дата"
+
+msgid "Web interface: port %1 is not available"
+msgstr "Веб-інтерфейс: порт %1 недоступний"
+
+msgid "Web Interface"
+msgstr "Веб-інтерфейс"
+
+msgid "Keys"
+msgstr "Клавіші"
+
+msgid "Show OSD"
+msgstr "Показувати OSD"
+
+msgid "The language changes after the player is restarted."
+msgstr "Мова зміниться після перезапуску програвача."
+
+msgid "Use hardware video decoding when available"
+msgstr "Використовувати апаратне декодування відео, коли воно доступне"
+
+msgid "e.g. eng jpn"
+msgstr "напр. eng jpn"
+
+msgid "Auto (x2)"
+msgstr "Авто (x2)"
+
+msgid "Preferred audio languages:"
+msgstr "Бажані мови звуку:"
+
+msgid "Small jump:"
+msgstr "Малий крок:"
+
+msgid "Medium jump:"
+msgstr "Середній крок:"
+
+msgid "Large jump:"
+msgstr "Великий крок:"
+
+msgid "Use the speaker layout of the output device (5.1 / 7.1)"
+msgstr "Використовувати розташування гучномовців пристрою виведення (5.1 / 7.1)"
+
+msgid "Without this option the sound is downmixed to stereo."
+msgstr "Без цього параметра звук зводиться до стерео."
+
+msgid "The mapping replaces the standard downmix while the sound is played in stereo."
+msgstr "Відображення замінює стандартне зведення, коли звук відтворюється в стерео."
+
+msgid "Deinterlacing:"
+msgstr "Усунення черезрядковості:"
+
+msgid "FFmpeg video filter chain (libavfilter syntax), applied to the decoded frames. Empty: none."
+msgstr "Ланцюжок відеофільтрів FFmpeg (синтаксис libavfilter), що застосовується до декодованих кадрів. Порожньо: немає."
+
+msgid "FFmpeg audio filter chain (libavfilter syntax), applied before normalization and boost. Empty: none."
+msgstr "Ланцюжок аудіофільтрів FFmpeg (синтаксис libavfilter), що застосовується перед нормалізацією та підсиленням. Порожньо: немає."
+
+msgid "The filter chain is valid."
+msgstr "Ланцюжок фільтрів дійсний."
+
+msgid "Error: %1"
+msgstr "Помилка: %1"
+
+msgid "The player can then be controlled from a browser at http://localhost:PORT/. Anyone who can reach the port can control playback, so only allow other computers on a network you trust."
+msgstr "Тоді програвачем можна керувати з браузера за адресою http://localhost:PORT/. Будь-хто, хто має доступ до порту, може керувати відтворенням, тому дозволяйте інші комп'ютери лише в мережі, якій ви довіряєте."
+
+msgid "Auto-load subtitle files next to the video"
+msgstr "Автоматично завантажувати файли субтитрів поруч із відео"
+
+msgid "e.g. eng rus"
+msgstr "напр. eng rus"
+
+msgid "Preferred subtitle languages:"
+msgstr "Бажані мови субтитрів:"
+
+msgid "Encoding of non-Unicode files:"
+msgstr "Кодування файлів не в Юнікоді:"
+
+msgid "Text size:"
+msgstr "Розмір тексту:"
+
+msgid "Vertical position:"
+msgstr "Положення по вертикалі:"
+
+msgid "OpenSubtitles.com API key:"
+msgstr "Ключ API OpenSubtitles.com:"
+
+msgid "Use this style for plain text subtitles (applies to newly opened files):"
+msgstr "Використовувати цей стиль для простих текстових субтитрів (застосовується до щойно відкритих файлів):"
+
+msgid "Bold"
+msgstr "Жирний"
+
+msgid "Text color:"
+msgstr "Колір тексту:"
+
+msgid "Outline color:"
+msgstr "Колір контуру:"
+
+msgid "Outline width (x0.1):"
+msgstr "Товщина контуру (x0.1):"
+
+msgid "Shadow depth (x0.1):"
+msgstr "Глибина тіні (x0.1):"
+
+msgid "Reset All to Defaults"
+msgstr "Скинути все до типових значень"
+
+msgid "&Add Files..."
+msgstr "&Додати файли..."
+
+msgid "&Open Playlist..."
+msgstr "&Відкрити список відтворення..."
+
+msgid "Open Playlist"
+msgstr "Відкрити список відтворення"
+
+msgid "Playlists (*.m3u *.m3u8 *.mpcpl)"
+msgstr "Списки відтворення (*.m3u *.m3u8 *.mpcpl)"
+
+msgid "Save Playlist"
+msgstr "Зберегти список відтворення"
+
+msgid "M3U playlist (*.m3u8 *.m3u)"
+msgstr "Список відтворення M3U (*.m3u8 *.m3u)"
+
+msgid "Open Shader Folder"
+msgstr "Відкрити папку шейдерів"
+
+msgid "Double-click a shader to add it to the pre-resize list. Own shaders are GLSL files (*.glsl) in the shader folder."
+msgstr "Двічі клацніть шейдер, щоб додати його до списку до зміни розміру. Власні шейдери — це файли GLSL (*.glsl) у папці шейдерів."
+
+msgid "Move the following lines too"
+msgstr "Також перемістити наступні рядки"
+
+msgid "Search"
+msgstr "Пошук"
+
+msgid "Match"
+msgstr "Збіг"
+
+msgid "Enter your OpenSubtitles.com API key in Options > Subtitles first."
+msgstr "Спочатку введіть ключ API OpenSubtitles.com у Параметри > Субтитри."
+
+msgid "Searching..."
+msgstr "Пошук..."
+
+msgid "Exact"
+msgstr "Точно"
+
+msgid "%n subtitle(s) found"
+msgstr "Знайдено субтитрів: %n"
+
+msgid "Downloading..."
+msgstr "Завантаження..."
+
+msgid "the service returned no download link"
+msgstr "служба не повернула посилання для завантаження"
+
+msgid "The subtitle file could not be saved."
+msgstr "Не вдалося зберегти файл субтитрів."

@@ -1,0 +1,422 @@
+# el translation of the strings that only exist in the Qt version of MPC-HC.
+# The strings shared with the Windows version come from src/mpc-hc/mpcresources/PO.
+msgid ""
+msgstr ""
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No title sets were found in the VIDEO_TS folder."
+msgstr "Δεν βρέθηκαν σύνολα τίτλων στον φάκελο VIDEO_TS."
+
+msgid "No streams were found in the BDMV folder."
+msgstr "Δεν βρέθηκαν ροές στον φάκελο BDMV."
+
+msgid "The folder contains neither a VIDEO_TS nor a BDMV directory."
+msgstr "Ο φάκελος δεν περιέχει ούτε κατάλογο VIDEO_TS ούτε κατάλογο BDMV."
+
+msgid "The file could not be opened."
+msgstr "Δεν ήταν δυνατό το άνοιγμα του αρχείου."
+
+msgid "File Name: %1"
+msgstr "Όνομα αρχείου: %1"
+
+msgid "File Size: %1"
+msgstr "Μέγεθος αρχείου: %1"
+
+msgid "Resolution: %1x%2"
+msgstr "Ανάλυση: %1x%2"
+
+msgid "Duration: %1"
+msgstr "Διάρκεια: %1"
+
+msgid "The file has no video stream to take thumbnails from."
+msgstr "Το αρχείο δεν έχει ροή βίντεο για τη λήψη μικρογραφιών."
+
+msgid "This build of FFmpeg has no \"%1\" input device."
+msgstr "Αυτή η έκδοση του FFmpeg δεν διαθέτει συσκευή εισόδου \"%1\"."
+
+msgid "The file contains no playable audio or video streams."
+msgstr "Το αρχείο δεν περιέχει ροές ήχου ή βίντεο που μπορούν να αναπαραχθούν."
+
+msgid "Chapter %1"
+msgstr "Κεφάλαιο %1"
+
+msgid "Video filters: %1"
+msgstr "Φίλτρα βίντεο: %1"
+
+msgid "Audio filters: %1"
+msgstr "Φίλτρα ήχου: %1"
+
+msgid "Video and audio devices cannot be opened together: the audio device is used when no video device is selected."
+msgstr "Οι συσκευές βίντεο και ήχου δεν μπορούν να ανοιχτούν μαζί: χρησιμοποιείται η συσκευή ήχου όταν δεν έχει επιλεγεί συσκευή βίντεο."
+
+msgid "FFmpeg input device:"
+msgstr "Συσκευή εισόδου FFmpeg:"
+
+msgid "In"
+msgstr "Έναρξη"
+
+msgid "Out"
+msgstr "Λήξη"
+
+msgid "Set In"
+msgstr "Ορισμός έναρξης"
+
+msgid "Set Out"
+msgstr "Ορισμός λήξης"
+
+msgid "New Clip"
+msgstr "Νέο κλιπ"
+
+msgid "The edit list could not be saved."
+msgstr "Δεν ήταν δυνατή η αποθήκευση της λίστας επεξεργασίας."
+
+msgid "Edit list saved: %1"
+msgstr "Η λίστα επεξεργασίας αποθηκεύτηκε: %1"
+
+msgid "Media files (%1);;Playlists (*.m3u *.m3u8 *.mpcpl);;All files (*)"
+msgstr "Αρχεία πολυμέσων (%1);;Λίστες αναπαραγωγής (*.m3u *.m3u8 *.mpcpl);;Όλα τα αρχεία (*)"
+
+msgid "Add Files"
+msgstr "Προσθήκη αρχείων"
+
+msgid "&Open File/URL..."
+msgstr "&Άνοιγμα αρχείου/URL..."
+
+msgid "Full Screen (secondary)"
+msgstr "Πλήρης οθόνη (δευτερεύουσα)"
+
+msgid "Rotate Clockwise"
+msgstr "Περιστροφή δεξιόστροφα"
+
+msgid "Rotate Counterclockwise"
+msgstr "Περιστροφή αριστερόστροφα"
+
+msgid "Off"
+msgstr "Ανενεργό"
+
+msgid "Bicubic"
+msgstr "Δικυβικό"
+
+msgid "Toggle Pre-Resize Shaders"
+msgstr "Εναλλαγή σκιάσεων πριν την αλλαγή μεγέθους"
+
+msgid "Toggle Post-Resize Shaders"
+msgstr "Εναλλαγή σκιάσεων μετά την αλλαγή μεγέθους"
+
+msgid "Normalize: On"
+msgstr "Ομαλοποίηση: Ενεργή"
+
+msgid "Normalize: Off"
+msgstr "Ομαλοποίηση: Ανενεργή"
+
+msgid "Frame Step Back"
+msgstr "Καρέ προς τα πίσω"
+
+msgid "Previous Audio Track"
+msgstr "Προηγούμενο κανάλι ήχου"
+
+msgid "Previous Subtitle Track"
+msgstr "Προηγούμενο κανάλι υποτίτλων"
+
+msgid "Subtitles On/Off"
+msgstr "Υπότιτλοι ενεργοί/ανενεργοί"
+
+msgid "Go to Previous Subtitle"
+msgstr "Μετάβαση στον προηγούμενο υπότιτλο"
+
+msgid "Go to Next Subtitle"
+msgstr "Μετάβαση στον επόμενο υπότιτλο"
+
+msgid "Added to favorites"
+msgstr "Προστέθηκε στα αγαπημένα"
+
+msgid "Deinterlacing"
+msgstr "Αποπεριπλοκή"
+
+msgid "Color"
+msgstr "Χρώμα"
+
+msgid "(empty)"
+msgstr "(κενό)"
+
+msgid "(none)"
+msgstr "(κανένα)"
+
+msgid "&No subtitles"
+msgstr "&Χωρίς υπότιτλους"
+
+msgid "Subtitles loaded"
+msgstr "Οι υπότιτλοι φορτώθηκαν"
+
+msgid "Failed to load subtitles"
+msgstr "Αποτυχία φόρτωσης υποτίτλων"
+
+msgid "Invalid device address"
+msgstr "Μη έγκυρη διεύθυνση συσκευής"
+
+msgid "Subtitle files (%1);;All files (*)"
+msgstr "Αρχεία υποτίτλων (%1);;Όλα τα αρχεία (*)"
+
+msgid "The subtitle file could not be loaded."
+msgstr "Δεν ήταν δυνατή η φόρτωση του αρχείου υποτίτλων."
+
+msgid "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+msgstr "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+
+msgid "Image saved: %1"
+msgstr "Η εικόνα αποθηκεύτηκε: %1"
+
+msgid "Failed to save the image"
+msgstr "Αποτυχία αποθήκευσης της εικόνας"
+
+msgid "Failed to open %1: %2"
+msgstr "Αποτυχία ανοίγματος του %1: %2"
+
+msgid "Failed to open the file.\n\n%1\n\n%2"
+msgstr "Αποτυχία ανοίγματος του αρχείου.\n\n%1\n\n%2"
+
+msgid "The system action could not be started"
+msgstr "Δεν ήταν δυνατή η εκκίνηση της ενέργειας συστήματος"
+
+msgid "Time (hh:mm:ss.ms):"
+msgstr "Χρόνος (hh:mm:ss.ms):"
+
+msgid "Speed: %1x"
+msgstr "Ταχύτητα: %1x"
+
+msgid "Volume: %1%"
+msgstr "Ένταση: %1%"
+
+msgid "Audio delay: %1 ms"
+msgstr "Καθυστέρηση ήχου: %1 ms"
+
+msgid "Subtitle delay: %1 ms"
+msgstr "Καθυστέρηση υποτίτλων: %1 ms"
+
+msgid "Audio: %1"
+msgstr "Ήχος: %1"
+
+msgid "Subtitles: off"
+msgstr "Υπότιτλοι: ανενεργοί"
+
+msgid "Subtitles: %1"
+msgstr "Υπότιτλοι: %1"
+
+msgid "Subtitles: on"
+msgstr "Υπότιτλοι: ενεργοί"
+
+msgid "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema for macOS and Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>This program is free software licensed under the GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+msgstr "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema για macOS και Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>Αυτό το πρόγραμμα είναι ελεύθερο λογισμικό με άδεια GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+
+msgid "About MPC-HC"
+msgstr "Σχετικά με το MPC-HC"
+
+msgid "Only local files can be copied"
+msgstr "Μπορούν να αντιγραφούν μόνο τοπικά αρχεία"
+
+msgid "Copy saved: %1"
+msgstr "Το αντίγραφο αποθηκεύτηκε: %1"
+
+msgid "Failed to save the copy"
+msgstr "Αποτυχία αποθήκευσης του αντιγράφου"
+
+msgid "JPEG (*.jpg);;PNG (*.png)"
+msgstr "JPEG (*.jpg);;PNG (*.png)"
+
+msgid "Thumbnails saved: %1"
+msgstr "Οι μικρογραφίες αποθηκεύτηκαν: %1"
+
+msgid "Only text subtitles can be saved"
+msgstr "Μπορούν να αποθηκευτούν μόνο υπότιτλοι κειμένου"
+
+msgid "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+msgstr "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+
+msgid "Subtitles saved: %1"
+msgstr "Οι υπότιτλοι αποθηκεύτηκαν: %1"
+
+msgid "Failed to save the subtitles"
+msgstr "Αποτυχία αποθήκευσης των υποτίτλων"
+
+msgid "Post-resize shaders"
+msgstr "Σκιάσεις μετά την αλλαγή μεγέθους"
+
+msgid "Pre-resize shaders"
+msgstr "Σκιάσεις πριν την αλλαγή μεγέθους"
+
+msgid "On"
+msgstr "Ενεργό"
+
+msgid "Shader preset: %1"
+msgstr "Προεπιλογή σκιάσεων: %1"
+
+msgid "Volume boost: %1%"
+msgstr "Ενίσχυση έντασης: %1%"
+
+msgid "Album"
+msgstr "Άλμπουμ"
+
+msgid "Date"
+msgstr "Ημερομηνία"
+
+msgid "Web interface: port %1 is not available"
+msgstr "Διεπαφή web: η θύρα %1 δεν είναι διαθέσιμη"
+
+msgid "Web Interface"
+msgstr "Διεπαφή web"
+
+msgid "Keys"
+msgstr "Πλήκτρα"
+
+msgid "Show OSD"
+msgstr "Εμφάνιση OSD"
+
+msgid "The language changes after the player is restarted."
+msgstr "Η γλώσσα αλλάζει μετά την επανεκκίνηση της εφαρμογής."
+
+msgid "Use hardware video decoding when available"
+msgstr "Χρήση αποκωδικοποίησης βίντεο με υλικό όταν είναι διαθέσιμη"
+
+msgid "e.g. eng jpn"
+msgstr "π.χ. eng jpn"
+
+msgid "Auto (x2)"
+msgstr "Αυτόματο (x2)"
+
+msgid "Preferred audio languages:"
+msgstr "Προτιμώμενες γλώσσες ήχου:"
+
+msgid "Small jump:"
+msgstr "Μικρό άλμα:"
+
+msgid "Medium jump:"
+msgstr "Μεσαίο άλμα:"
+
+msgid "Large jump:"
+msgstr "Μεγάλο άλμα:"
+
+msgid "Use the speaker layout of the output device (5.1 / 7.1)"
+msgstr "Χρήση της διάταξης ηχείων της συσκευής εξόδου (5.1 / 7.1)"
+
+msgid "Without this option the sound is downmixed to stereo."
+msgstr "Χωρίς αυτή την επιλογή ο ήχος μετατρέπεται σε στερεοφωνικό."
+
+msgid "The mapping replaces the standard downmix while the sound is played in stereo."
+msgstr "Η αντιστοίχιση αντικαθιστά τη βασική μείξη προς τα κάτω όταν ο ήχος αναπαράγεται στερεοφωνικά."
+
+msgid "Deinterlacing:"
+msgstr "Αποπεριπλοκή:"
+
+msgid "FFmpeg video filter chain (libavfilter syntax), applied to the decoded frames. Empty: none."
+msgstr "Αλυσίδα φίλτρων βίντεο FFmpeg (σύνταξη libavfilter) που εφαρμόζεται στα αποκωδικοποιημένα καρέ. Κενό: καμία."
+
+msgid "FFmpeg audio filter chain (libavfilter syntax), applied before normalization and boost. Empty: none."
+msgstr "Αλυσίδα φίλτρων ήχου FFmpeg (σύνταξη libavfilter) που εφαρμόζεται πριν από την ομαλοποίηση και την ενίσχυση. Κενό: καμία."
+
+msgid "The filter chain is valid."
+msgstr "Η αλυσίδα φίλτρων είναι έγκυρη."
+
+msgid "Error: %1"
+msgstr "Σφάλμα: %1"
+
+msgid "The player can then be controlled from a browser at http://localhost:PORT/. Anyone who can reach the port can control playback, so only allow other computers on a network you trust."
+msgstr "Η εφαρμογή μπορεί τότε να ελέγχεται από πρόγραμμα περιήγησης στη διεύθυνση http://localhost:PORT/. Όποιος μπορεί να φτάσει στη θύρα μπορεί να ελέγξει την αναπαραγωγή, γι' αυτό επιτρέψτε άλλους υπολογιστές μόνο σε δίκτυο που εμπιστεύεστε."
+
+msgid "Auto-load subtitle files next to the video"
+msgstr "Αυτόματη φόρτωση αρχείων υποτίτλων δίπλα στο βίντεο"
+
+msgid "e.g. eng rus"
+msgstr "π.χ. eng rus"
+
+msgid "Preferred subtitle languages:"
+msgstr "Προτιμώμενες γλώσσες υποτίτλων:"
+
+msgid "Encoding of non-Unicode files:"
+msgstr "Κωδικοποίηση αρχείων που δεν είναι Unicode:"
+
+msgid "Text size:"
+msgstr "Μέγεθος κειμένου:"
+
+msgid "Vertical position:"
+msgstr "Κατακόρυφη θέση:"
+
+msgid "OpenSubtitles.com API key:"
+msgstr "Κλειδί API του OpenSubtitles.com:"
+
+msgid "Use this style for plain text subtitles (applies to newly opened files):"
+msgstr "Χρήση αυτού του στυλ για υπότιτλους απλού κειμένου (ισχύει για αρχεία που ανοίγουν στη συνέχεια):"
+
+msgid "Bold"
+msgstr "Έντονα"
+
+msgid "Text color:"
+msgstr "Χρώμα κειμένου:"
+
+msgid "Outline color:"
+msgstr "Χρώμα περιγράμματος:"
+
+msgid "Outline width (x0.1):"
+msgstr "Πλάτος περιγράμματος (x0.1):"
+
+msgid "Shadow depth (x0.1):"
+msgstr "Βάθος σκιάς (x0.1):"
+
+msgid "Reset All to Defaults"
+msgstr "Επαναφορά όλων στις προεπιλογές"
+
+msgid "&Add Files..."
+msgstr "&Προσθήκη αρχείων..."
+
+msgid "&Open Playlist..."
+msgstr "&Άνοιγμα λίστας αναπαραγωγής..."
+
+msgid "Open Playlist"
+msgstr "Άνοιγμα λίστας αναπαραγωγής"
+
+msgid "Playlists (*.m3u *.m3u8 *.mpcpl)"
+msgstr "Λίστες αναπαραγωγής (*.m3u *.m3u8 *.mpcpl)"
+
+msgid "Save Playlist"
+msgstr "Αποθήκευση λίστας αναπαραγωγής"
+
+msgid "M3U playlist (*.m3u8 *.m3u)"
+msgstr "Λίστα αναπαραγωγής M3U (*.m3u8 *.m3u)"
+
+msgid "Open Shader Folder"
+msgstr "Άνοιγμα φακέλου σκιάσεων"
+
+msgid "Double-click a shader to add it to the pre-resize list. Own shaders are GLSL files (*.glsl) in the shader folder."
+msgstr "Κάντε διπλό κλικ σε μια σκίαση για να την προσθέσετε στη λίστα πριν την αλλαγή μεγέθους. Οι δικές σας σκιάσεις είναι αρχεία GLSL (*.glsl) στον φάκελο σκιάσεων."
+
+msgid "Move the following lines too"
+msgstr "Μετακίνηση και των επόμενων γραμμών"
+
+msgid "Search"
+msgstr "Αναζήτηση"
+
+msgid "Match"
+msgstr "Ταίριασμα"
+
+msgid "Enter your OpenSubtitles.com API key in Options > Subtitles first."
+msgstr "Εισαγάγετε πρώτα το κλειδί API του OpenSubtitles.com στις Επιλογές > Υπότιτλοι."
+
+msgid "Searching..."
+msgstr "Αναζήτηση..."
+
+msgid "Exact"
+msgstr "Ακριβές"
+
+msgid "%n subtitle(s) found"
+msgstr "Βρέθηκαν %n υπότιτλοι"
+
+msgid "Downloading..."
+msgstr "Λήψη..."
+
+msgid "the service returned no download link"
+msgstr "η υπηρεσία δεν επέστρεψε σύνδεσμο λήψης"
+
+msgid "The subtitle file could not be saved."
+msgstr "Δεν ήταν δυνατή η αποθήκευση του αρχείου υποτίτλων."

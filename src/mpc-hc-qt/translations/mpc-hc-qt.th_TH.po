@@ -1,0 +1,422 @@
+# Translation of the strings that only exist in the Qt version of MPC-HC.
+# The strings shared with the Windows version come from src/mpc-hc/mpcresources/PO.
+msgid ""
+msgstr ""
+"Language: th_TH\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No title sets were found in the VIDEO_TS folder."
+msgstr "ไม่พบชุดไตเติลในโฟลเดอร์ VIDEO_TS"
+
+msgid "No streams were found in the BDMV folder."
+msgstr "ไม่พบสตรีมในโฟลเดอร์ BDMV"
+
+msgid "The folder contains neither a VIDEO_TS nor a BDMV directory."
+msgstr "โฟลเดอร์นี้ไม่มีทั้งไดเรกทอรี VIDEO_TS และ BDMV"
+
+msgid "The file could not be opened."
+msgstr "ไม่สามารถเปิดไฟล์ได้"
+
+msgid "File Name: %1"
+msgstr "ชื่อไฟล์: %1"
+
+msgid "File Size: %1"
+msgstr "ขนาดไฟล์: %1"
+
+msgid "Resolution: %1x%2"
+msgstr "ความละเอียด: %1x%2"
+
+msgid "Duration: %1"
+msgstr "ความยาว: %1"
+
+msgid "The file has no video stream to take thumbnails from."
+msgstr "ไฟล์นี้ไม่มีสตรีมวิดีโอสำหรับสร้างภาพขนาดย่อ"
+
+msgid "This build of FFmpeg has no \"%1\" input device."
+msgstr "FFmpeg รุ่นนี้ไม่มีอุปกรณ์อินพุต \"%1\""
+
+msgid "The file contains no playable audio or video streams."
+msgstr "ไฟล์นี้ไม่มีสตรีมเสียงหรือวิดีโอที่เล่นได้"
+
+msgid "Chapter %1"
+msgstr "บท %1"
+
+msgid "Video filters: %1"
+msgstr "ตัวกรองวิดีโอ: %1"
+
+msgid "Audio filters: %1"
+msgstr "ตัวกรองเสียง: %1"
+
+msgid "Video and audio devices cannot be opened together: the audio device is used when no video device is selected."
+msgstr "ไม่สามารถเปิดอุปกรณ์วิดีโอและอุปกรณ์เสียงพร้อมกันได้ โดยจะใช้อุปกรณ์เสียงเมื่อไม่ได้เลือกอุปกรณ์วิดีโอ"
+
+msgid "FFmpeg input device:"
+msgstr "อุปกรณ์อินพุต FFmpeg:"
+
+msgid "In"
+msgstr "จุดเริ่ม"
+
+msgid "Out"
+msgstr "จุดจบ"
+
+msgid "Set In"
+msgstr "ตั้งจุดเริ่ม"
+
+msgid "Set Out"
+msgstr "ตั้งจุดจบ"
+
+msgid "New Clip"
+msgstr "คลิปใหม่"
+
+msgid "The edit list could not be saved."
+msgstr "ไม่สามารถบันทึกรายการตัดต่อได้"
+
+msgid "Edit list saved: %1"
+msgstr "บันทึกรายการตัดต่อแล้ว: %1"
+
+msgid "Media files (%1);;Playlists (*.m3u *.m3u8 *.mpcpl);;All files (*)"
+msgstr "ไฟล์สื่อ (%1);;เพลย์ลิสต์ (*.m3u *.m3u8 *.mpcpl);;ไฟล์ทั้งหมด (*)"
+
+msgid "Add Files"
+msgstr "เพิ่มไฟล์"
+
+msgid "&Open File/URL..."
+msgstr "เปิดไฟล์/URL..."
+
+msgid "Full Screen (secondary)"
+msgstr "เต็มหน้าจอ (จอรอง)"
+
+msgid "Rotate Clockwise"
+msgstr "หมุนตามเข็มนาฬิกา"
+
+msgid "Rotate Counterclockwise"
+msgstr "หมุนทวนเข็มนาฬิกา"
+
+msgid "Off"
+msgstr "ปิด"
+
+msgid "Bicubic"
+msgstr "ไบคิวบิก"
+
+msgid "Toggle Pre-Resize Shaders"
+msgstr "สลับเชเดอร์ก่อนปรับขนาด"
+
+msgid "Toggle Post-Resize Shaders"
+msgstr "สลับเชเดอร์หลังปรับขนาด"
+
+msgid "Normalize: On"
+msgstr "ปรับระดับเสียงให้เท่ากัน: เปิด"
+
+msgid "Normalize: Off"
+msgstr "ปรับระดับเสียงให้เท่ากัน: ปิด"
+
+msgid "Frame Step Back"
+msgstr "ถอยหลังทีละเฟรม"
+
+msgid "Previous Audio Track"
+msgstr "แทร็กเสียงก่อนหน้า"
+
+msgid "Previous Subtitle Track"
+msgstr "แทร็กคำบรรยายก่อนหน้า"
+
+msgid "Subtitles On/Off"
+msgstr "เปิด/ปิดคำบรรยาย"
+
+msgid "Go to Previous Subtitle"
+msgstr "ไปยังคำบรรยายก่อนหน้า"
+
+msgid "Go to Next Subtitle"
+msgstr "ไปยังคำบรรยายถัดไป"
+
+msgid "Added to favorites"
+msgstr "เพิ่มในรายการโปรดแล้ว"
+
+msgid "Deinterlacing"
+msgstr "การลบเส้นสอดแทรก"
+
+msgid "Color"
+msgstr "สี"
+
+msgid "(empty)"
+msgstr "(ว่างเปล่า)"
+
+msgid "(none)"
+msgstr "(ไม่มี)"
+
+msgid "&No subtitles"
+msgstr "ไม่มีคำบรรยาย"
+
+msgid "Subtitles loaded"
+msgstr "โหลดคำบรรยายแล้ว"
+
+msgid "Failed to load subtitles"
+msgstr "โหลดคำบรรยายไม่สำเร็จ"
+
+msgid "Invalid device address"
+msgstr "ที่อยู่อุปกรณ์ไม่ถูกต้อง"
+
+msgid "Subtitle files (%1);;All files (*)"
+msgstr "ไฟล์คำบรรยาย (%1);;ไฟล์ทั้งหมด (*)"
+
+msgid "The subtitle file could not be loaded."
+msgstr "ไม่สามารถโหลดไฟล์คำบรรยายได้"
+
+msgid "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+msgstr "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+
+msgid "Image saved: %1"
+msgstr "บันทึกภาพแล้ว: %1"
+
+msgid "Failed to save the image"
+msgstr "บันทึกภาพไม่สำเร็จ"
+
+msgid "Failed to open %1: %2"
+msgstr "เปิด %1 ไม่สำเร็จ: %2"
+
+msgid "Failed to open the file.\n\n%1\n\n%2"
+msgstr "เปิดไฟล์ไม่สำเร็จ\n\n%1\n\n%2"
+
+msgid "The system action could not be started"
+msgstr "ไม่สามารถเริ่มการทำงานของระบบได้"
+
+msgid "Time (hh:mm:ss.ms):"
+msgstr "เวลา (hh:mm:ss.ms):"
+
+msgid "Speed: %1x"
+msgstr "ความเร็ว: %1x"
+
+msgid "Volume: %1%"
+msgstr "ระดับเสียง: %1%"
+
+msgid "Audio delay: %1 ms"
+msgstr "การหน่วงเสียง: %1 ms"
+
+msgid "Subtitle delay: %1 ms"
+msgstr "การหน่วงคำบรรยาย: %1 ms"
+
+msgid "Audio: %1"
+msgstr "เสียง: %1"
+
+msgid "Subtitles: off"
+msgstr "คำบรรยาย: ปิด"
+
+msgid "Subtitles: %1"
+msgstr "คำบรรยาย: %1"
+
+msgid "Subtitles: on"
+msgstr "คำบรรยาย: เปิด"
+
+msgid "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema for macOS and Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>This program is free software licensed under the GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+msgstr "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema สำหรับ macOS และ Linux</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>โปรแกรมนี้เป็นซอฟต์แวร์เสรีที่ได้รับอนุญาตภายใต้ GNU GPL v3<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+
+msgid "About MPC-HC"
+msgstr "เกี่ยวกับ MPC-HC"
+
+msgid "Only local files can be copied"
+msgstr "คัดลอกได้เฉพาะไฟล์ในเครื่อง"
+
+msgid "Copy saved: %1"
+msgstr "บันทึกสำเนาแล้ว: %1"
+
+msgid "Failed to save the copy"
+msgstr "บันทึกสำเนาไม่สำเร็จ"
+
+msgid "JPEG (*.jpg);;PNG (*.png)"
+msgstr "JPEG (*.jpg);;PNG (*.png)"
+
+msgid "Thumbnails saved: %1"
+msgstr "บันทึกภาพขนาดย่อแล้ว: %1"
+
+msgid "Only text subtitles can be saved"
+msgstr "บันทึกได้เฉพาะคำบรรยายแบบข้อความ"
+
+msgid "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+msgstr "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+
+msgid "Subtitles saved: %1"
+msgstr "บันทึกคำบรรยายแล้ว: %1"
+
+msgid "Failed to save the subtitles"
+msgstr "บันทึกคำบรรยายไม่สำเร็จ"
+
+msgid "Post-resize shaders"
+msgstr "เชเดอร์หลังปรับขนาด"
+
+msgid "Pre-resize shaders"
+msgstr "เชเดอร์ก่อนปรับขนาด"
+
+msgid "On"
+msgstr "เปิด"
+
+msgid "Shader preset: %1"
+msgstr "ค่าที่ตั้งไว้ล่วงหน้าของเชเดอร์: %1"
+
+msgid "Volume boost: %1%"
+msgstr "เร่งระดับเสียง: %1%"
+
+msgid "Album"
+msgstr "อัลบั้ม"
+
+msgid "Date"
+msgstr "วันที่"
+
+msgid "Web interface: port %1 is not available"
+msgstr "เว็บอินเทอร์เฟซ: พอร์ต %1 ใช้งานไม่ได้"
+
+msgid "Web Interface"
+msgstr "เว็บอินเทอร์เฟซ"
+
+msgid "Keys"
+msgstr "แป้น"
+
+msgid "Show OSD"
+msgstr "แสดง OSD"
+
+msgid "The language changes after the player is restarted."
+msgstr "ภาษาจะเปลี่ยนหลังจากรีสตาร์ตโปรแกรมเล่น"
+
+msgid "Use hardware video decoding when available"
+msgstr "ใช้การถอดรหัสวิดีโอด้วยฮาร์ดแวร์เมื่อใช้ได้"
+
+msgid "e.g. eng jpn"
+msgstr "เช่น eng jpn"
+
+msgid "Auto (x2)"
+msgstr "อัตโนมัติ (x2)"
+
+msgid "Preferred audio languages:"
+msgstr "ภาษาเสียงที่ต้องการ:"
+
+msgid "Small jump:"
+msgstr "ข้ามระยะสั้น:"
+
+msgid "Medium jump:"
+msgstr "ข้ามระยะกลาง:"
+
+msgid "Large jump:"
+msgstr "ข้ามระยะยาว:"
+
+msgid "Use the speaker layout of the output device (5.1 / 7.1)"
+msgstr "ใช้รูปแบบลำโพงของอุปกรณ์เอาต์พุต (5.1 / 7.1)"
+
+msgid "Without this option the sound is downmixed to stereo."
+msgstr "หากไม่เปิดตัวเลือกนี้ เสียงจะถูกมิกซ์ลงเป็นสเตอริโอ"
+
+msgid "The mapping replaces the standard downmix while the sound is played in stereo."
+msgstr "การแมปนี้จะแทนที่การมิกซ์ลงมาตรฐานขณะที่เล่นเสียงเป็นสเตอริโอ"
+
+msgid "Deinterlacing:"
+msgstr "การลบเส้นสอดแทรก:"
+
+msgid "FFmpeg video filter chain (libavfilter syntax), applied to the decoded frames. Empty: none."
+msgstr "สายตัวกรองวิดีโอ FFmpeg (ไวยากรณ์ libavfilter) ใช้กับเฟรมที่ถอดรหัสแล้ว เว้นว่าง: ไม่มี"
+
+msgid "FFmpeg audio filter chain (libavfilter syntax), applied before normalization and boost. Empty: none."
+msgstr "สายตัวกรองเสียง FFmpeg (ไวยากรณ์ libavfilter) ใช้ก่อนการปรับระดับเสียงให้เท่ากันและการเร่งระดับเสียง เว้นว่าง: ไม่มี"
+
+msgid "The filter chain is valid."
+msgstr "สายตัวกรองถูกต้อง"
+
+msgid "Error: %1"
+msgstr "ข้อผิดพลาด: %1"
+
+msgid "The player can then be controlled from a browser at http://localhost:PORT/. Anyone who can reach the port can control playback, so only allow other computers on a network you trust."
+msgstr "จากนั้นจะควบคุมโปรแกรมเล่นได้จากเบราว์เซอร์ที่ http://localhost:PORT/. ทุกคนที่เข้าถึงพอร์ตได้จะควบคุมการเล่นได้ จึงควรอนุญาตเฉพาะคอมพิวเตอร์เครื่องอื่นในเครือข่ายที่คุณไว้ใจเท่านั้น"
+
+msgid "Auto-load subtitle files next to the video"
+msgstr "โหลดไฟล์คำบรรยายข้างไฟล์วิดีโออัตโนมัติ"
+
+msgid "e.g. eng rus"
+msgstr "เช่น eng rus"
+
+msgid "Preferred subtitle languages:"
+msgstr "ภาษาคำบรรยายที่ต้องการ:"
+
+msgid "Encoding of non-Unicode files:"
+msgstr "การเข้ารหัสของไฟล์ที่ไม่ใช่ Unicode:"
+
+msgid "Text size:"
+msgstr "ขนาดข้อความ:"
+
+msgid "Vertical position:"
+msgstr "ตำแหน่งแนวตั้ง:"
+
+msgid "OpenSubtitles.com API key:"
+msgstr "คีย์ API ของ OpenSubtitles.com:"
+
+msgid "Use this style for plain text subtitles (applies to newly opened files):"
+msgstr "ใช้สไตล์นี้กับคำบรรยายข้อความธรรมดา (มีผลกับไฟล์ที่เปิดใหม่):"
+
+msgid "Bold"
+msgstr "ตัวหนา"
+
+msgid "Text color:"
+msgstr "สีข้อความ:"
+
+msgid "Outline color:"
+msgstr "สีเส้นขอบ:"
+
+msgid "Outline width (x0.1):"
+msgstr "ความกว้างเส้นขอบ (x0.1):"
+
+msgid "Shadow depth (x0.1):"
+msgstr "ความลึกเงา (x0.1):"
+
+msgid "Reset All to Defaults"
+msgstr "รีเซ็ตทั้งหมดเป็นค่าเริ่มต้น"
+
+msgid "&Add Files..."
+msgstr "เพิ่มไฟล์..."
+
+msgid "&Open Playlist..."
+msgstr "เปิดเพลย์ลิสต์..."
+
+msgid "Open Playlist"
+msgstr "เปิดเพลย์ลิสต์"
+
+msgid "Playlists (*.m3u *.m3u8 *.mpcpl)"
+msgstr "เพลย์ลิสต์ (*.m3u *.m3u8 *.mpcpl)"
+
+msgid "Save Playlist"
+msgstr "บันทึกเพลย์ลิสต์"
+
+msgid "M3U playlist (*.m3u8 *.m3u)"
+msgstr "เพลย์ลิสต์ M3U (*.m3u8 *.m3u)"
+
+msgid "Open Shader Folder"
+msgstr "เปิดโฟลเดอร์เชเดอร์"
+
+msgid "Double-click a shader to add it to the pre-resize list. Own shaders are GLSL files (*.glsl) in the shader folder."
+msgstr "ดับเบิลคลิกเชเดอร์เพื่อเพิ่มในรายการก่อนปรับขนาด เชเดอร์ของคุณเองคือไฟล์ GLSL (*.glsl) ในโฟลเดอร์เชเดอร์"
+
+msgid "Move the following lines too"
+msgstr "ย้ายบรรทัดถัดไปด้วย"
+
+msgid "Search"
+msgstr "ค้นหา"
+
+msgid "Match"
+msgstr "ความตรงกัน"
+
+msgid "Enter your OpenSubtitles.com API key in Options > Subtitles first."
+msgstr "ป้อนคีย์ API ของ OpenSubtitles.com ในตัวเลือก > คำบรรยายก่อน"
+
+msgid "Searching..."
+msgstr "กำลังค้นหา..."
+
+msgid "Exact"
+msgstr "ตรงทุกประการ"
+
+msgid "%n subtitle(s) found"
+msgstr "พบคำบรรยาย %n รายการ"
+
+msgid "Downloading..."
+msgstr "กำลังดาวน์โหลด..."
+
+msgid "the service returned no download link"
+msgstr "บริการไม่ส่งลิงก์ดาวน์โหลดกลับมา"
+
+msgid "The subtitle file could not be saved."
+msgstr "ไม่สามารถบันทึกไฟล์คำบรรยายได้"

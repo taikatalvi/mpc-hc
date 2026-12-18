@@ -1,0 +1,422 @@
+# Translation of the strings that only exist in the Qt version of MPC-HC.
+# The strings shared with the Windows version come from src/mpc-hc/mpcresources/PO.
+msgid ""
+msgstr ""
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No title sets were found in the VIDEO_TS folder."
+msgstr "Nenhum conjunto de títulos foi encontrado na pasta VIDEO_TS."
+
+msgid "No streams were found in the BDMV folder."
+msgstr "Nenhum fluxo foi encontrado na pasta BDMV."
+
+msgid "The folder contains neither a VIDEO_TS nor a BDMV directory."
+msgstr "A pasta não contém um diretório VIDEO_TS nem BDMV."
+
+msgid "The file could not be opened."
+msgstr "Não foi possível abrir o arquivo."
+
+msgid "File Name: %1"
+msgstr "Nome do arquivo: %1"
+
+msgid "File Size: %1"
+msgstr "Tamanho do arquivo: %1"
+
+msgid "Resolution: %1x%2"
+msgstr "Resolução: %1x%2"
+
+msgid "Duration: %1"
+msgstr "Duração: %1"
+
+msgid "The file has no video stream to take thumbnails from."
+msgstr "O arquivo não tem nenhum fluxo de vídeo para gerar miniaturas."
+
+msgid "This build of FFmpeg has no \"%1\" input device."
+msgstr "Esta compilação do FFmpeg não tem o dispositivo de entrada \"%1\"."
+
+msgid "The file contains no playable audio or video streams."
+msgstr "O arquivo não contém fluxos de áudio ou vídeo reproduzíveis."
+
+msgid "Chapter %1"
+msgstr "Capítulo %1"
+
+msgid "Video filters: %1"
+msgstr "Filtros de vídeo: %1"
+
+msgid "Audio filters: %1"
+msgstr "Filtros de áudio: %1"
+
+msgid "Video and audio devices cannot be opened together: the audio device is used when no video device is selected."
+msgstr "Dispositivos de vídeo e áudio não podem ser abertos juntos: o dispositivo de áudio é usado quando nenhum dispositivo de vídeo está selecionado."
+
+msgid "FFmpeg input device:"
+msgstr "Dispositivo de entrada do FFmpeg:"
+
+msgid "In"
+msgstr "Início"
+
+msgid "Out"
+msgstr "Fim"
+
+msgid "Set In"
+msgstr "Definir início"
+
+msgid "Set Out"
+msgstr "Definir fim"
+
+msgid "New Clip"
+msgstr "Novo clipe"
+
+msgid "The edit list could not be saved."
+msgstr "Não foi possível salvar a lista de edição."
+
+msgid "Edit list saved: %1"
+msgstr "Lista de edição salva: %1"
+
+msgid "Media files (%1);;Playlists (*.m3u *.m3u8 *.mpcpl);;All files (*)"
+msgstr "Arquivos de mídia (%1);;Listas de reprodução (*.m3u *.m3u8 *.mpcpl);;Todos os arquivos (*)"
+
+msgid "Add Files"
+msgstr "Adicionar arquivos"
+
+msgid "&Open File/URL..."
+msgstr "&Abrir arquivo/URL..."
+
+msgid "Full Screen (secondary)"
+msgstr "Tela cheia (secundária)"
+
+msgid "Rotate Clockwise"
+msgstr "Girar no sentido horário"
+
+msgid "Rotate Counterclockwise"
+msgstr "Girar no sentido anti-horário"
+
+msgid "Off"
+msgstr "Desligado"
+
+msgid "Bicubic"
+msgstr "Bicúbico"
+
+msgid "Toggle Pre-Resize Shaders"
+msgstr "Alternar shaders de pré-redimensionamento"
+
+msgid "Toggle Post-Resize Shaders"
+msgstr "Alternar shaders de pós-redimensionamento"
+
+msgid "Normalize: On"
+msgstr "Normalizar: ligado"
+
+msgid "Normalize: Off"
+msgstr "Normalizar: desligado"
+
+msgid "Frame Step Back"
+msgstr "Quadro anterior"
+
+msgid "Previous Audio Track"
+msgstr "Faixa de áudio anterior"
+
+msgid "Previous Subtitle Track"
+msgstr "Faixa de legenda anterior"
+
+msgid "Subtitles On/Off"
+msgstr "Legendas ligadas/desligadas"
+
+msgid "Go to Previous Subtitle"
+msgstr "Ir para a legenda anterior"
+
+msgid "Go to Next Subtitle"
+msgstr "Ir para a próxima legenda"
+
+msgid "Added to favorites"
+msgstr "Adicionado aos favoritos"
+
+msgid "Deinterlacing"
+msgstr "Desentrelaçamento"
+
+msgid "Color"
+msgstr "Cor"
+
+msgid "(empty)"
+msgstr "(vazio)"
+
+msgid "(none)"
+msgstr "(nenhum)"
+
+msgid "&No subtitles"
+msgstr "&Sem legendas"
+
+msgid "Subtitles loaded"
+msgstr "Legendas carregadas"
+
+msgid "Failed to load subtitles"
+msgstr "Falha ao carregar as legendas"
+
+msgid "Invalid device address"
+msgstr "Endereço de dispositivo inválido"
+
+msgid "Subtitle files (%1);;All files (*)"
+msgstr "Arquivos de legenda (%1);;Todos os arquivos (*)"
+
+msgid "The subtitle file could not be loaded."
+msgstr "Não foi possível carregar o arquivo de legenda."
+
+msgid "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+msgstr "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+
+msgid "Image saved: %1"
+msgstr "Imagem salva: %1"
+
+msgid "Failed to save the image"
+msgstr "Falha ao salvar a imagem"
+
+msgid "Failed to open %1: %2"
+msgstr "Falha ao abrir %1: %2"
+
+msgid "Failed to open the file.\n\n%1\n\n%2"
+msgstr "Falha ao abrir o arquivo.\n\n%1\n\n%2"
+
+msgid "The system action could not be started"
+msgstr "Não foi possível iniciar a ação do sistema"
+
+msgid "Time (hh:mm:ss.ms):"
+msgstr "Tempo (hh:mm:ss.ms):"
+
+msgid "Speed: %1x"
+msgstr "Velocidade: %1x"
+
+msgid "Volume: %1%"
+msgstr "Volume: %1%"
+
+msgid "Audio delay: %1 ms"
+msgstr "Atraso do áudio: %1 ms"
+
+msgid "Subtitle delay: %1 ms"
+msgstr "Atraso das legendas: %1 ms"
+
+msgid "Audio: %1"
+msgstr "Áudio: %1"
+
+msgid "Subtitles: off"
+msgstr "Legendas: desligadas"
+
+msgid "Subtitles: %1"
+msgstr "Legendas: %1"
+
+msgid "Subtitles: on"
+msgstr "Legendas: ligadas"
+
+msgid "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema for macOS and Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>This program is free software licensed under the GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+msgstr "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema para macOS e Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>Este programa é software livre licenciado sob a GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+
+msgid "About MPC-HC"
+msgstr "Sobre o MPC-HC"
+
+msgid "Only local files can be copied"
+msgstr "Somente arquivos locais podem ser copiados"
+
+msgid "Copy saved: %1"
+msgstr "Cópia salva: %1"
+
+msgid "Failed to save the copy"
+msgstr "Falha ao salvar a cópia"
+
+msgid "JPEG (*.jpg);;PNG (*.png)"
+msgstr "JPEG (*.jpg);;PNG (*.png)"
+
+msgid "Thumbnails saved: %1"
+msgstr "Miniaturas salvas: %1"
+
+msgid "Only text subtitles can be saved"
+msgstr "Somente legendas em texto podem ser salvas"
+
+msgid "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+msgstr "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+
+msgid "Subtitles saved: %1"
+msgstr "Legendas salvas: %1"
+
+msgid "Failed to save the subtitles"
+msgstr "Falha ao salvar as legendas"
+
+msgid "Post-resize shaders"
+msgstr "Shaders de pós-redimensionamento"
+
+msgid "Pre-resize shaders"
+msgstr "Shaders de pré-redimensionamento"
+
+msgid "On"
+msgstr "Ligado"
+
+msgid "Shader preset: %1"
+msgstr "Predefinição de shaders: %1"
+
+msgid "Volume boost: %1%"
+msgstr "Reforço de volume: %1%"
+
+msgid "Album"
+msgstr "Álbum"
+
+msgid "Date"
+msgstr "Data"
+
+msgid "Web interface: port %1 is not available"
+msgstr "Interface web: a porta %1 não está disponível"
+
+msgid "Web Interface"
+msgstr "Interface web"
+
+msgid "Keys"
+msgstr "Teclas"
+
+msgid "Show OSD"
+msgstr "Mostrar OSD"
+
+msgid "The language changes after the player is restarted."
+msgstr "O idioma muda após a reinicialização do player."
+
+msgid "Use hardware video decoding when available"
+msgstr "Usar decodificação de vídeo por hardware quando disponível"
+
+msgid "e.g. eng jpn"
+msgstr "ex.: eng jpn"
+
+msgid "Auto (x2)"
+msgstr "Auto (x2)"
+
+msgid "Preferred audio languages:"
+msgstr "Idiomas de áudio preferidos:"
+
+msgid "Small jump:"
+msgstr "Salto pequeno:"
+
+msgid "Medium jump:"
+msgstr "Salto médio:"
+
+msgid "Large jump:"
+msgstr "Salto grande:"
+
+msgid "Use the speaker layout of the output device (5.1 / 7.1)"
+msgstr "Usar o layout de alto-falantes do dispositivo de saída (5.1 / 7.1)"
+
+msgid "Without this option the sound is downmixed to stereo."
+msgstr "Sem esta opção, o som é mixado para estéreo."
+
+msgid "The mapping replaces the standard downmix while the sound is played in stereo."
+msgstr "O mapeamento substitui o downmix padrão enquanto o som é reproduzido em estéreo."
+
+msgid "Deinterlacing:"
+msgstr "Desentrelaçamento:"
+
+msgid "FFmpeg video filter chain (libavfilter syntax), applied to the decoded frames. Empty: none."
+msgstr "Cadeia de filtros de vídeo do FFmpeg (sintaxe libavfilter), aplicada aos quadros decodificados. Vazio: nenhum."
+
+msgid "FFmpeg audio filter chain (libavfilter syntax), applied before normalization and boost. Empty: none."
+msgstr "Cadeia de filtros de áudio do FFmpeg (sintaxe libavfilter), aplicada antes da normalização e do reforço. Vazio: nenhum."
+
+msgid "The filter chain is valid."
+msgstr "A cadeia de filtros é válida."
+
+msgid "Error: %1"
+msgstr "Erro: %1"
+
+msgid "The player can then be controlled from a browser at http://localhost:PORT/. Anyone who can reach the port can control playback, so only allow other computers on a network you trust."
+msgstr "O player pode então ser controlado a partir de um navegador: http://localhost:PORT/. Qualquer pessoa que alcance a porta pode controlar a reprodução, portanto permita outros computadores apenas em uma rede confiável."
+
+msgid "Auto-load subtitle files next to the video"
+msgstr "Carregar automaticamente arquivos de legenda ao lado do vídeo"
+
+msgid "e.g. eng rus"
+msgstr "ex.: eng rus"
+
+msgid "Preferred subtitle languages:"
+msgstr "Idiomas de legenda preferidos:"
+
+msgid "Encoding of non-Unicode files:"
+msgstr "Codificação de arquivos não Unicode:"
+
+msgid "Text size:"
+msgstr "Tamanho do texto:"
+
+msgid "Vertical position:"
+msgstr "Posição vertical:"
+
+msgid "OpenSubtitles.com API key:"
+msgstr "Chave de API do OpenSubtitles.com:"
+
+msgid "Use this style for plain text subtitles (applies to newly opened files):"
+msgstr "Usar este estilo para legendas em texto simples (aplica-se a arquivos abertos depois):"
+
+msgid "Bold"
+msgstr "Negrito"
+
+msgid "Text color:"
+msgstr "Cor do texto:"
+
+msgid "Outline color:"
+msgstr "Cor do contorno:"
+
+msgid "Outline width (x0.1):"
+msgstr "Largura do contorno (x0.1):"
+
+msgid "Shadow depth (x0.1):"
+msgstr "Profundidade da sombra (x0.1):"
+
+msgid "Reset All to Defaults"
+msgstr "Restaurar tudo para os padrões"
+
+msgid "&Add Files..."
+msgstr "&Adicionar arquivos..."
+
+msgid "&Open Playlist..."
+msgstr "&Abrir lista de reprodução..."
+
+msgid "Open Playlist"
+msgstr "Abrir lista de reprodução"
+
+msgid "Playlists (*.m3u *.m3u8 *.mpcpl)"
+msgstr "Listas de reprodução (*.m3u *.m3u8 *.mpcpl)"
+
+msgid "Save Playlist"
+msgstr "Salvar lista de reprodução"
+
+msgid "M3U playlist (*.m3u8 *.m3u)"
+msgstr "Lista de reprodução M3U (*.m3u8 *.m3u)"
+
+msgid "Open Shader Folder"
+msgstr "Abrir pasta de shaders"
+
+msgid "Double-click a shader to add it to the pre-resize list. Own shaders are GLSL files (*.glsl) in the shader folder."
+msgstr "Clique duas vezes em um shader para adicioná-lo à lista de pré-redimensionamento. Shaders próprios são arquivos GLSL (*.glsl) na pasta de shaders."
+
+msgid "Move the following lines too"
+msgstr "Mover também as linhas seguintes"
+
+msgid "Search"
+msgstr "Pesquisar"
+
+msgid "Match"
+msgstr "Correspondência"
+
+msgid "Enter your OpenSubtitles.com API key in Options > Subtitles first."
+msgstr "Insira primeiro sua chave de API do OpenSubtitles.com em Opções > Legendas."
+
+msgid "Searching..."
+msgstr "Pesquisando..."
+
+msgid "Exact"
+msgstr "Exata"
+
+msgid "%n subtitle(s) found"
+msgstr "%n legenda(s) encontrada(s)"
+
+msgid "Downloading..."
+msgstr "Baixando..."
+
+msgid "the service returned no download link"
+msgstr "o serviço não retornou nenhum link de download"
+
+msgid "The subtitle file could not be saved."
+msgstr "Não foi possível salvar o arquivo de legenda."

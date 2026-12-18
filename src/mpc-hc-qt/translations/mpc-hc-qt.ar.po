@@ -1,0 +1,422 @@
+# ar translation of the strings that only exist in the Qt version of MPC-HC.
+# The strings shared with the Windows version come from src/mpc-hc/mpcresources/PO.
+msgid ""
+msgstr ""
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No title sets were found in the VIDEO_TS folder."
+msgstr "لم يتم العثور على مجموعات عناوين في المجلد VIDEO_TS."
+
+msgid "No streams were found in the BDMV folder."
+msgstr "لم يتم العثور على مجاري في المجلد BDMV."
+
+msgid "The folder contains neither a VIDEO_TS nor a BDMV directory."
+msgstr "لا يحتوي المجلد على دليل VIDEO_TS ولا على دليل BDMV."
+
+msgid "The file could not be opened."
+msgstr "تعذر فتح الملف."
+
+msgid "File Name: %1"
+msgstr "اسم الملف: %1"
+
+msgid "File Size: %1"
+msgstr "حجم الملف: %1"
+
+msgid "Resolution: %1x%2"
+msgstr "الدقة: %1x%2"
+
+msgid "Duration: %1"
+msgstr "المدة: %1"
+
+msgid "The file has no video stream to take thumbnails from."
+msgstr "لا يحتوي الملف على مجرى فيديو لأخذ الصور المصغرة منه."
+
+msgid "This build of FFmpeg has no \"%1\" input device."
+msgstr "لا يحتوي هذا الإصدار من FFmpeg على جهاز إدخال \"%1\"."
+
+msgid "The file contains no playable audio or video streams."
+msgstr "لا يحتوي الملف على مجاري صوت أو فيديو قابلة للتشغيل."
+
+msgid "Chapter %1"
+msgstr "الفصل %1"
+
+msgid "Video filters: %1"
+msgstr "مرشحات الفيديو: %1"
+
+msgid "Audio filters: %1"
+msgstr "مرشحات الصوت: %1"
+
+msgid "Video and audio devices cannot be opened together: the audio device is used when no video device is selected."
+msgstr "لا يمكن فتح أجهزة الفيديو والصوت معًا: يُستخدم جهاز الصوت عند عدم تحديد جهاز فيديو."
+
+msgid "FFmpeg input device:"
+msgstr "جهاز إدخال FFmpeg:"
+
+msgid "In"
+msgstr "البداية"
+
+msgid "Out"
+msgstr "النهاية"
+
+msgid "Set In"
+msgstr "تعيين البداية"
+
+msgid "Set Out"
+msgstr "تعيين النهاية"
+
+msgid "New Clip"
+msgstr "مقطع جديد"
+
+msgid "The edit list could not be saved."
+msgstr "تعذر حفظ قائمة التحرير."
+
+msgid "Edit list saved: %1"
+msgstr "تم حفظ قائمة التحرير: %1"
+
+msgid "Media files (%1);;Playlists (*.m3u *.m3u8 *.mpcpl);;All files (*)"
+msgstr "ملفات الوسائط (%1);;قوائم التشغيل (*.m3u *.m3u8 *.mpcpl);;كل الملفات (*)"
+
+msgid "Add Files"
+msgstr "إضافة ملفات"
+
+msgid "&Open File/URL..."
+msgstr "فتح ملف/URL..."
+
+msgid "Full Screen (secondary)"
+msgstr "ملء الشاشة (ثانوي)"
+
+msgid "Rotate Clockwise"
+msgstr "تدوير باتجاه عقارب الساعة"
+
+msgid "Rotate Counterclockwise"
+msgstr "تدوير عكس اتجاه عقارب الساعة"
+
+msgid "Off"
+msgstr "إيقاف"
+
+msgid "Bicubic"
+msgstr "تكعيبي ثنائي"
+
+msgid "Toggle Pre-Resize Shaders"
+msgstr "تبديل المظللات قبل تغيير الحجم"
+
+msgid "Toggle Post-Resize Shaders"
+msgstr "تبديل المظللات بعد تغيير الحجم"
+
+msgid "Normalize: On"
+msgstr "التطبيع: يعمل"
+
+msgid "Normalize: Off"
+msgstr "التطبيع: متوقف"
+
+msgid "Frame Step Back"
+msgstr "إطار للخلف"
+
+msgid "Previous Audio Track"
+msgstr "مسار الصوت السابق"
+
+msgid "Previous Subtitle Track"
+msgstr "مسار الترجمة السابق"
+
+msgid "Subtitles On/Off"
+msgstr "تشغيل/إيقاف الترجمة"
+
+msgid "Go to Previous Subtitle"
+msgstr "الانتقال إلى الترجمة السابقة"
+
+msgid "Go to Next Subtitle"
+msgstr "الانتقال إلى الترجمة التالية"
+
+msgid "Added to favorites"
+msgstr "تمت الإضافة إلى المفضلة"
+
+msgid "Deinterlacing"
+msgstr "إزالة التشابك"
+
+msgid "Color"
+msgstr "اللون"
+
+msgid "(empty)"
+msgstr "(فارغ)"
+
+msgid "(none)"
+msgstr "(لا شيء)"
+
+msgid "&No subtitles"
+msgstr "بدون ترجمة"
+
+msgid "Subtitles loaded"
+msgstr "تم تحميل الترجمة"
+
+msgid "Failed to load subtitles"
+msgstr "فشل تحميل الترجمة"
+
+msgid "Invalid device address"
+msgstr "عنوان الجهاز غير صالح"
+
+msgid "Subtitle files (%1);;All files (*)"
+msgstr "ملفات الترجمة (%1);;كل الملفات (*)"
+
+msgid "The subtitle file could not be loaded."
+msgstr "تعذر تحميل ملف الترجمة."
+
+msgid "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+msgstr "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+
+msgid "Image saved: %1"
+msgstr "تم حفظ الصورة: %1"
+
+msgid "Failed to save the image"
+msgstr "فشل حفظ الصورة"
+
+msgid "Failed to open %1: %2"
+msgstr "فشل فتح %1: %2"
+
+msgid "Failed to open the file.\n\n%1\n\n%2"
+msgstr "فشل فتح الملف.\n\n%1\n\n%2"
+
+msgid "The system action could not be started"
+msgstr "تعذر بدء إجراء النظام"
+
+msgid "Time (hh:mm:ss.ms):"
+msgstr "الوقت (hh:mm:ss.ms):"
+
+msgid "Speed: %1x"
+msgstr "السرعة: %1x"
+
+msgid "Volume: %1%"
+msgstr "مستوى الصوت: %1%"
+
+msgid "Audio delay: %1 ms"
+msgstr "تأخير الصوت: %1 ms"
+
+msgid "Subtitle delay: %1 ms"
+msgstr "تأخير الترجمة: %1 ms"
+
+msgid "Audio: %1"
+msgstr "الصوت: %1"
+
+msgid "Subtitles: off"
+msgstr "الترجمة: متوقفة"
+
+msgid "Subtitles: %1"
+msgstr "الترجمة: %1"
+
+msgid "Subtitles: on"
+msgstr "الترجمة: تعمل"
+
+msgid "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema for macOS and Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>This program is free software licensed under the GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+msgstr "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema لنظامي macOS وLinux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>هذا البرنامج حر ومرخّص بموجب GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+
+msgid "About MPC-HC"
+msgstr "حول MPC-HC"
+
+msgid "Only local files can be copied"
+msgstr "يمكن نسخ الملفات المحلية فقط"
+
+msgid "Copy saved: %1"
+msgstr "تم حفظ النسخة: %1"
+
+msgid "Failed to save the copy"
+msgstr "فشل حفظ النسخة"
+
+msgid "JPEG (*.jpg);;PNG (*.png)"
+msgstr "JPEG (*.jpg);;PNG (*.png)"
+
+msgid "Thumbnails saved: %1"
+msgstr "تم حفظ الصور المصغرة: %1"
+
+msgid "Only text subtitles can be saved"
+msgstr "يمكن حفظ الترجمات النصية فقط"
+
+msgid "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+msgstr "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+
+msgid "Subtitles saved: %1"
+msgstr "تم حفظ الترجمة: %1"
+
+msgid "Failed to save the subtitles"
+msgstr "فشل حفظ الترجمة"
+
+msgid "Post-resize shaders"
+msgstr "مظللات ما بعد تغيير الحجم"
+
+msgid "Pre-resize shaders"
+msgstr "مظللات ما قبل تغيير الحجم"
+
+msgid "On"
+msgstr "يعمل"
+
+msgid "Shader preset: %1"
+msgstr "إعداد المظللات المسبق: %1"
+
+msgid "Volume boost: %1%"
+msgstr "تعزيز مستوى الصوت: %1%"
+
+msgid "Album"
+msgstr "الألبوم"
+
+msgid "Date"
+msgstr "التاريخ"
+
+msgid "Web interface: port %1 is not available"
+msgstr "واجهة الويب: المنفذ %1 غير متاح"
+
+msgid "Web Interface"
+msgstr "واجهة الويب"
+
+msgid "Keys"
+msgstr "المفاتيح"
+
+msgid "Show OSD"
+msgstr "إظهار OSD"
+
+msgid "The language changes after the player is restarted."
+msgstr "تتغير اللغة بعد إعادة تشغيل المشغّل."
+
+msgid "Use hardware video decoding when available"
+msgstr "استخدام فك ترميز الفيديو بالعتاد عند توفره"
+
+msgid "e.g. eng jpn"
+msgstr "مثال: eng jpn"
+
+msgid "Auto (x2)"
+msgstr "تلقائي (x2)"
+
+msgid "Preferred audio languages:"
+msgstr "لغات الصوت المفضلة:"
+
+msgid "Small jump:"
+msgstr "قفزة صغيرة:"
+
+msgid "Medium jump:"
+msgstr "قفزة متوسطة:"
+
+msgid "Large jump:"
+msgstr "قفزة كبيرة:"
+
+msgid "Use the speaker layout of the output device (5.1 / 7.1)"
+msgstr "استخدام تخطيط مكبرات الصوت لجهاز الإخراج (5.1 / 7.1)"
+
+msgid "Without this option the sound is downmixed to stereo."
+msgstr "بدون هذا الخيار يتم خفض مزج الصوت إلى ستيريو."
+
+msgid "The mapping replaces the standard downmix while the sound is played in stereo."
+msgstr "يحل هذا التعيين محل الخفض القياسي عند تشغيل الصوت بنظام ستيريو."
+
+msgid "Deinterlacing:"
+msgstr "إزالة التشابك:"
+
+msgid "FFmpeg video filter chain (libavfilter syntax), applied to the decoded frames. Empty: none."
+msgstr "سلسلة مرشحات فيديو FFmpeg (صيغة libavfilter) تُطبَّق على الإطارات المفككة. فارغ: لا شيء."
+
+msgid "FFmpeg audio filter chain (libavfilter syntax), applied before normalization and boost. Empty: none."
+msgstr "سلسلة مرشحات صوت FFmpeg (صيغة libavfilter) تُطبَّق قبل التطبيع والتعزيز. فارغ: لا شيء."
+
+msgid "The filter chain is valid."
+msgstr "سلسلة المرشحات صالحة."
+
+msgid "Error: %1"
+msgstr "خطأ: %1"
+
+msgid "The player can then be controlled from a browser at http://localhost:PORT/. Anyone who can reach the port can control playback, so only allow other computers on a network you trust."
+msgstr "يمكن عندها التحكم في المشغّل من متصفح على العنوان http://localhost:PORT/. يمكن لأي شخص يصل إلى المنفذ التحكم في التشغيل، لذا اسمح لأجهزة الكمبيوتر الأخرى فقط على شبكة تثق بها."
+
+msgid "Auto-load subtitle files next to the video"
+msgstr "تحميل ملفات الترجمة المجاورة للفيديو تلقائيًا"
+
+msgid "e.g. eng rus"
+msgstr "مثال: eng rus"
+
+msgid "Preferred subtitle languages:"
+msgstr "لغات الترجمة المفضلة:"
+
+msgid "Encoding of non-Unicode files:"
+msgstr "ترميز الملفات غير Unicode:"
+
+msgid "Text size:"
+msgstr "حجم النص:"
+
+msgid "Vertical position:"
+msgstr "الموضع العمودي:"
+
+msgid "OpenSubtitles.com API key:"
+msgstr "مفتاح API الخاص بـ OpenSubtitles.com:"
+
+msgid "Use this style for plain text subtitles (applies to newly opened files):"
+msgstr "استخدم هذا النمط لترجمات النص العادي (ينطبق على الملفات التي تُفتح حديثًا):"
+
+msgid "Bold"
+msgstr "غامق"
+
+msgid "Text color:"
+msgstr "لون النص:"
+
+msgid "Outline color:"
+msgstr "لون الحدود:"
+
+msgid "Outline width (x0.1):"
+msgstr "عرض الحدود (x0.1):"
+
+msgid "Shadow depth (x0.1):"
+msgstr "عمق الظل (x0.1):"
+
+msgid "Reset All to Defaults"
+msgstr "إعادة ضبط الكل إلى الافتراضي"
+
+msgid "&Add Files..."
+msgstr "إضافة ملفات..."
+
+msgid "&Open Playlist..."
+msgstr "فتح قائمة تشغيل..."
+
+msgid "Open Playlist"
+msgstr "فتح قائمة تشغيل"
+
+msgid "Playlists (*.m3u *.m3u8 *.mpcpl)"
+msgstr "قوائم التشغيل (*.m3u *.m3u8 *.mpcpl)"
+
+msgid "Save Playlist"
+msgstr "حفظ قائمة التشغيل"
+
+msgid "M3U playlist (*.m3u8 *.m3u)"
+msgstr "قائمة تشغيل M3U (*.m3u8 *.m3u)"
+
+msgid "Open Shader Folder"
+msgstr "فتح مجلد المظللات"
+
+msgid "Double-click a shader to add it to the pre-resize list. Own shaders are GLSL files (*.glsl) in the shader folder."
+msgstr "انقر نقرًا مزدوجًا على مظلل لإضافته إلى قائمة ما قبل تغيير الحجم. المظللات الخاصة بك هي ملفات GLSL (*.glsl) في مجلد المظللات."
+
+msgid "Move the following lines too"
+msgstr "نقل الأسطر التالية أيضًا"
+
+msgid "Search"
+msgstr "بحث"
+
+msgid "Match"
+msgstr "تطابق"
+
+msgid "Enter your OpenSubtitles.com API key in Options > Subtitles first."
+msgstr "أدخل مفتاح API الخاص بـ OpenSubtitles.com في الخيارات > الترجمة أولاً."
+
+msgid "Searching..."
+msgstr "جارٍ البحث..."
+
+msgid "Exact"
+msgstr "مطابق تمامًا"
+
+msgid "%n subtitle(s) found"
+msgstr "تم العثور على %n ترجمة"
+
+msgid "Downloading..."
+msgstr "جارٍ التنزيل..."
+
+msgid "the service returned no download link"
+msgstr "لم تُرجع الخدمة رابط تنزيل"
+
+msgid "The subtitle file could not be saved."
+msgstr "تعذر حفظ ملف الترجمة."

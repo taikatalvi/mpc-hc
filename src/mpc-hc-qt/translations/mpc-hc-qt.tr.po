@@ -1,0 +1,422 @@
+# Translation of the strings that only exist in the Qt version of MPC-HC.
+# The strings shared with the Windows version come from src/mpc-hc/mpcresources/PO.
+msgid ""
+msgstr ""
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No title sets were found in the VIDEO_TS folder."
+msgstr "VIDEO_TS klasöründe başlık kümesi bulunamadı."
+
+msgid "No streams were found in the BDMV folder."
+msgstr "BDMV klasöründe akış bulunamadı."
+
+msgid "The folder contains neither a VIDEO_TS nor a BDMV directory."
+msgstr "Klasör ne VIDEO_TS ne de BDMV dizini içeriyor."
+
+msgid "The file could not be opened."
+msgstr "Dosya açılamadı."
+
+msgid "File Name: %1"
+msgstr "Dosya Adı: %1"
+
+msgid "File Size: %1"
+msgstr "Dosya Boyutu: %1"
+
+msgid "Resolution: %1x%2"
+msgstr "Çözünürlük: %1x%2"
+
+msgid "Duration: %1"
+msgstr "Süre: %1"
+
+msgid "The file has no video stream to take thumbnails from."
+msgstr "Dosyada küçük resim alınacak video akışı yok."
+
+msgid "This build of FFmpeg has no \"%1\" input device."
+msgstr "Bu FFmpeg sürümünde \"%1\" giriş aygıtı yok."
+
+msgid "The file contains no playable audio or video streams."
+msgstr "Dosya oynatılabilir ses veya video akışı içermiyor."
+
+msgid "Chapter %1"
+msgstr "Bölüm %1"
+
+msgid "Video filters: %1"
+msgstr "Video filtreleri: %1"
+
+msgid "Audio filters: %1"
+msgstr "Ses filtreleri: %1"
+
+msgid "Video and audio devices cannot be opened together: the audio device is used when no video device is selected."
+msgstr "Video ve ses aygıtları birlikte açılamaz: video aygıtı seçilmediğinde ses aygıtı kullanılır."
+
+msgid "FFmpeg input device:"
+msgstr "FFmpeg giriş aygıtı:"
+
+msgid "In"
+msgstr "Giriş"
+
+msgid "Out"
+msgstr "Çıkış"
+
+msgid "Set In"
+msgstr "Girişi Ayarla"
+
+msgid "Set Out"
+msgstr "Çıkışı Ayarla"
+
+msgid "New Clip"
+msgstr "Yeni Klip"
+
+msgid "The edit list could not be saved."
+msgstr "Düzenleme listesi kaydedilemedi."
+
+msgid "Edit list saved: %1"
+msgstr "Düzenleme listesi kaydedildi: %1"
+
+msgid "Media files (%1);;Playlists (*.m3u *.m3u8 *.mpcpl);;All files (*)"
+msgstr "Medya dosyaları (%1);;Oynatma listeleri (*.m3u *.m3u8 *.mpcpl);;Tüm dosyalar (*)"
+
+msgid "Add Files"
+msgstr "Dosya Ekle"
+
+msgid "&Open File/URL..."
+msgstr "&Dosya/URL Aç..."
+
+msgid "Full Screen (secondary)"
+msgstr "Tam Ekran (ikincil)"
+
+msgid "Rotate Clockwise"
+msgstr "Saat Yönünde Döndür"
+
+msgid "Rotate Counterclockwise"
+msgstr "Saat Yönünün Tersine Döndür"
+
+msgid "Off"
+msgstr "Kapalı"
+
+msgid "Bicubic"
+msgstr "Bikübik"
+
+msgid "Toggle Pre-Resize Shaders"
+msgstr "Yeniden Boyutlandırma Öncesi Gölgelendiricileri Aç/Kapat"
+
+msgid "Toggle Post-Resize Shaders"
+msgstr "Yeniden Boyutlandırma Sonrası Gölgelendiricileri Aç/Kapat"
+
+msgid "Normalize: On"
+msgstr "Normalleştirme: Açık"
+
+msgid "Normalize: Off"
+msgstr "Normalleştirme: Kapalı"
+
+msgid "Frame Step Back"
+msgstr "Kare Geri"
+
+msgid "Previous Audio Track"
+msgstr "Önceki Ses Parçası"
+
+msgid "Previous Subtitle Track"
+msgstr "Önceki Altyazı Parçası"
+
+msgid "Subtitles On/Off"
+msgstr "Altyazı Açık/Kapalı"
+
+msgid "Go to Previous Subtitle"
+msgstr "Önceki Altyazıya Git"
+
+msgid "Go to Next Subtitle"
+msgstr "Sonraki Altyazıya Git"
+
+msgid "Added to favorites"
+msgstr "Sık kullanılanlara eklendi"
+
+msgid "Deinterlacing"
+msgstr "Çapraz tarama giderme"
+
+msgid "Color"
+msgstr "Renk"
+
+msgid "(empty)"
+msgstr "(boş)"
+
+msgid "(none)"
+msgstr "(yok)"
+
+msgid "&No subtitles"
+msgstr "&Altyazı yok"
+
+msgid "Subtitles loaded"
+msgstr "Altyazı yüklendi"
+
+msgid "Failed to load subtitles"
+msgstr "Altyazı yüklenemedi"
+
+msgid "Invalid device address"
+msgstr "Geçersiz aygıt adresi"
+
+msgid "Subtitle files (%1);;All files (*)"
+msgstr "Altyazı dosyaları (%1);;Tüm dosyalar (*)"
+
+msgid "The subtitle file could not be loaded."
+msgstr "Altyazı dosyası yüklenemedi."
+
+msgid "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+msgstr "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+
+msgid "Image saved: %1"
+msgstr "Görüntü kaydedildi: %1"
+
+msgid "Failed to save the image"
+msgstr "Görüntü kaydedilemedi"
+
+msgid "Failed to open %1: %2"
+msgstr "%1 açılamadı: %2"
+
+msgid "Failed to open the file.\n\n%1\n\n%2"
+msgstr "Dosya açılamadı.\n\n%1\n\n%2"
+
+msgid "The system action could not be started"
+msgstr "Sistem eylemi başlatılamadı"
+
+msgid "Time (hh:mm:ss.ms):"
+msgstr "Zaman (ss:dd:ss.ms):"
+
+msgid "Speed: %1x"
+msgstr "Hız: %1x"
+
+msgid "Volume: %1%"
+msgstr "Ses düzeyi: %1%"
+
+msgid "Audio delay: %1 ms"
+msgstr "Ses gecikmesi: %1 ms"
+
+msgid "Subtitle delay: %1 ms"
+msgstr "Altyazı gecikmesi: %1 ms"
+
+msgid "Audio: %1"
+msgstr "Ses: %1"
+
+msgid "Subtitles: off"
+msgstr "Altyazı: kapalı"
+
+msgid "Subtitles: %1"
+msgstr "Altyazı: %1"
+
+msgid "Subtitles: on"
+msgstr "Altyazı: açık"
+
+msgid "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema for macOS and Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>This program is free software licensed under the GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+msgstr "<h3>MPC-HC %1</h3><p>macOS ve Linux için Media Player Classic - Home Cinema.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>Bu program, GNU GPL v3 ile lisanslanmış özgür yazılımdır.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+
+msgid "About MPC-HC"
+msgstr "MPC-HC Hakkında"
+
+msgid "Only local files can be copied"
+msgstr "Yalnızca yerel dosyalar kopyalanabilir"
+
+msgid "Copy saved: %1"
+msgstr "Kopya kaydedildi: %1"
+
+msgid "Failed to save the copy"
+msgstr "Kopya kaydedilemedi"
+
+msgid "JPEG (*.jpg);;PNG (*.png)"
+msgstr "JPEG (*.jpg);;PNG (*.png)"
+
+msgid "Thumbnails saved: %1"
+msgstr "Küçük resimler kaydedildi: %1"
+
+msgid "Only text subtitles can be saved"
+msgstr "Yalnızca metin altyazıları kaydedilebilir"
+
+msgid "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+msgstr "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+
+msgid "Subtitles saved: %1"
+msgstr "Altyazı kaydedildi: %1"
+
+msgid "Failed to save the subtitles"
+msgstr "Altyazı kaydedilemedi"
+
+msgid "Post-resize shaders"
+msgstr "Yeniden boyutlandırma sonrası gölgelendiriciler"
+
+msgid "Pre-resize shaders"
+msgstr "Yeniden boyutlandırma öncesi gölgelendiriciler"
+
+msgid "On"
+msgstr "Açık"
+
+msgid "Shader preset: %1"
+msgstr "Gölgelendirici ön ayarı: %1"
+
+msgid "Volume boost: %1%"
+msgstr "Ses artırma: %1%"
+
+msgid "Album"
+msgstr "Albüm"
+
+msgid "Date"
+msgstr "Tarih"
+
+msgid "Web interface: port %1 is not available"
+msgstr "Web arayüzü: %1 numaralı bağlantı noktası kullanılamıyor"
+
+msgid "Web Interface"
+msgstr "Web Arayüzü"
+
+msgid "Keys"
+msgstr "Tuşlar"
+
+msgid "Show OSD"
+msgstr "OSD'yi Göster"
+
+msgid "The language changes after the player is restarted."
+msgstr "Dil, oynatıcı yeniden başlatıldıktan sonra değişir."
+
+msgid "Use hardware video decoding when available"
+msgstr "Mümkün olduğunda donanımla video çözmeyi kullan"
+
+msgid "e.g. eng jpn"
+msgstr "örn. eng jpn"
+
+msgid "Auto (x2)"
+msgstr "Otomatik (x2)"
+
+msgid "Preferred audio languages:"
+msgstr "Tercih edilen ses dilleri:"
+
+msgid "Small jump:"
+msgstr "Küçük atlama:"
+
+msgid "Medium jump:"
+msgstr "Orta atlama:"
+
+msgid "Large jump:"
+msgstr "Büyük atlama:"
+
+msgid "Use the speaker layout of the output device (5.1 / 7.1)"
+msgstr "Çıkış aygıtının hoparlör düzenini kullan (5.1 / 7.1)"
+
+msgid "Without this option the sound is downmixed to stereo."
+msgstr "Bu seçenek olmadan ses stereoya düşürülür."
+
+msgid "The mapping replaces the standard downmix while the sound is played in stereo."
+msgstr "Eşleme, ses stereo çalınırken standart düşürmenin yerini alır."
+
+msgid "Deinterlacing:"
+msgstr "Çapraz tarama giderme:"
+
+msgid "FFmpeg video filter chain (libavfilter syntax), applied to the decoded frames. Empty: none."
+msgstr "Çözülmüş karelere uygulanan FFmpeg video filtre zinciri (libavfilter söz dizimi). Boş: yok."
+
+msgid "FFmpeg audio filter chain (libavfilter syntax), applied before normalization and boost. Empty: none."
+msgstr "Normalleştirme ve artırmadan önce uygulanan FFmpeg ses filtre zinciri (libavfilter söz dizimi). Boş: yok."
+
+msgid "The filter chain is valid."
+msgstr "Filtre zinciri geçerli."
+
+msgid "Error: %1"
+msgstr "Hata: %1"
+
+msgid "The player can then be controlled from a browser at http://localhost:PORT/. Anyone who can reach the port can control playback, so only allow other computers on a network you trust."
+msgstr "Oynatıcı bundan sonra bir tarayıcıdan http://localhost:PORT/. adresiyle denetlenebilir. Bağlantı noktasına erişebilen herkes oynatmayı denetleyebilir, bu yüzden yalnızca güvendiğiniz bir ağdaki diğer bilgisayarlara izin verin."
+
+msgid "Auto-load subtitle files next to the video"
+msgstr "Videonun yanındaki altyazı dosyalarını otomatik yükle"
+
+msgid "e.g. eng rus"
+msgstr "örn. eng rus"
+
+msgid "Preferred subtitle languages:"
+msgstr "Tercih edilen altyazı dilleri:"
+
+msgid "Encoding of non-Unicode files:"
+msgstr "Unicode olmayan dosyaların kodlaması:"
+
+msgid "Text size:"
+msgstr "Metin boyutu:"
+
+msgid "Vertical position:"
+msgstr "Dikey konum:"
+
+msgid "OpenSubtitles.com API key:"
+msgstr "OpenSubtitles.com API anahtarı:"
+
+msgid "Use this style for plain text subtitles (applies to newly opened files):"
+msgstr "Düz metin altyazılar için bu stili kullan (yeni açılan dosyalara uygulanır):"
+
+msgid "Bold"
+msgstr "Kalın"
+
+msgid "Text color:"
+msgstr "Metin rengi:"
+
+msgid "Outline color:"
+msgstr "Dış çizgi rengi:"
+
+msgid "Outline width (x0.1):"
+msgstr "Dış çizgi kalınlığı (x0.1):"
+
+msgid "Shadow depth (x0.1):"
+msgstr "Gölge derinliği (x0.1):"
+
+msgid "Reset All to Defaults"
+msgstr "Tümünü Varsayılanlara Sıfırla"
+
+msgid "&Add Files..."
+msgstr "&Dosya Ekle..."
+
+msgid "&Open Playlist..."
+msgstr "&Oynatma Listesi Aç..."
+
+msgid "Open Playlist"
+msgstr "Oynatma Listesi Aç"
+
+msgid "Playlists (*.m3u *.m3u8 *.mpcpl)"
+msgstr "Oynatma listeleri (*.m3u *.m3u8 *.mpcpl)"
+
+msgid "Save Playlist"
+msgstr "Oynatma Listesini Kaydet"
+
+msgid "M3U playlist (*.m3u8 *.m3u)"
+msgstr "M3U oynatma listesi (*.m3u8 *.m3u)"
+
+msgid "Open Shader Folder"
+msgstr "Gölgelendirici Klasörünü Aç"
+
+msgid "Double-click a shader to add it to the pre-resize list. Own shaders are GLSL files (*.glsl) in the shader folder."
+msgstr "Bir gölgelendiriciyi yeniden boyutlandırma öncesi listesine eklemek için çift tıklayın. Kendi gölgelendiricileriniz, gölgelendirici klasöründeki GLSL dosyalarıdır (*.glsl)."
+
+msgid "Move the following lines too"
+msgstr "Sonraki satırları da taşı"
+
+msgid "Search"
+msgstr "Ara"
+
+msgid "Match"
+msgstr "Eşleşme"
+
+msgid "Enter your OpenSubtitles.com API key in Options > Subtitles first."
+msgstr "Önce Seçenekler > Altyazı bölümüne OpenSubtitles.com API anahtarınızı girin."
+
+msgid "Searching..."
+msgstr "Aranıyor..."
+
+msgid "Exact"
+msgstr "Tam"
+
+msgid "%n subtitle(s) found"
+msgstr "%n altyazı bulundu"
+
+msgid "Downloading..."
+msgstr "İndiriliyor..."
+
+msgid "the service returned no download link"
+msgstr "hizmet bir indirme bağlantısı döndürmedi"
+
+msgid "The subtitle file could not be saved."
+msgstr "Altyazı dosyası kaydedilemedi."

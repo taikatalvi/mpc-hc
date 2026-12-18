@@ -82,6 +82,8 @@ public:
     };
     void setShaders(const QList<ShaderSource>& preResize, const QList<ShaderSource>& postResize);
     void setShadersEnabled(bool preResize, bool postResize);
+    // Complete fragment shader for the code of a user shader.
+    static QByteArray shaderSource(const QString& code, bool gles);
     // Compiler output of the shaders that failed to build (empty if none).
     QString shaderLog() const { return m_shaderLog; }
 

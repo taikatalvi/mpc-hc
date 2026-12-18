@@ -1,0 +1,422 @@
+# sl translation of the strings that only exist in the Qt version of MPC-HC.
+# The strings shared with the Windows version come from src/mpc-hc/mpcresources/PO.
+msgid ""
+msgstr ""
+"Language: sl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No title sets were found in the VIDEO_TS folder."
+msgstr "V mapi VIDEO_TS ni bilo najdenih naborov naslovov."
+
+msgid "No streams were found in the BDMV folder."
+msgstr "V mapi BDMV ni bilo najdenih tokov."
+
+msgid "The folder contains neither a VIDEO_TS nor a BDMV directory."
+msgstr "Mapa ne vsebuje imenika VIDEO_TS ali BDMV."
+
+msgid "The file could not be opened."
+msgstr "Datoteke ni bilo mogoče odpreti."
+
+msgid "File Name: %1"
+msgstr "Ime datoteke: %1"
+
+msgid "File Size: %1"
+msgstr "Velikost datoteke: %1"
+
+msgid "Resolution: %1x%2"
+msgstr "Ločljivost: %1x%2"
+
+msgid "Duration: %1"
+msgstr "Trajanje: %1"
+
+msgid "The file has no video stream to take thumbnails from."
+msgstr "Datoteka nima video toka, iz katerega bi lahko ustvarili sličice."
+
+msgid "This build of FFmpeg has no \"%1\" input device."
+msgstr "Ta različica FFmpeg nima vhodne naprave \"%1\"."
+
+msgid "The file contains no playable audio or video streams."
+msgstr "Datoteka ne vsebuje nobenega predvajljivega zvočnega ali video toka."
+
+msgid "Chapter %1"
+msgstr "Poglavje %1"
+
+msgid "Video filters: %1"
+msgstr "Video filtri: %1"
+
+msgid "Audio filters: %1"
+msgstr "Zvočni filtri: %1"
+
+msgid "Video and audio devices cannot be opened together: the audio device is used when no video device is selected."
+msgstr "Video in zvočne naprave ni mogoče odpreti skupaj: če video naprava ni izbrana, se uporabi zvočna naprava."
+
+msgid "FFmpeg input device:"
+msgstr "Vhodna naprava FFmpeg:"
+
+msgid "In"
+msgstr "Začetek"
+
+msgid "Out"
+msgstr "Konec"
+
+msgid "Set In"
+msgstr "Nastavi začetek"
+
+msgid "Set Out"
+msgstr "Nastavi konec"
+
+msgid "New Clip"
+msgstr "Nov izrez"
+
+msgid "The edit list could not be saved."
+msgstr "Seznama urejanja ni bilo mogoče shraniti."
+
+msgid "Edit list saved: %1"
+msgstr "Seznam urejanja shranjen: %1"
+
+msgid "Media files (%1);;Playlists (*.m3u *.m3u8 *.mpcpl);;All files (*)"
+msgstr "Predstavnostne datoteke (%1);;Seznami predvajanja (*.m3u *.m3u8 *.mpcpl);;Vse datoteke (*)"
+
+msgid "Add Files"
+msgstr "Dodaj datoteke"
+
+msgid "&Open File/URL..."
+msgstr "&Odpri datoteko/URL..."
+
+msgid "Full Screen (secondary)"
+msgstr "Celozaslonski način (sekundarni)"
+
+msgid "Rotate Clockwise"
+msgstr "Zavrti v smeri urnega kazalca"
+
+msgid "Rotate Counterclockwise"
+msgstr "Zavrti v nasprotni smeri urnega kazalca"
+
+msgid "Off"
+msgstr "Izklopljeno"
+
+msgid "Bicubic"
+msgstr "Bikubično"
+
+msgid "Toggle Pre-Resize Shaders"
+msgstr "Preklopi senčilnike pred spremembo velikosti"
+
+msgid "Toggle Post-Resize Shaders"
+msgstr "Preklopi senčilnike po spremembi velikosti"
+
+msgid "Normalize: On"
+msgstr "Normalizacija: vklopljena"
+
+msgid "Normalize: Off"
+msgstr "Normalizacija: izklopljena"
+
+msgid "Frame Step Back"
+msgstr "Korak sličice nazaj"
+
+msgid "Previous Audio Track"
+msgstr "Prejšnja zvočna sled"
+
+msgid "Previous Subtitle Track"
+msgstr "Prejšnja sled podnapisov"
+
+msgid "Subtitles On/Off"
+msgstr "Podnapisi vkl./izkl."
+
+msgid "Go to Previous Subtitle"
+msgstr "Pojdi na prejšnji podnapis"
+
+msgid "Go to Next Subtitle"
+msgstr "Pojdi na naslednji podnapis"
+
+msgid "Added to favorites"
+msgstr "Dodano med priljubljene"
+
+msgid "Deinterlacing"
+msgstr "Odpravljanje prepletanja"
+
+msgid "Color"
+msgstr "Barva"
+
+msgid "(empty)"
+msgstr "(prazno)"
+
+msgid "(none)"
+msgstr "(brez)"
+
+msgid "&No subtitles"
+msgstr "&Brez podnapisov"
+
+msgid "Subtitles loaded"
+msgstr "Podnapisi naloženi"
+
+msgid "Failed to load subtitles"
+msgstr "Podnapisov ni bilo mogoče naložiti"
+
+msgid "Invalid device address"
+msgstr "Neveljaven naslov naprave"
+
+msgid "Subtitle files (%1);;All files (*)"
+msgstr "Datoteke podnapisov (%1);;Vse datoteke (*)"
+
+msgid "The subtitle file could not be loaded."
+msgstr "Datoteke podnapisov ni bilo mogoče naložiti."
+
+msgid "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+msgstr "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+
+msgid "Image saved: %1"
+msgstr "Slika shranjena: %1"
+
+msgid "Failed to save the image"
+msgstr "Slike ni bilo mogoče shraniti"
+
+msgid "Failed to open %1: %2"
+msgstr "Odpiranje %1 ni uspelo: %2"
+
+msgid "Failed to open the file.\n\n%1\n\n%2"
+msgstr "Datoteke ni bilo mogoče odpreti.\n\n%1\n\n%2"
+
+msgid "The system action could not be started"
+msgstr "Sistemskega dejanja ni bilo mogoče zagnati"
+
+msgid "Time (hh:mm:ss.ms):"
+msgstr "Čas (hh:mm:ss.ms):"
+
+msgid "Speed: %1x"
+msgstr "Hitrost: %1x"
+
+msgid "Volume: %1%"
+msgstr "Glasnost: %1%"
+
+msgid "Audio delay: %1 ms"
+msgstr "Zakasnitev zvoka: %1 ms"
+
+msgid "Subtitle delay: %1 ms"
+msgstr "Zakasnitev podnapisov: %1 ms"
+
+msgid "Audio: %1"
+msgstr "Zvok: %1"
+
+msgid "Subtitles: off"
+msgstr "Podnapisi: izklopljeni"
+
+msgid "Subtitles: %1"
+msgstr "Podnapisi: %1"
+
+msgid "Subtitles: on"
+msgstr "Podnapisi: vklopljeni"
+
+msgid "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema for macOS and Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>This program is free software licensed under the GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+msgstr "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema za macOS in Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>Ta program je prosta programska oprema, licencirana pod GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+
+msgid "About MPC-HC"
+msgstr "O programu MPC-HC"
+
+msgid "Only local files can be copied"
+msgstr "Kopirati je mogoče samo lokalne datoteke"
+
+msgid "Copy saved: %1"
+msgstr "Kopija shranjena: %1"
+
+msgid "Failed to save the copy"
+msgstr "Kopije ni bilo mogoče shraniti"
+
+msgid "JPEG (*.jpg);;PNG (*.png)"
+msgstr "JPEG (*.jpg);;PNG (*.png)"
+
+msgid "Thumbnails saved: %1"
+msgstr "Sličice shranjene: %1"
+
+msgid "Only text subtitles can be saved"
+msgstr "Shranite lahko samo besedilne podnapise"
+
+msgid "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+msgstr "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+
+msgid "Subtitles saved: %1"
+msgstr "Podnapisi shranjeni: %1"
+
+msgid "Failed to save the subtitles"
+msgstr "Podnapisov ni bilo mogoče shraniti"
+
+msgid "Post-resize shaders"
+msgstr "Senčilniki po spremembi velikosti"
+
+msgid "Pre-resize shaders"
+msgstr "Senčilniki pred spremembo velikosti"
+
+msgid "On"
+msgstr "Vklopljeno"
+
+msgid "Shader preset: %1"
+msgstr "Prednastavitev senčilnikov: %1"
+
+msgid "Volume boost: %1%"
+msgstr "Ojačitev glasnosti: %1%"
+
+msgid "Album"
+msgstr "Album"
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Web interface: port %1 is not available"
+msgstr "Spletni vmesnik: vrata %1 niso na voljo"
+
+msgid "Web Interface"
+msgstr "Spletni vmesnik"
+
+msgid "Keys"
+msgstr "Tipke"
+
+msgid "Show OSD"
+msgstr "Pokaži OSD"
+
+msgid "The language changes after the player is restarted."
+msgstr "Jezik se spremeni po ponovnem zagonu predvajalnika."
+
+msgid "Use hardware video decoding when available"
+msgstr "Uporabi strojno dekodiranje videa, kadar je na voljo"
+
+msgid "e.g. eng jpn"
+msgstr "npr. eng jpn"
+
+msgid "Auto (x2)"
+msgstr "Auto (x2)"
+
+msgid "Preferred audio languages:"
+msgstr "Prednostni jeziki zvoka:"
+
+msgid "Small jump:"
+msgstr "Majhen skok:"
+
+msgid "Medium jump:"
+msgstr "Srednji skok:"
+
+msgid "Large jump:"
+msgstr "Velik skok:"
+
+msgid "Use the speaker layout of the output device (5.1 / 7.1)"
+msgstr "Uporabi razporeditev zvočnikov izhodne naprave (5.1 / 7.1)"
+
+msgid "Without this option the sound is downmixed to stereo."
+msgstr "Brez te možnosti se zvok pretvori v stereo."
+
+msgid "The mapping replaces the standard downmix while the sound is played in stereo."
+msgstr "Preslikava nadomesti standardno pretvorbo, ko se zvok predvaja v stereu."
+
+msgid "Deinterlacing:"
+msgstr "Odpravljanje prepletanja:"
+
+msgid "FFmpeg video filter chain (libavfilter syntax), applied to the decoded frames. Empty: none."
+msgstr "Veriga video filtrov FFmpeg (skladnja libavfilter), uporabljena za dekodirane sličice. Prazno: brez."
+
+msgid "FFmpeg audio filter chain (libavfilter syntax), applied before normalization and boost. Empty: none."
+msgstr "Veriga zvočnih filtrov FFmpeg (skladnja libavfilter), uporabljena pred normalizacijo in ojačitvijo. Prazno: brez."
+
+msgid "The filter chain is valid."
+msgstr "Veriga filtrov je veljavna."
+
+msgid "Error: %1"
+msgstr "Napaka: %1"
+
+msgid "The player can then be controlled from a browser at http://localhost:PORT/. Anyone who can reach the port can control playback, so only allow other computers on a network you trust."
+msgstr "Predvajalnik lahko nato upravljate iz brskalnika na naslovu http://localhost:PORT/. Vsak, ki doseže vrata, lahko upravlja predvajanje, zato drugim računalnikom dovolite dostop le v omrežju, ki mu zaupate."
+
+msgid "Auto-load subtitle files next to the video"
+msgstr "Samodejno naloži datoteke podnapisov ob videu"
+
+msgid "e.g. eng rus"
+msgstr "npr. eng rus"
+
+msgid "Preferred subtitle languages:"
+msgstr "Prednostni jeziki podnapisov:"
+
+msgid "Encoding of non-Unicode files:"
+msgstr "Kodiranje datotek, ki niso v Unicode:"
+
+msgid "Text size:"
+msgstr "Velikost besedila:"
+
+msgid "Vertical position:"
+msgstr "Navpični položaj:"
+
+msgid "OpenSubtitles.com API key:"
+msgstr "Ključ API OpenSubtitles.com:"
+
+msgid "Use this style for plain text subtitles (applies to newly opened files):"
+msgstr "Uporabi ta slog za podnapise v navadnem besedilu (velja za na novo odprte datoteke):"
+
+msgid "Bold"
+msgstr "Krepko"
+
+msgid "Text color:"
+msgstr "Barva besedila:"
+
+msgid "Outline color:"
+msgstr "Barva obrobe:"
+
+msgid "Outline width (x0.1):"
+msgstr "Širina obrobe (x0.1):"
+
+msgid "Shadow depth (x0.1):"
+msgstr "Globina sence (x0.1):"
+
+msgid "Reset All to Defaults"
+msgstr "Ponastavi vse na privzeto"
+
+msgid "&Add Files..."
+msgstr "&Dodaj datoteke..."
+
+msgid "&Open Playlist..."
+msgstr "&Odpri seznam predvajanja..."
+
+msgid "Open Playlist"
+msgstr "Odpri seznam predvajanja"
+
+msgid "Playlists (*.m3u *.m3u8 *.mpcpl)"
+msgstr "Seznami predvajanja (*.m3u *.m3u8 *.mpcpl)"
+
+msgid "Save Playlist"
+msgstr "Shrani seznam predvajanja"
+
+msgid "M3U playlist (*.m3u8 *.m3u)"
+msgstr "Seznam predvajanja M3U (*.m3u8 *.m3u)"
+
+msgid "Open Shader Folder"
+msgstr "Odpri mapo senčilnikov"
+
+msgid "Double-click a shader to add it to the pre-resize list. Own shaders are GLSL files (*.glsl) in the shader folder."
+msgstr "Z dvoklikom na senčilnik ga dodate na seznam pred spremembo velikosti. Lastni senčilniki so datoteke GLSL (*.glsl) v mapi senčilnikov."
+
+msgid "Move the following lines too"
+msgstr "Premakni tudi naslednje vrstice"
+
+msgid "Search"
+msgstr "Išči"
+
+msgid "Match"
+msgstr "Ujemanje"
+
+msgid "Enter your OpenSubtitles.com API key in Options > Subtitles first."
+msgstr "Najprej vnesite ključ API OpenSubtitles.com v Možnosti > Podnapisi."
+
+msgid "Searching..."
+msgstr "Iskanje..."
+
+msgid "Exact"
+msgstr "Natančno"
+
+msgid "%n subtitle(s) found"
+msgstr "Najdenih podnapisov: %n"
+
+msgid "Downloading..."
+msgstr "Prenašanje..."
+
+msgid "the service returned no download link"
+msgstr "storitev ni vrnila povezave za prenos"
+
+msgid "The subtitle file could not be saved."
+msgstr "Datoteke podnapisov ni bilo mogoče shraniti."

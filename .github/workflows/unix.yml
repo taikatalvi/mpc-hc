@@ -1,0 +1,73 @@
+# Builds and tests the macOS / Linux player (src/mpc-hc-qt) and keeps the
+# packages of every run as artifacts. The Windows player is not built here.
+name: macOS and Linux
+
+on:
+  push:
+    paths:
+      - "src/mpc-hc-qt/**"
+      - "src/mpc-hc/mpcresources/PO/**"
+      - "src/mpc-hc/res/**"
+      - "include/version.h"
+      - "CMakeLists.txt"
+      - ".github/workflows/unix.yml"
+  pull_request:
+    paths:
+      - "src/mpc-hc-qt/**"
+      - "src/mpc-hc/mpcresources/PO/**"
+      - "src/mpc-hc/res/**"
+      - "include/version.h"
+      - "CMakeLists.txt"
+      - ".github/workflows/unix.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  linux:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential cmake ninja-build pkg-config \
+            qt6-base-dev qt6-multimedia-dev libqt6svg6-dev libqt6opengl6-dev \
+            libavformat-dev libavcodec-dev libavutil-dev libavfilter-dev libavdevice-dev \
+            libswscale-dev libass-dev libgl1-mesa-dev libgl1-mesa-dri xvfb
+      - name: Check translations
+        run: python3 src/mpc-hc-qt/tools/check_translations.py
+      - name: Build
+        run: |
+          cmake -S . -B out -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr
+          cmake --build out
+      - name: Test
+        run: xvfb-run -a ctest --test-dir out --output-on-failure
+      - name: Package
+        run: cd out && cpack -G DEB
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mpc-hc-linux-deb
+          path: out/*.deb
+          if-no-files-found: error
+
+  macos:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install dependencies
+        run: brew install qt ffmpeg libass ninja pkgconf
+      - name: Build
+        run: |
+          cmake -S . -B out -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH="$(brew --prefix qt)"
+          cmake --build out
+      - name: Test
+        run: ctest --test-dir out --output-on-failure
+      - name: Package
+        run: src/mpc-hc-qt/packaging/make-macos-app.sh out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mpc-hc-macos-dmg
+          path: out/dist/*.dmg
+          if-no-files-found: error

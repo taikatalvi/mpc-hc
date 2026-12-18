@@ -1,0 +1,422 @@
+# da translation of the strings that only exist in the Qt version of MPC-HC.
+# The strings shared with the Windows version come from src/mpc-hc/mpcresources/PO.
+msgid ""
+msgstr ""
+"Language: da\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No title sets were found in the VIDEO_TS folder."
+msgstr "Der blev ikke fundet nogen titelsæt i mappen VIDEO_TS."
+
+msgid "No streams were found in the BDMV folder."
+msgstr "Der blev ikke fundet nogen streams i mappen BDMV."
+
+msgid "The folder contains neither a VIDEO_TS nor a BDMV directory."
+msgstr "Mappen indeholder hverken en VIDEO_TS- eller en BDMV-mappe."
+
+msgid "The file could not be opened."
+msgstr "Filen kunne ikke åbnes."
+
+msgid "File Name: %1"
+msgstr "Filnavn: %1"
+
+msgid "File Size: %1"
+msgstr "Filstørrelse: %1"
+
+msgid "Resolution: %1x%2"
+msgstr "Opløsning: %1x%2"
+
+msgid "Duration: %1"
+msgstr "Varighed: %1"
+
+msgid "The file has no video stream to take thumbnails from."
+msgstr "Filen har ingen videostream at tage miniaturebilleder fra."
+
+msgid "This build of FFmpeg has no \"%1\" input device."
+msgstr "Denne version af FFmpeg har ingen \"%1\"-inputenhed."
+
+msgid "The file contains no playable audio or video streams."
+msgstr "Filen indeholder ingen afspilbare lyd- eller videostreams."
+
+msgid "Chapter %1"
+msgstr "Kapitel %1"
+
+msgid "Video filters: %1"
+msgstr "Videofiltre: %1"
+
+msgid "Audio filters: %1"
+msgstr "Lydfiltre: %1"
+
+msgid "Video and audio devices cannot be opened together: the audio device is used when no video device is selected."
+msgstr "Video- og lydenheder kan ikke åbnes sammen: lydenheden bruges, når der ikke er valgt nogen videoenhed."
+
+msgid "FFmpeg input device:"
+msgstr "FFmpeg-inputenhed:"
+
+msgid "In"
+msgstr "Ind"
+
+msgid "Out"
+msgstr "Ud"
+
+msgid "Set In"
+msgstr "Angiv Ind"
+
+msgid "Set Out"
+msgstr "Angiv Ud"
+
+msgid "New Clip"
+msgstr "Nyt klip"
+
+msgid "The edit list could not be saved."
+msgstr "Redigeringslisten kunne ikke gemmes."
+
+msgid "Edit list saved: %1"
+msgstr "Redigeringsliste gemt: %1"
+
+msgid "Media files (%1);;Playlists (*.m3u *.m3u8 *.mpcpl);;All files (*)"
+msgstr "Mediefiler (%1);;Spillelister (*.m3u *.m3u8 *.mpcpl);;Alle filer (*)"
+
+msgid "Add Files"
+msgstr "Tilføj filer"
+
+msgid "&Open File/URL..."
+msgstr "&Åbn fil/URL..."
+
+msgid "Full Screen (secondary)"
+msgstr "Fuld skærm (sekundær)"
+
+msgid "Rotate Clockwise"
+msgstr "Roter med uret"
+
+msgid "Rotate Counterclockwise"
+msgstr "Roter mod uret"
+
+msgid "Off"
+msgstr "Fra"
+
+msgid "Bicubic"
+msgstr "Bikubisk"
+
+msgid "Toggle Pre-Resize Shaders"
+msgstr "Slå shadere før størrelsesændring til/fra"
+
+msgid "Toggle Post-Resize Shaders"
+msgstr "Slå shadere efter størrelsesændring til/fra"
+
+msgid "Normalize: On"
+msgstr "Normaliser: Til"
+
+msgid "Normalize: Off"
+msgstr "Normaliser: Fra"
+
+msgid "Frame Step Back"
+msgstr "Billede tilbage"
+
+msgid "Previous Audio Track"
+msgstr "Forrige lydspor"
+
+msgid "Previous Subtitle Track"
+msgstr "Forrige undertekstspor"
+
+msgid "Subtitles On/Off"
+msgstr "Undertekster til/fra"
+
+msgid "Go to Previous Subtitle"
+msgstr "Gå til forrige undertekst"
+
+msgid "Go to Next Subtitle"
+msgstr "Gå til næste undertekst"
+
+msgid "Added to favorites"
+msgstr "Føjet til favoritter"
+
+msgid "Deinterlacing"
+msgstr "Deinterlacing"
+
+msgid "Color"
+msgstr "Farve"
+
+msgid "(empty)"
+msgstr "(tom)"
+
+msgid "(none)"
+msgstr "(ingen)"
+
+msgid "&No subtitles"
+msgstr "&Ingen undertekster"
+
+msgid "Subtitles loaded"
+msgstr "Undertekster indlæst"
+
+msgid "Failed to load subtitles"
+msgstr "Undertekster kunne ikke indlæses"
+
+msgid "Invalid device address"
+msgstr "Ugyldig enhedsadresse"
+
+msgid "Subtitle files (%1);;All files (*)"
+msgstr "Undertekstfiler (%1);;Alle filer (*)"
+
+msgid "The subtitle file could not be loaded."
+msgstr "Undertekstfilen kunne ikke indlæses."
+
+msgid "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+msgstr "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+
+msgid "Image saved: %1"
+msgstr "Billede gemt: %1"
+
+msgid "Failed to save the image"
+msgstr "Billedet kunne ikke gemmes"
+
+msgid "Failed to open %1: %2"
+msgstr "%1 kunne ikke åbnes: %2"
+
+msgid "Failed to open the file.\n\n%1\n\n%2"
+msgstr "Filen kunne ikke åbnes.\n\n%1\n\n%2"
+
+msgid "The system action could not be started"
+msgstr "Systemhandlingen kunne ikke startes"
+
+msgid "Time (hh:mm:ss.ms):"
+msgstr "Tid (hh:mm:ss.ms):"
+
+msgid "Speed: %1x"
+msgstr "Hastighed: %1x"
+
+msgid "Volume: %1%"
+msgstr "Lydstyrke: %1%"
+
+msgid "Audio delay: %1 ms"
+msgstr "Lydforsinkelse: %1 ms"
+
+msgid "Subtitle delay: %1 ms"
+msgstr "Undertekstforsinkelse: %1 ms"
+
+msgid "Audio: %1"
+msgstr "Lyd: %1"
+
+msgid "Subtitles: off"
+msgstr "Undertekster: fra"
+
+msgid "Subtitles: %1"
+msgstr "Undertekster: %1"
+
+msgid "Subtitles: on"
+msgstr "Undertekster: til"
+
+msgid "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema for macOS and Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>This program is free software licensed under the GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+msgstr "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema til macOS og Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>Dette program er fri software under GNU GPL v3-licensen.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+
+msgid "About MPC-HC"
+msgstr "Om MPC-HC"
+
+msgid "Only local files can be copied"
+msgstr "Kun lokale filer kan kopieres"
+
+msgid "Copy saved: %1"
+msgstr "Kopi gemt: %1"
+
+msgid "Failed to save the copy"
+msgstr "Kopien kunne ikke gemmes"
+
+msgid "JPEG (*.jpg);;PNG (*.png)"
+msgstr "JPEG (*.jpg);;PNG (*.png)"
+
+msgid "Thumbnails saved: %1"
+msgstr "Miniaturebilleder gemt: %1"
+
+msgid "Only text subtitles can be saved"
+msgstr "Kun tekstundertekster kan gemmes"
+
+msgid "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+msgstr "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+
+msgid "Subtitles saved: %1"
+msgstr "Undertekster gemt: %1"
+
+msgid "Failed to save the subtitles"
+msgstr "Underteksterne kunne ikke gemmes"
+
+msgid "Post-resize shaders"
+msgstr "Shadere efter størrelsesændring"
+
+msgid "Pre-resize shaders"
+msgstr "Shadere før størrelsesændring"
+
+msgid "On"
+msgstr "Til"
+
+msgid "Shader preset: %1"
+msgstr "Shaderforvalg: %1"
+
+msgid "Volume boost: %1%"
+msgstr "Lydforstærkning: %1%"
+
+msgid "Album"
+msgstr "Album"
+
+msgid "Date"
+msgstr "Dato"
+
+msgid "Web interface: port %1 is not available"
+msgstr "Webgrænseflade: port %1 er ikke tilgængelig"
+
+msgid "Web Interface"
+msgstr "Webgrænseflade"
+
+msgid "Keys"
+msgstr "Taster"
+
+msgid "Show OSD"
+msgstr "Vis OSD"
+
+msgid "The language changes after the player is restarted."
+msgstr "Sproget ændres, når afspilleren er genstartet."
+
+msgid "Use hardware video decoding when available"
+msgstr "Brug hardwareaccelereret videoafkodning, når det er muligt"
+
+msgid "e.g. eng jpn"
+msgstr "f.eks. eng jpn"
+
+msgid "Auto (x2)"
+msgstr "Auto (x2)"
+
+msgid "Preferred audio languages:"
+msgstr "Foretrukne lydsprog:"
+
+msgid "Small jump:"
+msgstr "Lille spring:"
+
+msgid "Medium jump:"
+msgstr "Mellemstort spring:"
+
+msgid "Large jump:"
+msgstr "Stort spring:"
+
+msgid "Use the speaker layout of the output device (5.1 / 7.1)"
+msgstr "Brug outputenhedens højttalerlayout (5.1 / 7.1)"
+
+msgid "Without this option the sound is downmixed to stereo."
+msgstr "Uden denne indstilling nedmixes lyden til stereo."
+
+msgid "The mapping replaces the standard downmix while the sound is played in stereo."
+msgstr "Tilknytningen erstatter standardnedmixningen, mens lyden afspilles i stereo."
+
+msgid "Deinterlacing:"
+msgstr "Deinterlacing:"
+
+msgid "FFmpeg video filter chain (libavfilter syntax), applied to the decoded frames. Empty: none."
+msgstr "FFmpeg-videofilterkæde (libavfilter-syntaks), der anvendes på de afkodede billeder. Tom: ingen."
+
+msgid "FFmpeg audio filter chain (libavfilter syntax), applied before normalization and boost. Empty: none."
+msgstr "FFmpeg-lydfilterkæde (libavfilter-syntaks), der anvendes før normalisering og forstærkning. Tom: ingen."
+
+msgid "The filter chain is valid."
+msgstr "Filterkæden er gyldig."
+
+msgid "Error: %1"
+msgstr "Fejl: %1"
+
+msgid "The player can then be controlled from a browser at http://localhost:PORT/. Anyone who can reach the port can control playback, so only allow other computers on a network you trust."
+msgstr "Afspilleren kan derefter styres fra en browser på http://localhost:PORT/. Alle, der kan nå porten, kan styre afspilningen, så tillad kun andre computere på et netværk, du har tillid til."
+
+msgid "Auto-load subtitle files next to the video"
+msgstr "Indlæs automatisk undertekstfiler ved siden af videoen"
+
+msgid "e.g. eng rus"
+msgstr "f.eks. eng rus"
+
+msgid "Preferred subtitle languages:"
+msgstr "Foretrukne undertekstsprog:"
+
+msgid "Encoding of non-Unicode files:"
+msgstr "Kodning af ikke-Unicode-filer:"
+
+msgid "Text size:"
+msgstr "Tekststørrelse:"
+
+msgid "Vertical position:"
+msgstr "Lodret placering:"
+
+msgid "OpenSubtitles.com API key:"
+msgstr "API-nøgle til OpenSubtitles.com:"
+
+msgid "Use this style for plain text subtitles (applies to newly opened files):"
+msgstr "Brug denne typografi til undertekster med almindelig tekst (gælder for nyligt åbnede filer):"
+
+msgid "Bold"
+msgstr "Fed"
+
+msgid "Text color:"
+msgstr "Tekstfarve:"
+
+msgid "Outline color:"
+msgstr "Konturfarve:"
+
+msgid "Outline width (x0.1):"
+msgstr "Konturbredde (x0.1):"
+
+msgid "Shadow depth (x0.1):"
+msgstr "Skyggedybde (x0.1):"
+
+msgid "Reset All to Defaults"
+msgstr "Nulstil alt til standard"
+
+msgid "&Add Files..."
+msgstr "&Tilføj filer..."
+
+msgid "&Open Playlist..."
+msgstr "&Åbn spilleliste..."
+
+msgid "Open Playlist"
+msgstr "Åbn spilleliste"
+
+msgid "Playlists (*.m3u *.m3u8 *.mpcpl)"
+msgstr "Spillelister (*.m3u *.m3u8 *.mpcpl)"
+
+msgid "Save Playlist"
+msgstr "Gem spilleliste"
+
+msgid "M3U playlist (*.m3u8 *.m3u)"
+msgstr "M3U-spilleliste (*.m3u8 *.m3u)"
+
+msgid "Open Shader Folder"
+msgstr "Åbn shadermappen"
+
+msgid "Double-click a shader to add it to the pre-resize list. Own shaders are GLSL files (*.glsl) in the shader folder."
+msgstr "Dobbeltklik på en shader for at føje den til listen før størrelsesændring. Egne shadere er GLSL-filer (*.glsl) i shadermappen."
+
+msgid "Move the following lines too"
+msgstr "Flyt også de følgende linjer"
+
+msgid "Search"
+msgstr "Søg"
+
+msgid "Match"
+msgstr "Match"
+
+msgid "Enter your OpenSubtitles.com API key in Options > Subtitles first."
+msgstr "Angiv først din API-nøgle til OpenSubtitles.com under Indstillinger > Undertekster."
+
+msgid "Searching..."
+msgstr "Søger..."
+
+msgid "Exact"
+msgstr "Nøjagtigt"
+
+msgid "%n subtitle(s) found"
+msgstr "%n undertekst(er) fundet"
+
+msgid "Downloading..."
+msgstr "Henter..."
+
+msgid "the service returned no download link"
+msgstr "tjenesten returnerede intet downloadlink"
+
+msgid "The subtitle file could not be saved."
+msgstr "Undertekstfilen kunne ikke gemmes."

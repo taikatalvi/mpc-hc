@@ -1,0 +1,422 @@
+# Translation of the strings that only exist in the Qt version of MPC-HC.
+# The strings shared with the Windows version come from src/mpc-hc/mpcresources/PO.
+msgid ""
+msgstr ""
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "No title sets were found in the VIDEO_TS folder."
+msgstr "Er zijn geen titelsets gevonden in de map VIDEO_TS."
+
+msgid "No streams were found in the BDMV folder."
+msgstr "Er zijn geen streams gevonden in de map BDMV."
+
+msgid "The folder contains neither a VIDEO_TS nor a BDMV directory."
+msgstr "De map bevat noch een VIDEO_TS-map noch een BDMV-map."
+
+msgid "The file could not be opened."
+msgstr "Het bestand kon niet worden geopend."
+
+msgid "File Name: %1"
+msgstr "Bestandsnaam: %1"
+
+msgid "File Size: %1"
+msgstr "Bestandsgrootte: %1"
+
+msgid "Resolution: %1x%2"
+msgstr "Resolutie: %1x%2"
+
+msgid "Duration: %1"
+msgstr "Duur: %1"
+
+msgid "The file has no video stream to take thumbnails from."
+msgstr "Het bestand heeft geen videostream waarvan miniaturen kunnen worden gemaakt."
+
+msgid "This build of FFmpeg has no \"%1\" input device."
+msgstr "Deze build van FFmpeg heeft geen invoerapparaat \"%1\"."
+
+msgid "The file contains no playable audio or video streams."
+msgstr "Het bestand bevat geen afspeelbare audio- of videostreams."
+
+msgid "Chapter %1"
+msgstr "Hoofdstuk %1"
+
+msgid "Video filters: %1"
+msgstr "Videofilters: %1"
+
+msgid "Audio filters: %1"
+msgstr "Audiofilters: %1"
+
+msgid "Video and audio devices cannot be opened together: the audio device is used when no video device is selected."
+msgstr "Video- en audioapparaten kunnen niet samen worden geopend: het audioapparaat wordt gebruikt als er geen videoapparaat is geselecteerd."
+
+msgid "FFmpeg input device:"
+msgstr "FFmpeg-invoerapparaat:"
+
+msgid "In"
+msgstr "Begin"
+
+msgid "Out"
+msgstr "Einde"
+
+msgid "Set In"
+msgstr "Begin instellen"
+
+msgid "Set Out"
+msgstr "Einde instellen"
+
+msgid "New Clip"
+msgstr "Nieuwe clip"
+
+msgid "The edit list could not be saved."
+msgstr "De bewerkingslijst kon niet worden opgeslagen."
+
+msgid "Edit list saved: %1"
+msgstr "Bewerkingslijst opgeslagen: %1"
+
+msgid "Media files (%1);;Playlists (*.m3u *.m3u8 *.mpcpl);;All files (*)"
+msgstr "Mediabestanden (%1);;Afspeellijsten (*.m3u *.m3u8 *.mpcpl);;Alle bestanden (*)"
+
+msgid "Add Files"
+msgstr "Bestanden toevoegen"
+
+msgid "&Open File/URL..."
+msgstr "&Bestand/URL openen..."
+
+msgid "Full Screen (secondary)"
+msgstr "Volledig scherm (secundair)"
+
+msgid "Rotate Clockwise"
+msgstr "Rechtsom draaien"
+
+msgid "Rotate Counterclockwise"
+msgstr "Linksom draaien"
+
+msgid "Off"
+msgstr "Uit"
+
+msgid "Bicubic"
+msgstr "Bicubisch"
+
+msgid "Toggle Pre-Resize Shaders"
+msgstr "Shaders vóór schalen in-/uitschakelen"
+
+msgid "Toggle Post-Resize Shaders"
+msgstr "Shaders na schalen in-/uitschakelen"
+
+msgid "Normalize: On"
+msgstr "Normaliseren: aan"
+
+msgid "Normalize: Off"
+msgstr "Normaliseren: uit"
+
+msgid "Frame Step Back"
+msgstr "Frame terug"
+
+msgid "Previous Audio Track"
+msgstr "Vorig audiospoor"
+
+msgid "Previous Subtitle Track"
+msgstr "Vorig ondertitelspoor"
+
+msgid "Subtitles On/Off"
+msgstr "Ondertitels aan/uit"
+
+msgid "Go to Previous Subtitle"
+msgstr "Naar vorige ondertitel"
+
+msgid "Go to Next Subtitle"
+msgstr "Naar volgende ondertitel"
+
+msgid "Added to favorites"
+msgstr "Toegevoegd aan favorieten"
+
+msgid "Deinterlacing"
+msgstr "Deinterlacing"
+
+msgid "Color"
+msgstr "Kleur"
+
+msgid "(empty)"
+msgstr "(leeg)"
+
+msgid "(none)"
+msgstr "(geen)"
+
+msgid "&No subtitles"
+msgstr "&Geen ondertitels"
+
+msgid "Subtitles loaded"
+msgstr "Ondertitels geladen"
+
+msgid "Failed to load subtitles"
+msgstr "Ondertitels laden mislukt"
+
+msgid "Invalid device address"
+msgstr "Ongeldig apparaatadres"
+
+msgid "Subtitle files (%1);;All files (*)"
+msgstr "Ondertitelbestanden (%1);;Alle bestanden (*)"
+
+msgid "The subtitle file could not be loaded."
+msgstr "Het ondertitelbestand kon niet worden geladen."
+
+msgid "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+msgstr "JPEG (*.jpg);;PNG (*.png);;BMP (*.bmp)"
+
+msgid "Image saved: %1"
+msgstr "Afbeelding opgeslagen: %1"
+
+msgid "Failed to save the image"
+msgstr "Afbeelding opslaan mislukt"
+
+msgid "Failed to open %1: %2"
+msgstr "%1 openen mislukt: %2"
+
+msgid "Failed to open the file.\n\n%1\n\n%2"
+msgstr "Bestand openen mislukt.\n\n%1\n\n%2"
+
+msgid "The system action could not be started"
+msgstr "De systeemactie kon niet worden gestart"
+
+msgid "Time (hh:mm:ss.ms):"
+msgstr "Tijd (hh:mm:ss.ms):"
+
+msgid "Speed: %1x"
+msgstr "Snelheid: %1x"
+
+msgid "Volume: %1%"
+msgstr "Volume: %1%"
+
+msgid "Audio delay: %1 ms"
+msgstr "Audiovertraging: %1 ms"
+
+msgid "Subtitle delay: %1 ms"
+msgstr "Ondertitelvertraging: %1 ms"
+
+msgid "Audio: %1"
+msgstr "Audio: %1"
+
+msgid "Subtitles: off"
+msgstr "Ondertitels: uit"
+
+msgid "Subtitles: %1"
+msgstr "Ondertitels: %1"
+
+msgid "Subtitles: on"
+msgstr "Ondertitels: aan"
+
+msgid "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema for macOS and Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>This program is free software licensed under the GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+msgstr "<h3>MPC-HC %1</h3><p>Media Player Classic - Home Cinema voor macOS en Linux.</p><p>Qt %2<br>FFmpeg %3<br>libass %4.%5.%6</p><p>Dit programma is vrije software onder de GNU GPL v3.<br><a href=\"https://mpc-hc.org/\">https://mpc-hc.org/</a></p>"
+
+msgid "About MPC-HC"
+msgstr "Over MPC-HC"
+
+msgid "Only local files can be copied"
+msgstr "Alleen lokale bestanden kunnen worden gekopieerd"
+
+msgid "Copy saved: %1"
+msgstr "Kopie opgeslagen: %1"
+
+msgid "Failed to save the copy"
+msgstr "Kopie opslaan mislukt"
+
+msgid "JPEG (*.jpg);;PNG (*.png)"
+msgstr "JPEG (*.jpg);;PNG (*.png)"
+
+msgid "Thumbnails saved: %1"
+msgstr "Miniaturen opgeslagen: %1"
+
+msgid "Only text subtitles can be saved"
+msgstr "Alleen tekstondertitels kunnen worden opgeslagen"
+
+msgid "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+msgstr "SubRip (*.srt);;Advanced SubStation Alpha (*.ass)"
+
+msgid "Subtitles saved: %1"
+msgstr "Ondertitels opgeslagen: %1"
+
+msgid "Failed to save the subtitles"
+msgstr "Ondertitels opslaan mislukt"
+
+msgid "Post-resize shaders"
+msgstr "Shaders na schalen"
+
+msgid "Pre-resize shaders"
+msgstr "Shaders vóór schalen"
+
+msgid "On"
+msgstr "Aan"
+
+msgid "Shader preset: %1"
+msgstr "Shaderpreset: %1"
+
+msgid "Volume boost: %1%"
+msgstr "Volumeversterking: %1%"
+
+msgid "Album"
+msgstr "Album"
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Web interface: port %1 is not available"
+msgstr "Webinterface: poort %1 is niet beschikbaar"
+
+msgid "Web Interface"
+msgstr "Webinterface"
+
+msgid "Keys"
+msgstr "Toetsen"
+
+msgid "Show OSD"
+msgstr "OSD tonen"
+
+msgid "The language changes after the player is restarted."
+msgstr "De taal verandert nadat de speler opnieuw is gestart."
+
+msgid "Use hardware video decoding when available"
+msgstr "Hardwarematige videodecodering gebruiken indien beschikbaar"
+
+msgid "e.g. eng jpn"
+msgstr "bijv. eng jpn"
+
+msgid "Auto (x2)"
+msgstr "Auto (x2)"
+
+msgid "Preferred audio languages:"
+msgstr "Voorkeurstalen voor audio:"
+
+msgid "Small jump:"
+msgstr "Kleine sprong:"
+
+msgid "Medium jump:"
+msgstr "Gemiddelde sprong:"
+
+msgid "Large jump:"
+msgstr "Grote sprong:"
+
+msgid "Use the speaker layout of the output device (5.1 / 7.1)"
+msgstr "De luidsprekerindeling van het uitvoerapparaat gebruiken (5.1 / 7.1)"
+
+msgid "Without this option the sound is downmixed to stereo."
+msgstr "Zonder deze optie wordt het geluid naar stereo gemixt."
+
+msgid "The mapping replaces the standard downmix while the sound is played in stereo."
+msgstr "De toewijzing vervangt de standaard downmix wanneer het geluid in stereo wordt afgespeeld."
+
+msgid "Deinterlacing:"
+msgstr "Deinterlacing:"
+
+msgid "FFmpeg video filter chain (libavfilter syntax), applied to the decoded frames. Empty: none."
+msgstr "FFmpeg-videofilterketen (libavfilter-syntaxis), toegepast op de gedecodeerde frames. Leeg: geen."
+
+msgid "FFmpeg audio filter chain (libavfilter syntax), applied before normalization and boost. Empty: none."
+msgstr "FFmpeg-audiofilterketen (libavfilter-syntaxis), toegepast vóór normalisatie en versterking. Leeg: geen."
+
+msgid "The filter chain is valid."
+msgstr "De filterketen is geldig."
+
+msgid "Error: %1"
+msgstr "Fout: %1"
+
+msgid "The player can then be controlled from a browser at http://localhost:PORT/. Anyone who can reach the port can control playback, so only allow other computers on a network you trust."
+msgstr "De speler kan dan worden bediend vanuit een browser: http://localhost:PORT/. Iedereen die de poort kan bereiken, kan het afspelen bedienen. Sta andere computers dus alleen toe op een vertrouwd netwerk."
+
+msgid "Auto-load subtitle files next to the video"
+msgstr "Ondertitelbestanden naast de video automatisch laden"
+
+msgid "e.g. eng rus"
+msgstr "bijv. eng rus"
+
+msgid "Preferred subtitle languages:"
+msgstr "Voorkeurstalen voor ondertitels:"
+
+msgid "Encoding of non-Unicode files:"
+msgstr "Codering van niet-Unicode-bestanden:"
+
+msgid "Text size:"
+msgstr "Tekstgrootte:"
+
+msgid "Vertical position:"
+msgstr "Verticale positie:"
+
+msgid "OpenSubtitles.com API key:"
+msgstr "OpenSubtitles.com API-sleutel:"
+
+msgid "Use this style for plain text subtitles (applies to newly opened files):"
+msgstr "Deze stijl gebruiken voor ondertitels in platte tekst (geldt voor nieuw geopende bestanden):"
+
+msgid "Bold"
+msgstr "Vet"
+
+msgid "Text color:"
+msgstr "Tekstkleur:"
+
+msgid "Outline color:"
+msgstr "Kleur van de omlijning:"
+
+msgid "Outline width (x0.1):"
+msgstr "Breedte van de omlijning (x0.1):"
+
+msgid "Shadow depth (x0.1):"
+msgstr "Schaduwdiepte (x0.1):"
+
+msgid "Reset All to Defaults"
+msgstr "Alles terugzetten naar standaardwaarden"
+
+msgid "&Add Files..."
+msgstr "Bestanden &toevoegen..."
+
+msgid "&Open Playlist..."
+msgstr "Afspeellijst &openen..."
+
+msgid "Open Playlist"
+msgstr "Afspeellijst openen"
+
+msgid "Playlists (*.m3u *.m3u8 *.mpcpl)"
+msgstr "Afspeellijsten (*.m3u *.m3u8 *.mpcpl)"
+
+msgid "Save Playlist"
+msgstr "Afspeellijst opslaan"
+
+msgid "M3U playlist (*.m3u8 *.m3u)"
+msgstr "M3U-afspeellijst (*.m3u8 *.m3u)"
+
+msgid "Open Shader Folder"
+msgstr "Shadermap openen"
+
+msgid "Double-click a shader to add it to the pre-resize list. Own shaders are GLSL files (*.glsl) in the shader folder."
+msgstr "Dubbelklik op een shader om deze toe te voegen aan de lijst vóór schalen. Eigen shaders zijn GLSL-bestanden (*.glsl) in de shadermap."
+
+msgid "Move the following lines too"
+msgstr "Volgende regels ook verplaatsen"
+
+msgid "Search"
+msgstr "Zoeken"
+
+msgid "Match"
+msgstr "Overeenkomst"
+
+msgid "Enter your OpenSubtitles.com API key in Options > Subtitles first."
+msgstr "Voer eerst uw OpenSubtitles.com API-sleutel in bij Opties > Ondertitels."
+
+msgid "Searching..."
+msgstr "Zoeken..."
+
+msgid "Exact"
+msgstr "Exact"
+
+msgid "%n subtitle(s) found"
+msgstr "%n ondertitel(s) gevonden"
+
+msgid "Downloading..."
+msgstr "Downloaden..."
+
+msgid "the service returned no download link"
+msgstr "de service gaf geen downloadlink terug"
+
+msgid "The subtitle file could not be saved."
+msgstr "Het ondertitelbestand kon niet worden opgeslagen."

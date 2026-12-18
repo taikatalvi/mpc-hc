@@ -72,6 +72,36 @@ Build and install:
 This installs the `mpc-hc` binary, a desktop entry and the application icon.
 
 
+## Tests
+
+The unit tests are built together with the player (Qt Test is part of `qt6-base-dev`
+and of the Homebrew `qt` formula; `-DMPC_BUILD_TESTS=OFF` leaves them out):
+
+    ctest --test-dir out --output-on-failure
+
+They cover the edit list, device addresses, the subtitle storage, disc folders,
+filter chains, the translations, compiling every bundled shader and playing a
+generated test pattern through the engine. On a machine without a display run them
+under `xvfb-run -a`. `tools/check_translations.py` checks the catalogs in
+`src/mpc-hc-qt/translations`. `.github/workflows/unix.yml` runs all of this on
+GitHub for both systems and keeps the packages as artifacts.
+
+## Packages
+
+macOS - a self-contained `MPC-HC.app` and a `.dmg` (Qt, FFmpeg and libass are copied
+into the bundle, which is then signed ad hoc; set `CODESIGN_IDENTITY` to sign with a
+Developer ID). The result is not notarized:
+
+    src/mpc-hc-qt/packaging/make-macos-app.sh out
+
+Linux - a `.deb` whose dependencies are taken from the libraries it was linked with,
+so build it on the oldest distribution it should run on (`-G RPM` or `-G TGZ` work
+the same way):
+
+    cmake -S . -B out -G Ninja -DCMAKE_INSTALL_PREFIX=/usr
+    cmake --build out
+    cd out && cpack -G DEB
+
 ## Command line
 
     mpc-hc [options] [files...]
@@ -170,8 +200,8 @@ Implemented:
   it needs an API key of your own, entered in `Options > Subtitles`
 * The translations of the Windows version (the `.po` catalogs in
   `src/mpc-hc/mpcresources/PO` are embedded and read at run time; strings that
-  only exist in this version are translated in `src/mpc-hc-qt/translations`,
-  currently into Russian, and stay in English for the other languages)
+  only exist in this version are translated in `src/mpc-hc-qt/translations`;
+  apart from Russian these translations are machine-made and unreviewed)
 
 Limitations:
 
