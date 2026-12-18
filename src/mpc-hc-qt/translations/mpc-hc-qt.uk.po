@@ -420,3 +420,39 @@ msgstr "служба не повернула посилання для зава�
 
 msgid "The subtitle file could not be saved."
 msgstr "Не вдалося зберегти файл субтитрів."
+
+msgid "Enhancement"
+msgstr "Покращення"
+
+msgid "Enhancement: On"
+msgstr "Покращення: Увімкнено"
+
+msgid "Enhancement: Off"
+msgstr "Покращення: Вимкнено"
+
+msgid "Upscaling (FSR)"
+msgstr "Апскейлінг (FSR)"
+
+msgid "Low"
+msgstr "Низький"
+
+msgid "Medium"
+msgstr "Середній"
+
+msgid "High"
+msgstr "Високий"
+
+msgid "Frame Blending"
+msgstr "Змішування кадрів"
+
+msgid "Motion Compensation"
+msgstr "Компенсація руху"
+
+msgid "Sharpening"
+msgstr "Різкість"
+
+msgid "Noise Reduction"
+msgstr "Шумозаглушення"
+
+msgid "Smooth Motion"
+msgstr "Плавність руху"

@@ -420,3 +420,39 @@ msgstr "сэрвіс не вярнуў спасылку для загрузкі"
 
 msgid "The subtitle file could not be saved."
 msgstr "Не ўдалося захаваць файл субцітраў."
+
+msgid "Enhancement"
+msgstr "Паляпшэнне"
+
+msgid "Enhancement: On"
+msgstr "Паляпшэнне: укл."
+
+msgid "Enhancement: Off"
+msgstr "Паляпшэнне: выкл."
+
+msgid "Upscaling (FSR)"
+msgstr "Павелічэнне (FSR)"
+
+msgid "Low"
+msgstr "Нізкі"
+
+msgid "Medium"
+msgstr "Сярэдні"
+
+msgid "High"
+msgstr "Высокі"
+
+msgid "Frame Blending"
+msgstr "Змешванне кадраў"
+
+msgid "Motion Compensation"
+msgstr "Кампенсацыя руху"
+
+msgid "Sharpening"
+msgstr "Рэзкасць"
+
+msgid "Noise Reduction"
+msgstr "Шумапрыгнятленне"
+
+msgid "Smooth Motion"
+msgstr "Плаўнасць руху"

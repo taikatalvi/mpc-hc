@@ -420,3 +420,39 @@ msgstr "the service returned no download link"
 
 msgid "The subtitle file could not be saved."
 msgstr "The subtitle file could not be saved."
+
+msgid "Enhancement"
+msgstr "Enhancement"
+
+msgid "Enhancement: On"
+msgstr "Enhancement: On"
+
+msgid "Enhancement: Off"
+msgstr "Enhancement: Off"
+
+msgid "Upscaling (FSR)"
+msgstr "Upscaling (FSR)"
+
+msgid "Low"
+msgstr "Low"
+
+msgid "Medium"
+msgstr "Medium"
+
+msgid "High"
+msgstr "High"
+
+msgid "Frame Blending"
+msgstr "Frame Blending"
+
+msgid "Motion Compensation"
+msgstr "Motion Compensation"
+
+msgid "Sharpening"
+msgstr "Sharpening"
+
+msgid "Noise Reduction"
+msgstr "Noise Reduction"
+
+msgid "Smooth Motion"
+msgstr "Smooth Motion"

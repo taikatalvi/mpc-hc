@@ -420,3 +420,39 @@ msgstr "paslauga negrąžino atsisiuntimo nuorodos"
 
 msgid "The subtitle file could not be saved."
 msgstr "Nepavyko įrašyti subtitrų failo."
+
+msgid "Enhancement"
+msgstr "Patobulinimas"
+
+msgid "Enhancement: On"
+msgstr "Patobulinimas: įjungta"
+
+msgid "Enhancement: Off"
+msgstr "Patobulinimas: išjungta"
+
+msgid "Upscaling (FSR)"
+msgstr "Didinimas (FSR)"
+
+msgid "Low"
+msgstr "Žemas"
+
+msgid "Medium"
+msgstr "Vidutinis"
+
+msgid "High"
+msgstr "Aukštas"
+
+msgid "Frame Blending"
+msgstr "Kadrų maišymas"
+
+msgid "Motion Compensation"
+msgstr "Judesio kompensavimas"
+
+msgid "Sharpening"
+msgstr "Ryškinimas"
+
+msgid "Noise Reduction"
+msgstr "Triukšmo mažinimas"
+
+msgid "Smooth Motion"
+msgstr "Sklandus judesys"

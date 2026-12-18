@@ -214,8 +214,8 @@ QWidget* OptionsDialog::createVideoPage()
     m_deinterlace->addItems({ tr("Off"), tr("Auto"), tr("Always") });
     m_deinterlace->setCurrentIndex(qBound(0, m_settings.deinterlace, 2));
     m_resizer = new QComboBox;
-    m_resizer->addItems({ tr("Bilinear"), tr("Bicubic") });
-    m_resizer->setCurrentIndex(qBound(0, m_settings.resizer, 1));
+    m_resizer->addItems({ tr("Bilinear"), tr("Bicubic"), QStringLiteral("FSR 1.0 (EASU)") });
+    m_resizer->setCurrentIndex(qBound(0, m_settings.resizer, 2));
     m_outputRange = new QComboBox;
     m_outputRange->addItems({ QStringLiteral("0 - 255"), QStringLiteral("16 - 235") });
     m_outputRange->setCurrentIndex(m_settings.limitedOutput ? 1 : 0);

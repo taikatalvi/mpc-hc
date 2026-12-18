@@ -158,6 +158,25 @@ vec4 process(vec2 tex)
 The code is compiled as GLSL 3.30 (GLSL ES 3.00 on OpenGL ES), so write float
 literals with a decimal point. Compiler errors are shown in the dialog.
 
+## Enhancement
+
+`Play > Enhancement` (`Ctrl+Shift+E`) switches a set of picture improvements on and
+off; they are applied on top of the selected resizer, shaders and filters:
+
+* Upscaling (FSR): edge adaptive upscaling, the EASU pass of AMD FidelityFX Super
+  Resolution 1.0 ported to GLSL. It is used while the picture is enlarged and is
+  also available on its own as the `FSR 1.0 (EASU)` resizer.
+* Sharpening: the RCAS pass of FSR 1.0, run after scaling. It and the related CAS
+  filter are also in the shader list as `Sharpen (FSR RCAS)` and `Sharpen (CAS)`.
+* Noise reduction: the FFmpeg `hqdn3d` filter at three strengths.
+* Smooth motion: raises the frame rate to that of the screen (60 at most). Frame
+  blending (`framerate`) is cheap; motion compensation (`minterpolate`) estimates
+  motion on the CPU and is only used for pictures up to 720x576 - larger ones are
+  blended instead.
+
+Noise reduction and smooth motion are FFmpeg filters, so frames decoded in hardware
+are downloaded for them.
+
 ## FFmpeg filters
 
 `Options > Video > Filters` and `Options > Audio > Filters` take a libavfilter
@@ -191,6 +210,8 @@ Implemented:
 * Pixel shaders with pre-resize and post-resize lists and presets, and user
   defined FFmpeg filter chains for video and audio (see below); snapshots and
   thumbnail sheets are saved with the shaders applied
+* Enhancement mode: FSR upscaling, adaptive sharpening, noise reduction and
+  smooth motion (see above)
 * Capture devices (`File > Open Device...`): cameras and capture cards through
   libavdevice - AVFoundation on macOS, Video4Linux or PulseAudio on Linux
 * Custom channel mapping for the downmix to stereo

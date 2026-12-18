@@ -420,3 +420,39 @@ msgstr "השירות לא החזיר קישור להורדה"
 
 msgid "The subtitle file could not be saved."
 msgstr "לא ניתן היה לשמור את קובץ הכתוביות."
+
+msgid "Enhancement"
+msgstr "שיפור"
+
+msgid "Enhancement: On"
+msgstr "שיפור: פועל"
+
+msgid "Enhancement: Off"
+msgstr "שיפור: כבוי"
+
+msgid "Upscaling (FSR)"
+msgstr "הגדלת רזולוציה (FSR)"
+
+msgid "Low"
+msgstr "נמוך"
+
+msgid "Medium"
+msgstr "בינוני"
+
+msgid "High"
+msgstr "גבוה"
+
+msgid "Frame Blending"
+msgstr "מיזוג פריימים"
+
+msgid "Motion Compensation"
+msgstr "פיצוי תנועה"
+
+msgid "Sharpening"
+msgstr "חידוד"
+
+msgid "Noise Reduction"
+msgstr "הפחתת רעש"
+
+msgid "Smooth Motion"
+msgstr "תנועה חלקה"

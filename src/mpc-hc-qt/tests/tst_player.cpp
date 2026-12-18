@@ -292,7 +292,7 @@ void PlayerTests::filterChains()
 void PlayerTests::bundledShaders()
 {
     const QStringList names = Shaders::available();
-    QVERIFY2(names.size() >= 22, qPrintable(QString::number(names.size())));
+    QVERIFY2(names.size() >= 24, qPrintable(QString::number(names.size())));
     QVERIFY(names.contains(QStringLiteral("Sharpen complex 2")));
     for (const QString& name : names) {
         QVERIFY2(Shaders::load(name).contains(QStringLiteral("vec4 process(vec2 tex)")), qPrintable(name));
@@ -318,6 +318,17 @@ void PlayerTests::bundledShaders()
         QOpenGLShader shader(QOpenGLShader::Fragment);
         QVERIFY2(shader.compileSourceCode(VideoWidget::shaderSource(Shaders::load(name), context.isOpenGLES())),
                  qPrintable(name + QStringLiteral(": ") + shader.log()));
+    }
+    // The renderer's own shaders, including the FSR upscaler.
+    for (const QByteArray& source : VideoWidget::builtinFragmentShaders(context.isOpenGLES())) {
+        QOpenGLShader shader(QOpenGLShader::Fragment);
+        QVERIFY2(shader.compileSourceCode(source), qPrintable(shader.log()));
+    }
+    // The sharpening strength of the enhancement is set with a define.
+    {
+        QOpenGLShader shader(QOpenGLShader::Fragment);
+        const QString code = QStringLiteral("#define SHARPNESS 1.0\n") + Shaders::load(QStringLiteral("Sharpen (FSR RCAS)"));
+        QVERIFY2(shader.compileSourceCode(VideoWidget::shaderSource(code, context.isOpenGLES())), qPrintable(shader.log()));
     }
     QOpenGLShader broken(QOpenGLShader::Fragment);
     QTest::ignoreMessage(QtWarningMsg, QRegularExpression(QStringLiteral(".*")));

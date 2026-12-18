@@ -420,3 +420,39 @@ msgstr "le service n'a renvoyé aucun lien de téléchargement"
 
 msgid "The subtitle file could not be saved."
 msgstr "Le fichier de sous-titres n'a pas pu être enregistré."
+
+msgid "Enhancement"
+msgstr "Amélioration"
+
+msgid "Enhancement: On"
+msgstr "Amélioration : activée"
+
+msgid "Enhancement: Off"
+msgstr "Amélioration : désactivée"
+
+msgid "Upscaling (FSR)"
+msgstr "Mise à l'échelle (FSR)"
+
+msgid "Low"
+msgstr "Faible"
+
+msgid "Medium"
+msgstr "Moyen"
+
+msgid "High"
+msgstr "Élevé"
+
+msgid "Frame Blending"
+msgstr "Fusion d'images"
+
+msgid "Motion Compensation"
+msgstr "Compensation de mouvement"
+
+msgid "Sharpening"
+msgstr "Netteté"
+
+msgid "Noise Reduction"
+msgstr "Réduction du bruit"
+
+msgid "Smooth Motion"
+msgstr "Mouvement fluide"

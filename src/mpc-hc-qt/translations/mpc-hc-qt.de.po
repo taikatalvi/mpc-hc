@@ -420,3 +420,39 @@ msgstr "der Dienst hat keinen Download-Link geliefert"
 
 msgid "The subtitle file could not be saved."
 msgstr "Die Untertiteldatei konnte nicht gespeichert werden."
+
+msgid "Enhancement"
+msgstr "Verbesserung"
+
+msgid "Enhancement: On"
+msgstr "Verbesserung: Ein"
+
+msgid "Enhancement: Off"
+msgstr "Verbesserung: Aus"
+
+msgid "Upscaling (FSR)"
+msgstr "Hochskalierung (FSR)"
+
+msgid "Low"
+msgstr "Niedrig"
+
+msgid "Medium"
+msgstr "Mittel"
+
+msgid "High"
+msgstr "Hoch"
+
+msgid "Frame Blending"
+msgstr "Bildüberblendung"
+
+msgid "Motion Compensation"
+msgstr "Bewegungskompensation"
+
+msgid "Sharpening"
+msgstr "Schärfen"
+
+msgid "Noise Reduction"
+msgstr "Rauschunterdrückung"
+
+msgid "Smooth Motion"
+msgstr "Flüssige Bewegung"

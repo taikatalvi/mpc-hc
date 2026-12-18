@@ -420,3 +420,39 @@ msgstr "ਸੇਵਾ ਨੇ ਕੋਈ ਡਾਊਨਲੋਡ ਲਿੰਕ ਨਹ�
 
 msgid "The subtitle file could not be saved."
 msgstr "ਸਬ-ਟਾਈਟਲ ਫ਼ਾਈਲ ਸੰਭਾਲੀ ਨਹੀਂ ਜਾ ਸਕੀ।"
+
+msgid "Enhancement"
+msgstr "ਸੁਧਾਰ"
+
+msgid "Enhancement: On"
+msgstr "ਸੁਧਾਰ: ਚਾਲੂ"
+
+msgid "Enhancement: Off"
+msgstr "ਸੁਧਾਰ: ਬੰਦ"
+
+msgid "Upscaling (FSR)"
+msgstr "ਅੱਪਸਕੇਲਿੰਗ (FSR)"
+
+msgid "Low"
+msgstr "ਘੱਟ"
+
+msgid "Medium"
+msgstr "ਦਰਮਿਆਨਾ"
+
+msgid "High"
+msgstr "ਜ਼ਿਆਦਾ"
+
+msgid "Frame Blending"
+msgstr "ਫਰੇਮ ਬਲੈਂਡਿੰਗ"
+
+msgid "Motion Compensation"
+msgstr "ਗਤੀ ਮੁਆਵਜ਼ਾ"
+
+msgid "Sharpening"
+msgstr "ਸ਼ਾਰਪਨਿੰਗ"
+
+msgid "Noise Reduction"
+msgstr "ਸ਼ੋਰ ਘਟਾਉਣਾ"
+
+msgid "Smooth Motion"
+msgstr "ਸੁਚਾਰੂ ਗਤੀ"

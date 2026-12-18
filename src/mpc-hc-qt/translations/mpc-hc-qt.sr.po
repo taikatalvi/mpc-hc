@@ -420,3 +420,39 @@ msgstr "сервис није вратио везу за преузимање"
 
 msgid "The subtitle file could not be saved."
 msgstr "Датотеку титлова није могуће сачувати."
+
+msgid "Enhancement"
+msgstr "Побољшање"
+
+msgid "Enhancement: On"
+msgstr "Побољшање: укључено"
+
+msgid "Enhancement: Off"
+msgstr "Побољшање: искључено"
+
+msgid "Upscaling (FSR)"
+msgstr "Повећање резолуције (FSR)"
+
+msgid "Low"
+msgstr "Ниско"
+
+msgid "Medium"
+msgstr "Средње"
+
+msgid "High"
+msgstr "Високо"
+
+msgid "Frame Blending"
+msgstr "Мешање кадрова"
+
+msgid "Motion Compensation"
+msgstr "Компензација покрета"
+
+msgid "Sharpening"
+msgstr "Изоштравање"
+
+msgid "Noise Reduction"
+msgstr "Смањење шума"
+
+msgid "Smooth Motion"
+msgstr "Глатки покрет"

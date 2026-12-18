@@ -420,3 +420,39 @@ msgstr "el servei no ha retornat cap enllaç de baixada"
 
 msgid "The subtitle file could not be saved."
 msgstr "No s'ha pogut desar el fitxer de subtítols."
+
+msgid "Enhancement"
+msgstr "Millora"
+
+msgid "Enhancement: On"
+msgstr "Millora: activada"
+
+msgid "Enhancement: Off"
+msgstr "Millora: desactivada"
+
+msgid "Upscaling (FSR)"
+msgstr "Escalat (FSR)"
+
+msgid "Low"
+msgstr "Baix"
+
+msgid "Medium"
+msgstr "Mitjà"
+
+msgid "High"
+msgstr "Alt"
+
+msgid "Frame Blending"
+msgstr "Barreja de fotogrames"
+
+msgid "Motion Compensation"
+msgstr "Compensació de moviment"
+
+msgid "Sharpening"
+msgstr "Enfocament"
+
+msgid "Noise Reduction"
+msgstr "Reducció de soroll"
+
+msgid "Smooth Motion"
+msgstr "Moviment suau"

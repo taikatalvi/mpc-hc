@@ -420,3 +420,39 @@ msgstr "サービスからダウンロードリンクが返されませんでし
 
 msgid "The subtitle file could not be saved."
 msgstr "字幕ファイルを保存できませんでした。"
+
+msgid "Enhancement"
+msgstr "画質向上"
+
+msgid "Enhancement: On"
+msgstr "画質向上: オン"
+
+msgid "Enhancement: Off"
+msgstr "画質向上: オフ"
+
+msgid "Upscaling (FSR)"
+msgstr "アップスケール (FSR)"
+
+msgid "Low"
+msgstr "弱"
+
+msgid "Medium"
+msgstr "中"
+
+msgid "High"
+msgstr "強"
+
+msgid "Frame Blending"
+msgstr "フレームブレンド"
+
+msgid "Motion Compensation"
+msgstr "動き補償"
+
+msgid "Sharpening"
+msgstr "シャープ化"
+
+msgid "Noise Reduction"
+msgstr "ノイズ低減"
+
+msgid "Smooth Motion"
+msgstr "スムーズモーション"

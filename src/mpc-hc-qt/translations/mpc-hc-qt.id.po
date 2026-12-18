@@ -420,3 +420,39 @@ msgstr "layanan tidak mengembalikan tautan unduhan"
 
 msgid "The subtitle file could not be saved."
 msgstr "Berkas subtitel tidak dapat disimpan."
+
+msgid "Enhancement"
+msgstr "Peningkatan"
+
+msgid "Enhancement: On"
+msgstr "Peningkatan: Hidup"
+
+msgid "Enhancement: Off"
+msgstr "Peningkatan: Mati"
+
+msgid "Upscaling (FSR)"
+msgstr "Upscaling (FSR)"
+
+msgid "Low"
+msgstr "Rendah"
+
+msgid "Medium"
+msgstr "Sedang"
+
+msgid "High"
+msgstr "Tinggi"
+
+msgid "Frame Blending"
+msgstr "Pencampuran Bingkai"
+
+msgid "Motion Compensation"
+msgstr "Kompensasi Gerak"
+
+msgid "Sharpening"
+msgstr "Penajaman"
+
+msgid "Noise Reduction"
+msgstr "Pengurangan Derau"
+
+msgid "Smooth Motion"
+msgstr "Gerakan Halus"

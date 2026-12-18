@@ -420,3 +420,39 @@ msgstr "zerbitzuak ez du deskarga-estekarik itzuli"
 
 msgid "The subtitle file could not be saved."
 msgstr "Ezin izan da azpititulu-fitxategia gorde."
+
+msgid "Enhancement"
+msgstr "Hobekuntza"
+
+msgid "Enhancement: On"
+msgstr "Hobekuntza: aktibatuta"
+
+msgid "Enhancement: Off"
+msgstr "Hobekuntza: desaktibatuta"
+
+msgid "Upscaling (FSR)"
+msgstr "Eskalatze handiagoa (FSR)"
+
+msgid "Low"
+msgstr "Baxua"
+
+msgid "Medium"
+msgstr "Ertaina"
+
+msgid "High"
+msgstr "Altua"
+
+msgid "Frame Blending"
+msgstr "Fotograma-nahasketa"
+
+msgid "Motion Compensation"
+msgstr "Mugimendu-konpentsazioa"
+
+msgid "Sharpening"
+msgstr "Zorroztea"
+
+msgid "Noise Reduction"
+msgstr "Zarata murriztea"
+
+msgid "Smooth Motion"
+msgstr "Mugimendu leuna"

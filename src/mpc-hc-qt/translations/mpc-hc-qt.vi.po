@@ -420,3 +420,39 @@ msgstr "dịch vụ không trả về liên kết tải xuống"
 
 msgid "The subtitle file could not be saved."
 msgstr "Không thể lưu tệp phụ đề."
+
+msgid "Enhancement"
+msgstr "Cải thiện"
+
+msgid "Enhancement: On"
+msgstr "Cải thiện: Bật"
+
+msgid "Enhancement: Off"
+msgstr "Cải thiện: Tắt"
+
+msgid "Upscaling (FSR)"
+msgstr "Nâng cấp độ phân giải (FSR)"
+
+msgid "Low"
+msgstr "Thấp"
+
+msgid "Medium"
+msgstr "Trung bình"
+
+msgid "High"
+msgstr "Cao"
+
+msgid "Frame Blending"
+msgstr "Trộn khung hình"
+
+msgid "Motion Compensation"
+msgstr "Bù chuyển động"
+
+msgid "Sharpening"
+msgstr "Làm nét"
+
+msgid "Noise Reduction"
+msgstr "Giảm nhiễu"
+
+msgid "Smooth Motion"
+msgstr "Chuyển động mượt"

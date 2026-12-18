@@ -420,3 +420,39 @@ msgstr "η υπηρεσία δεν επέστρεψε σύνδεσμο λήψη�
 
 msgid "The subtitle file could not be saved."
 msgstr "Δεν ήταν δυνατή η αποθήκευση του αρχείου υποτίτλων."
+
+msgid "Enhancement"
+msgstr "Βελτίωση"
+
+msgid "Enhancement: On"
+msgstr "Βελτίωση: Ενεργό"
+
+msgid "Enhancement: Off"
+msgstr "Βελτίωση: Ανενεργό"
+
+msgid "Upscaling (FSR)"
+msgstr "Αναβάθμιση ανάλυσης (FSR)"
+
+msgid "Low"
+msgstr "Χαμηλή"
+
+msgid "Medium"
+msgstr "Μέτρια"
+
+msgid "High"
+msgstr "Υψηλή"
+
+msgid "Frame Blending"
+msgstr "Συνδυασμός καρέ"
+
+msgid "Motion Compensation"
+msgstr "Αντιστάθμιση κίνησης"
+
+msgid "Sharpening"
+msgstr "Όξυνση"
+
+msgid "Noise Reduction"
+msgstr "Μείωση θορύβου"
+
+msgid "Smooth Motion"
+msgstr "Ομαλή κίνηση"

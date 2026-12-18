@@ -420,3 +420,39 @@ msgstr "পরিষেবাটি কোনো ডাউনলোড লিঙ
 
 msgid "The subtitle file could not be saved."
 msgstr "সাবটাইটেল ফাইলটি সংরক্ষণ করা যায়নি।"
+
+msgid "Enhancement"
+msgstr "উন্নতকরণ"
+
+msgid "Enhancement: On"
+msgstr "উন্নতকরণ: চালু"
+
+msgid "Enhancement: Off"
+msgstr "উন্নতকরণ: বন্ধ"
+
+msgid "Upscaling (FSR)"
+msgstr "আপস্কেলিং (FSR)"
+
+msgid "Low"
+msgstr "কম"
+
+msgid "Medium"
+msgstr "মাঝারি"
+
+msgid "High"
+msgstr "বেশি"
+
+msgid "Frame Blending"
+msgstr "ফ্রেম ব্লেন্ডিং"
+
+msgid "Motion Compensation"
+msgstr "গতি ক্ষতিপূরণ"
+
+msgid "Sharpening"
+msgstr "শার্পনিং"
+
+msgid "Noise Reduction"
+msgstr "নয়েজ হ্রাস"
+
+msgid "Smooth Motion"
+msgstr "মসৃণ গতি"

@@ -420,3 +420,39 @@ msgstr "o servizo non devolveu ningunha ligazón de descarga"
 
 msgid "The subtitle file could not be saved."
 msgstr "Non se puido gardar o ficheiro de subtítulos."
+
+msgid "Enhancement"
+msgstr "Mellora"
+
+msgid "Enhancement: On"
+msgstr "Mellora: activada"
+
+msgid "Enhancement: Off"
+msgstr "Mellora: desactivada"
+
+msgid "Upscaling (FSR)"
+msgstr "Escalado (FSR)"
+
+msgid "Low"
+msgstr "Baixo"
+
+msgid "Medium"
+msgstr "Medio"
+
+msgid "High"
+msgstr "Alto"
+
+msgid "Frame Blending"
+msgstr "Mestura de fotogramas"
+
+msgid "Motion Compensation"
+msgstr "Compensación de movemento"
+
+msgid "Sharpening"
+msgstr "Nitidez"
+
+msgid "Noise Reduction"
+msgstr "Redución de ruído"
+
+msgid "Smooth Motion"
+msgstr "Movemento suave"

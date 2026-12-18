@@ -420,3 +420,39 @@ msgstr "storitev ni vrnila povezave za prenos"
 
 msgid "The subtitle file could not be saved."
 msgstr "Datoteke podnapisov ni bilo mogoče shraniti."
+
+msgid "Enhancement"
+msgstr "Izboljšava"
+
+msgid "Enhancement: On"
+msgstr "Izboljšava: vklopljeno"
+
+msgid "Enhancement: Off"
+msgstr "Izboljšava: izklopljeno"
+
+msgid "Upscaling (FSR)"
+msgstr "Povečanje ločljivosti (FSR)"
+
+msgid "Low"
+msgstr "Nizko"
+
+msgid "Medium"
+msgstr "Srednje"
+
+msgid "High"
+msgstr "Visoko"
+
+msgid "Frame Blending"
+msgstr "Mešanje sličic"
+
+msgid "Motion Compensation"
+msgstr "Kompenzacija gibanja"
+
+msgid "Sharpening"
+msgstr "Izostritev"
+
+msgid "Noise Reduction"
+msgstr "Zmanjšanje šuma"
+
+msgid "Smooth Motion"
+msgstr "Gladko gibanje"

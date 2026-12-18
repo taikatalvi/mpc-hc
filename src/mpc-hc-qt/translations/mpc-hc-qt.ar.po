@@ -420,3 +420,39 @@ msgstr "لم تُرجع الخدمة رابط تنزيل"
 
 msgid "The subtitle file could not be saved."
 msgstr "تعذر حفظ ملف الترجمة."
+
+msgid "Enhancement"
+msgstr "التحسين"
+
+msgid "Enhancement: On"
+msgstr "التحسين: يعمل"
+
+msgid "Enhancement: Off"
+msgstr "التحسين: إيقاف"
+
+msgid "Upscaling (FSR)"
+msgstr "تكبير الدقة (FSR)"
+
+msgid "Low"
+msgstr "منخفض"
+
+msgid "Medium"
+msgstr "متوسط"
+
+msgid "High"
+msgstr "عالٍ"
+
+msgid "Frame Blending"
+msgstr "مزج الإطارات"
+
+msgid "Motion Compensation"
+msgstr "تعويض الحركة"
+
+msgid "Sharpening"
+msgstr "الحدّة"
+
+msgid "Noise Reduction"
+msgstr "تقليل التشويش"
+
+msgid "Smooth Motion"
+msgstr "الحركة السلسة"

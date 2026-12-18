@@ -420,3 +420,39 @@ msgstr "služba nevrátila odkaz na stiahnutie"
 
 msgid "The subtitle file could not be saved."
 msgstr "Súbor titulkov sa nepodarilo uložiť."
+
+msgid "Enhancement"
+msgstr "Vylepšenie"
+
+msgid "Enhancement: On"
+msgstr "Vylepšenie: zapnuté"
+
+msgid "Enhancement: Off"
+msgstr "Vylepšenie: vypnuté"
+
+msgid "Upscaling (FSR)"
+msgstr "Zväčšenie rozlíšenia (FSR)"
+
+msgid "Low"
+msgstr "Nízka"
+
+msgid "Medium"
+msgstr "Stredná"
+
+msgid "High"
+msgstr "Vysoká"
+
+msgid "Frame Blending"
+msgstr "Prelínanie snímok"
+
+msgid "Motion Compensation"
+msgstr "Kompenzácia pohybu"
+
+msgid "Sharpening"
+msgstr "Zaostrenie"
+
+msgid "Noise Reduction"
+msgstr "Redukcia šumu"
+
+msgid "Smooth Motion"
+msgstr "Plynulý pohyb"

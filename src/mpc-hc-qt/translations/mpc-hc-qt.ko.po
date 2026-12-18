@@ -420,3 +420,39 @@ msgstr "서비스에서 다운로드 링크를 반환하지 않았습니다"
 
 msgid "The subtitle file could not be saved."
 msgstr "자막 파일을 저장할 수 없습니다."
+
+msgid "Enhancement"
+msgstr "화질 개선"
+
+msgid "Enhancement: On"
+msgstr "화질 개선: 켬"
+
+msgid "Enhancement: Off"
+msgstr "화질 개선: 끔"
+
+msgid "Upscaling (FSR)"
+msgstr "업스케일링 (FSR)"
+
+msgid "Low"
+msgstr "낮음"
+
+msgid "Medium"
+msgstr "보통"
+
+msgid "High"
+msgstr "높음"
+
+msgid "Frame Blending"
+msgstr "프레임 블렌딩"
+
+msgid "Motion Compensation"
+msgstr "모션 보정"
+
+msgid "Sharpening"
+msgstr "선명도"
+
+msgid "Noise Reduction"
+msgstr "노이즈 감소"
+
+msgid "Smooth Motion"
+msgstr "부드러운 모션"

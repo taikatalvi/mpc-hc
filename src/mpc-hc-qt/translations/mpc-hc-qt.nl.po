@@ -420,3 +420,39 @@ msgstr "de service gaf geen downloadlink terug"
 
 msgid "The subtitle file could not be saved."
 msgstr "Het ondertitelbestand kon niet worden opgeslagen."
+
+msgid "Enhancement"
+msgstr "Verbetering"
+
+msgid "Enhancement: On"
+msgstr "Verbetering: Aan"
+
+msgid "Enhancement: Off"
+msgstr "Verbetering: Uit"
+
+msgid "Upscaling (FSR)"
+msgstr "Opschaling (FSR)"
+
+msgid "Low"
+msgstr "Laag"
+
+msgid "Medium"
+msgstr "Gemiddeld"
+
+msgid "High"
+msgstr "Hoog"
+
+msgid "Frame Blending"
+msgstr "Framemenging"
+
+msgid "Motion Compensation"
+msgstr "Bewegingscompensatie"
+
+msgid "Sharpening"
+msgstr "Verscherping"
+
+msgid "Noise Reduction"
+msgstr "Ruisonderdrukking"
+
+msgid "Smooth Motion"
+msgstr "Vloeiende beweging"

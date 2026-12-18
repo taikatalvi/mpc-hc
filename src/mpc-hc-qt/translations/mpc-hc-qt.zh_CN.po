@@ -420,3 +420,39 @@ msgstr "服务未返回下载链接"
 
 msgid "The subtitle file could not be saved."
 msgstr "无法保存该字幕文件。"
+
+msgid "Enhancement"
+msgstr "画质增强"
+
+msgid "Enhancement: On"
+msgstr "画质增强：开"
+
+msgid "Enhancement: Off"
+msgstr "画质增强：关闭"
+
+msgid "Upscaling (FSR)"
+msgstr "超分辨率 (FSR)"
+
+msgid "Low"
+msgstr "低"
+
+msgid "Medium"
+msgstr "中"
+
+msgid "High"
+msgstr "高"
+
+msgid "Frame Blending"
+msgstr "帧混合"
+
+msgid "Motion Compensation"
+msgstr "运动补偿"
+
+msgid "Sharpening"
+msgstr "锐化"
+
+msgid "Noise Reduction"
+msgstr "降噪"
+
+msgid "Smooth Motion"
+msgstr "平滑运动"

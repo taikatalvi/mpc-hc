@@ -420,3 +420,39 @@ msgstr "хезмәт йөкләү сылтамасын кайтармады"
 
 msgid "The subtitle file could not be saved."
 msgstr "Субтитр файлын саклап булмады."
+
+msgid "Enhancement"
+msgstr "Яхшырту"
+
+msgid "Enhancement: On"
+msgstr "Яхшырту: кабызылган"
+
+msgid "Enhancement: Off"
+msgstr "Яхшырту: сүндерелгән"
+
+msgid "Upscaling (FSR)"
+msgstr "Масштаблау (FSR)"
+
+msgid "Low"
+msgstr "Түбән"
+
+msgid "Medium"
+msgstr "Урта"
+
+msgid "High"
+msgstr "Югары"
+
+msgid "Frame Blending"
+msgstr "Кадрларны кушу"
+
+msgid "Motion Compensation"
+msgstr "Хәрәкәтне компенсацияләү"
+
+msgid "Sharpening"
+msgstr "Ачыклык"
+
+msgid "Noise Reduction"
+msgstr "Шау-шуны киметү"
+
+msgid "Smooth Motion"
+msgstr "Шома хәрәкәт"

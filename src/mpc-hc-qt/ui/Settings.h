@@ -66,7 +66,14 @@ struct Settings {
 
     // Video
     int deinterlace = 1; // 0: off, 1: auto, 2: always
-    int resizer = 1;     // 0: bilinear, 1: bicubic
+    int resizer = 1;     // 0: bilinear, 1: bicubic, 2: FSR 1.0 (EASU)
+
+    // Enhancement: one switch for a set of picture improvements
+    bool enhance = false;
+    bool enhanceUpscale = true; // edge adaptive upscaling
+    int enhanceSharpen = 2;     // 0: off, 1: low, 2: medium, 3: high
+    int enhanceDenoise = 0;     // 0: off, 1: low, 2: medium, 3: high
+    int enhanceMotion = 0;      // 0: off, 1: frame blending, 2: motion compensation
     bool limitedOutput = false;
     int brightness = 0;
     int contrast = 0;
@@ -238,6 +245,11 @@ struct Settings {
         boost = s.value("audio/boost", boost).toInt();
         deinterlace = s.value("video/deinterlace", deinterlace).toInt();
         resizer = s.value("video/resizer", resizer).toInt();
+        enhance = s.value("enhancement/enabled", enhance).toBool();
+        enhanceUpscale = s.value("enhancement/upscale", enhanceUpscale).toBool();
+        enhanceSharpen = s.value("enhancement/sharpen", enhanceSharpen).toInt();
+        enhanceDenoise = s.value("enhancement/denoise", enhanceDenoise).toInt();
+        enhanceMotion = s.value("enhancement/motion", enhanceMotion).toInt();
         limitedOutput = s.value("video/limitedOutput", limitedOutput).toBool();
         brightness = s.value("video/brightness", brightness).toInt();
         contrast = s.value("video/contrast", contrast).toInt();
@@ -320,6 +332,11 @@ struct Settings {
         s.setValue("audio/boost", boost);
         s.setValue("video/deinterlace", deinterlace);
         s.setValue("video/resizer", resizer);
+        s.setValue("enhancement/enabled", enhance);
+        s.setValue("enhancement/upscale", enhanceUpscale);
+        s.setValue("enhancement/sharpen", enhanceSharpen);
+        s.setValue("enhancement/denoise", enhanceDenoise);
+        s.setValue("enhancement/motion", enhanceMotion);
         s.setValue("video/limitedOutput", limitedOutput);
         s.setValue("video/brightness", brightness);
         s.setValue("video/contrast", contrast);

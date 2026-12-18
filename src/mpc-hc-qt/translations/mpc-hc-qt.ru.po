@@ -421,3 +421,38 @@ msgstr "сервис не вернул ссылку для загрузки"
 msgid "The subtitle file could not be saved."
 msgstr "Не удалось сохранить файл субтитров."
 
+msgid "Enhancement"
+msgstr "Улучшение"
+
+msgid "Enhancement: On"
+msgstr "Улучшение: вкл."
+
+msgid "Enhancement: Off"
+msgstr "Улучшение: выкл."
+
+msgid "Upscaling (FSR)"
+msgstr "Апскейл (FSR)"
+
+msgid "Low"
+msgstr "Слабо"
+
+msgid "Medium"
+msgstr "Средне"
+
+msgid "High"
+msgstr "Сильно"
+
+msgid "Frame Blending"
+msgstr "Смешивание кадров"
+
+msgid "Motion Compensation"
+msgstr "Компенсация движения"
+
+msgid "Sharpening"
+msgstr "Резкость"
+
+msgid "Noise Reduction"
+msgstr "Шумоподавление"
+
+msgid "Smooth Motion"
+msgstr "Плавность движения"

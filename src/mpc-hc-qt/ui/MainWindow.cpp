@@ -687,7 +687,8 @@ void MainWindow::createActions()
         m_settings.deinterlace = value;
         applyEngineSettings();
     });
-    makeGroup(m_resizerGroup, { { "video.resizerBilinear", tr("Bilinear") }, { "video.resizerBicubic", tr("Bicubic") } },
+    makeGroup(m_resizerGroup, { { "video.resizerBilinear", tr("Bilinear") }, { "video.resizerBicubic", tr("Bicubic") },
+                                { "video.resizerFsr", QStringLiteral("FSR 1.0 (EASU)") } },
               m_settings.resizer, [this](int value) {
         m_settings.resizer = value;
         applyEngineSettings();
@@ -696,6 +697,36 @@ void MainWindow::createActions()
               m_settings.limitedOutput ? 1 : 0, [this](int value) {
         m_settings.limitedOutput = value == 1;
         applyEngineSettings();
+    });
+
+    // Enhancement
+    addCommand("enhance.toggle", tr("Enhancement"), K(Qt::CTRL | Qt::SHIFT | Qt::Key_E), [this] {
+        m_settings.enhance = !m_settings.enhance;
+        command(QStringLiteral("enhance.toggle"))->setChecked(m_settings.enhance);
+        applyEnhancement();
+        osd(m_settings.enhance ? tr("Enhancement: On") : tr("Enhancement: Off"));
+    }, true)->setChecked(m_settings.enhance);
+    addCommand("enhance.upscale", tr("Upscaling (FSR)"), K(), [this] {
+        m_settings.enhanceUpscale = !m_settings.enhanceUpscale;
+        applyEnhancement();
+    }, true)->setChecked(m_settings.enhanceUpscale);
+    makeGroup(m_sharpenGroup, { { "enhance.sharpen0", tr("Off") }, { "enhance.sharpen1", tr("Low") },
+                                { "enhance.sharpen2", tr("Medium") }, { "enhance.sharpen3", tr("High") } },
+              std::clamp(m_settings.enhanceSharpen, 0, 3), [this](int value) {
+        m_settings.enhanceSharpen = value;
+        applyEnhancement();
+    });
+    makeGroup(m_denoiseGroup, { { "enhance.denoise0", tr("Off") }, { "enhance.denoise1", tr("Low") },
+                                { "enhance.denoise2", tr("Medium") }, { "enhance.denoise3", tr("High") } },
+              std::clamp(m_settings.enhanceDenoise, 0, 3), [this](int value) {
+        m_settings.enhanceDenoise = value;
+        applyEnhancement();
+    });
+    makeGroup(m_motionGroup, { { "enhance.motion0", tr("Off") }, { "enhance.motion1", tr("Frame Blending") },
+                               { "enhance.motion2", tr("Motion Compensation") } },
+              std::clamp(m_settings.enhanceMotion, 0, 2), [this](int value) {
+        m_settings.enhanceMotion = value;
+        applyEnhancement();
     });
 
     addCommand("shaders.select", tr("&Select Shaders..."), K(), [this] { selectShaders(); });
@@ -967,6 +998,13 @@ void MainWindow::createMenus()
     m_shaderMenu = m_playMenu->addMenu(tr("S&haders"));
     connect(m_shaderMenu, &QMenu::aboutToShow, this, &MainWindow::updateShaderMenu);
     updateShaderMenu();
+    QMenu* enhancement = m_playMenu->addMenu(tr("Enhancement"));
+    enhancement->addAction(cmd("enhance.toggle"));
+    enhancement->addSeparator();
+    enhancement->addAction(cmd("enhance.upscale"));
+    enhancement->addMenu(tr("Sharpening"))->addActions(m_sharpenGroup->actions());
+    enhancement->addMenu(tr("Noise Reduction"))->addActions(m_denoiseGroup->actions());
+    enhancement->addMenu(tr("Smooth Motion"))->addActions(m_motionGroup->actions());
     QMenu* afterPlayback = m_playMenu->addMenu(tr("Af&ter Playback"));
     afterPlayback->addActions(m_afterPlaybackGroup->actions());
 
@@ -1431,6 +1469,8 @@ void MainWindow::onMediaOpened()
         }
     }
 
+    // The motion filter depends on the frame rate and size of the video.
+    applyEnhancement();
     updateTitle();
     updateInfoPanel();
     if (m_core->hasVideo()) {
@@ -2158,15 +2198,14 @@ void MainWindow::applyEngineSettings()
     m_core->setAudioBoost(m_settings.boost / 100.0);
     m_core->setMultichannelAudio(m_settings.multichannel);
     m_video->setColorControls(m_settings.brightness, m_settings.contrast, m_settings.hue, m_settings.saturation);
-    m_video->setResizer(m_settings.resizer);
     m_video->setLimitedOutput(m_settings.limitedOutput);
-    m_core->setVideoFilters(m_settings.videoFilters);
+    applyEnhancement();
     m_core->setAudioFilters(m_settings.audioFilters);
     m_core->setChannelMapping(m_settings.channelMapping, m_settings.mappingLeft, m_settings.mappingRight);
 
     if (m_deinterlaceGroup) {
         m_deinterlaceGroup->actions().at(std::clamp(m_settings.deinterlace, 0, 2))->setChecked(true);
-        m_resizerGroup->actions().at(std::clamp(m_settings.resizer, 0, 1))->setChecked(true);
+        m_resizerGroup->actions().at(std::clamp(m_settings.resizer, 0, 2))->setChecked(true);
         m_rangeGroup->actions().at(m_settings.limitedOutput ? 1 : 0)->setChecked(true);
         command(QStringLiteral("audio.normalize"))->setChecked(m_settings.normalize);
         command(QStringLiteral("audio.customMapping"))->setChecked(m_settings.channelMapping);
@@ -2224,8 +2263,62 @@ void MainWindow::applyShaders()
         }
         return result;
     };
-    m_video->setShaders(sources(m_settings.shadersPre), sources(m_settings.shadersPost));
+    QList<VideoWidget::ShaderSource> postResize = sources(m_settings.shadersPost);
+    if (m_settings.enhance && m_settings.enhanceSharpen > 0) {
+        // The sharpening pass of the enhancement runs after everything else.
+        static const char* const levels[] = { "0.4", "0.7", "1.0" };
+        const QString code = Shaders::load(QStringLiteral("Sharpen (FSR RCAS)"));
+        if (!code.isEmpty()) {
+            postResize.append({ QStringLiteral("Enhancement"),
+                                QStringLiteral("#define SHARPNESS %1\n").arg(QLatin1String(levels[std::clamp(m_settings.enhanceSharpen, 1, 3) - 1])) + code });
+        }
+    }
+    m_video->setShaders(sources(m_settings.shadersPre), postResize);
     m_video->setShadersEnabled(m_settings.shadersPreEnabled, m_settings.shadersPostEnabled);
+}
+
+// FFmpeg filters of the enhancement for the video that is open.
+QString MainWindow::enhancementFilters() const
+{
+    QStringList filters;
+    if (!m_settings.enhance) {
+        return QString();
+    }
+    static const char* const denoise[] = { "hqdn3d=2:1.5:3:2.25", "hqdn3d=4:3:6:4.5", "hqdn3d=8:6:12:9" };
+    if (m_settings.enhanceDenoise > 0) {
+        filters << QString::fromLatin1(denoise[std::clamp(m_settings.enhanceDenoise, 1, 3) - 1]);
+    }
+    // Smooth motion: raise the frame rate to that of the screen (60 at most).
+    const double sourceRate = m_core->isOpen() ? m_core->frameRate() : 0.0;
+    const QScreen* display = screen();
+    const double target = std::min(display ? display->refreshRate() : 60.0, 60.0);
+    if (m_settings.enhanceMotion > 0 && sourceRate > 1.0 && target >= sourceRate * 1.3) {
+        const QString rate = QString::number(target, 'f', 3);
+        const QSize size = m_core->videoSize();
+        // Motion estimation runs on the CPU and only keeps up with small
+        // pictures; larger ones get the blended frames instead.
+        if (m_settings.enhanceMotion == 2 && size.width() * size.height() <= 720 * 576) {
+            filters << QStringLiteral("minterpolate=fps=%1:mi_mode=mci:mc_mode=obmc:me_mode=bilat:me=epzs:search_param=16").arg(rate);
+        } else {
+            filters << QStringLiteral("framerate=fps=%1").arg(rate);
+        }
+    }
+    return filters.join(QLatin1Char(','));
+}
+
+// Applies the enhancement on top of the user's own resizer, filters and
+// shaders (or removes it again).
+void MainWindow::applyEnhancement()
+{
+    QStringList filters;
+    for (const QString& chain : { enhancementFilters(), m_settings.videoFilters }) {
+        if (!chain.isEmpty()) {
+            filters << chain;
+        }
+    }
+    m_core->setVideoFilters(filters.join(QLatin1Char(',')));
+    m_video->setResizer(m_settings.enhance && m_settings.enhanceUpscale ? 2 : m_settings.resizer);
+    applyShaders();
 }
 
 void MainWindow::selectShaders()

@@ -420,3 +420,39 @@ msgstr "ծառայությունը ներբեռնման հղում չվերադ�
 
 msgid "The subtitle file could not be saved."
 msgstr "Տողագրի ֆայլը հնարավոր չեղավ պահել։"
+
+msgid "Enhancement"
+msgstr "Բարելավում"
+
+msgid "Enhancement: On"
+msgstr "Բարելավում՝ միացված"
+
+msgid "Enhancement: Off"
+msgstr "Բարելավում՝ անջատված"
+
+msgid "Upscaling (FSR)"
+msgstr "Մեծացում (FSR)"
+
+msgid "Low"
+msgstr "Ցածր"
+
+msgid "Medium"
+msgstr "Միջին"
+
+msgid "High"
+msgstr "Բարձր"
+
+msgid "Frame Blending"
+msgstr "Կադրերի խառնում"
+
+msgid "Motion Compensation"
+msgstr "Շարժման փոխհատուցում"
+
+msgid "Sharpening"
+msgstr "Սրացում"
+
+msgid "Noise Reduction"
+msgstr "Աղմուկի նվազեցում"
+
+msgid "Smooth Motion"
+msgstr "Սահուն շարժում"

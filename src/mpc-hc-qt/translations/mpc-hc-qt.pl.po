@@ -420,3 +420,39 @@ msgstr "usługa nie zwróciła linku do pobrania"
 
 msgid "The subtitle file could not be saved."
 msgstr "Nie można zapisać pliku napisów."
+
+msgid "Enhancement"
+msgstr "Ulepszanie"
+
+msgid "Enhancement: On"
+msgstr "Ulepszanie: włączone"
+
+msgid "Enhancement: Off"
+msgstr "Ulepszanie: wyłączone"
+
+msgid "Upscaling (FSR)"
+msgstr "Skalowanie w górę (FSR)"
+
+msgid "Low"
+msgstr "Niski"
+
+msgid "Medium"
+msgstr "Średni"
+
+msgid "High"
+msgstr "Wysoki"
+
+msgid "Frame Blending"
+msgstr "Mieszanie klatek"
+
+msgid "Motion Compensation"
+msgstr "Kompensacja ruchu"
+
+msgid "Sharpening"
+msgstr "Wyostrzanie"
+
+msgid "Noise Reduction"
+msgstr "Redukcja szumów"
+
+msgid "Smooth Motion"
+msgstr "Płynny ruch"

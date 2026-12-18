@@ -420,3 +420,39 @@ msgstr "hizmet bir indirme bağlantısı döndürmedi"
 
 msgid "The subtitle file could not be saved."
 msgstr "Altyazı dosyası kaydedilemedi."
+
+msgid "Enhancement"
+msgstr "İyileştirme"
+
+msgid "Enhancement: On"
+msgstr "İyileştirme: Açık"
+
+msgid "Enhancement: Off"
+msgstr "İyileştirme: Kapalı"
+
+msgid "Upscaling (FSR)"
+msgstr "Yükseltme (FSR)"
+
+msgid "Low"
+msgstr "Düşük"
+
+msgid "Medium"
+msgstr "Orta"
+
+msgid "High"
+msgstr "Yüksek"
+
+msgid "Frame Blending"
+msgstr "Kare Karıştırma"
+
+msgid "Motion Compensation"
+msgstr "Hareket Telafisi"
+
+msgid "Sharpening"
+msgstr "Keskinleştirme"
+
+msgid "Noise Reduction"
+msgstr "Gürültü Azaltma"
+
+msgid "Smooth Motion"
+msgstr "Akıcı Hareket"

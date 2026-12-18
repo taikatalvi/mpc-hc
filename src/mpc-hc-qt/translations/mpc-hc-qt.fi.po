@@ -420,3 +420,39 @@ msgstr "palvelu ei palauttanut latauslinkkiä"
 
 msgid "The subtitle file could not be saved."
 msgstr "Tekstitystiedostoa ei voitu tallentaa."
+
+msgid "Enhancement"
+msgstr "Parannus"
+
+msgid "Enhancement: On"
+msgstr "Parannus: päällä"
+
+msgid "Enhancement: Off"
+msgstr "Parannus: pois"
+
+msgid "Upscaling (FSR)"
+msgstr "Skaalaus ylös (FSR)"
+
+msgid "Low"
+msgstr "Matala"
+
+msgid "Medium"
+msgstr "Keskitaso"
+
+msgid "High"
+msgstr "Korkea"
+
+msgid "Frame Blending"
+msgstr "Kehysten sekoitus"
+
+msgid "Motion Compensation"
+msgstr "Liikkeenkompensointi"
+
+msgid "Sharpening"
+msgstr "Terävöinti"
+
+msgid "Noise Reduction"
+msgstr "Kohinanvaimennus"
+
+msgid "Smooth Motion"
+msgstr "Tasainen liike"

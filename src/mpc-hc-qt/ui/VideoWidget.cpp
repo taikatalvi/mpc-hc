@@ -60,13 +60,130 @@ void main()
     const char* kSampleFunction = R"(
 in vec2 uv;
 out vec4 fragColor;
-uniform int resizer;     // 0: bilinear, 1: bicubic (Catmull-Rom)
+uniform int resizer;     // 0: bilinear, 1: bicubic (Catmull-Rom), 2: edge adaptive (FSR EASU)
+
+// Edge adaptive spatial upsampling: the EASU pass of AMD FidelityFX Super
+// Resolution 1.0 (Copyright (c) 2021 Advanced Micro Devices, Inc., MIT
+// license), rewritten for GLSL 3.30. Twelve texels around the sample are
+// combined with a Lanczos like kernel that is stretched along the local edge.
+float easuLuma(vec3 c)
+{
+    return c.b * 0.5 + (c.r * 0.5 + c.g);
+}
+
+void easuSet(inout vec2 dir, inout float len, float w, float lA, float lB, float lC, float lD, float lE)
+{
+    //   a
+    // b c d
+    //   e
+    float dc = lD - lC;
+    float cb = lC - lB;
+    float lenX = 1.0 / max(max(abs(dc), abs(cb)), 1e-5);
+    float dirX = lD - lB;
+    dir.x += dirX * w;
+    lenX = clamp(abs(dirX) * lenX, 0.0, 1.0);
+    len += lenX * lenX * w;
+
+    float ec = lE - lC;
+    float ca = lC - lA;
+    float lenY = 1.0 / max(max(abs(ec), abs(ca)), 1e-5);
+    float dirY = lE - lA;
+    dir.y += dirY * w;
+    lenY = clamp(abs(dirY) * lenY, 0.0, 1.0);
+    len += lenY * lenY * w;
+}
+
+void easuTap(inout vec3 color, inout float weight, vec2 offset, vec2 dir, vec2 len, float lobe, float clip, vec3 c)
+{
+    vec2 v = vec2(offset.x * dir.x + offset.y * dir.y, offset.x * (-dir.y) + offset.y * dir.x) * len;
+    float d2 = min(dot(v, v), clip);
+    float wB = 0.4 * d2 - 1.0;
+    float wA = lobe * d2 - 1.0;
+    wB *= wB;
+    wA *= wA;
+    wB = 1.5625 * wB - 0.5625;
+    float w = wB * wA;
+    color += c * w;
+    weight += w;
+}
+
+vec4 sampleEasu(sampler2D tex, vec2 coord, vec2 size)
+{
+    vec2 position = coord * size - 0.5;
+    vec2 base = floor(position);
+    vec2 pp = position - base;
+    //   b c
+    // e f g h
+    // i j k l
+    //   n o
+#define EASU_FETCH(x, y) texture(tex, (base + vec2(float(x) + 0.5, float(y) + 0.5)) / size).rgb
+    vec3 b = EASU_FETCH(0, -1);
+    vec3 c = EASU_FETCH(1, -1);
+    vec3 e = EASU_FETCH(-1, 0);
+    vec3 f = EASU_FETCH(0, 0);
+    vec3 g = EASU_FETCH(1, 0);
+    vec3 h = EASU_FETCH(2, 0);
+    vec3 i = EASU_FETCH(-1, 1);
+    vec3 j = EASU_FETCH(0, 1);
+    vec3 k = EASU_FETCH(1, 1);
+    vec3 l = EASU_FETCH(2, 1);
+    vec3 n = EASU_FETCH(0, 2);
+    vec3 o = EASU_FETCH(1, 2);
+#undef EASU_FETCH
+    float bL = easuLuma(b), cL = easuLuma(c), eL = easuLuma(e), fL = easuLuma(f);
+    float gL = easuLuma(g), hL = easuLuma(h), iL = easuLuma(i), jL = easuLuma(j);
+    float kL = easuLuma(k), lL = easuLuma(l), nL = easuLuma(n), oL = easuLuma(o);
+
+    // Direction and strength of the edge, weighted like a bilinear sample.
+    vec2 dir = vec2(0.0);
+    float len = 0.0;
+    easuSet(dir, len, (1.0 - pp.x) * (1.0 - pp.y), bL, eL, fL, gL, jL);
+    easuSet(dir, len, pp.x * (1.0 - pp.y), cL, fL, gL, hL, kL);
+    easuSet(dir, len, (1.0 - pp.x) * pp.y, fL, iL, jL, kL, nL);
+    easuSet(dir, len, pp.x * pp.y, gL, jL, kL, lL, oL);
+
+    float dirR = dot(dir, dir);
+    if (dirR < 1.0 / 32768.0) {
+        dir = vec2(1.0, 0.0);
+    } else {
+        dir *= inversesqrt(dirR);
+    }
+    len = len * 0.5;
+    len *= len;
+    float stretch = dot(dir, dir) / max(abs(dir.x), abs(dir.y));
+    vec2 len2 = vec2(1.0 + (stretch - 1.0) * len, 1.0 - 0.5 * len);
+    float lobe = 0.5 + ((0.25 - 0.04) - 0.5) * len;
+    float clip = 1.0 / lobe;
+
+    vec3 color = vec3(0.0);
+    float weight = 0.0;
+    easuTap(color, weight, vec2(0.0, -1.0) - pp, dir, len2, lobe, clip, b);
+    easuTap(color, weight, vec2(1.0, -1.0) - pp, dir, len2, lobe, clip, c);
+    easuTap(color, weight, vec2(-1.0, 1.0) - pp, dir, len2, lobe, clip, i);
+    easuTap(color, weight, vec2(0.0, 1.0) - pp, dir, len2, lobe, clip, j);
+    easuTap(color, weight, vec2(0.0, 0.0) - pp, dir, len2, lobe, clip, f);
+    easuTap(color, weight, vec2(-1.0, 0.0) - pp, dir, len2, lobe, clip, e);
+    easuTap(color, weight, vec2(1.0, 1.0) - pp, dir, len2, lobe, clip, k);
+    easuTap(color, weight, vec2(2.0, 1.0) - pp, dir, len2, lobe, clip, l);
+    easuTap(color, weight, vec2(2.0, 0.0) - pp, dir, len2, lobe, clip, h);
+    easuTap(color, weight, vec2(1.0, 0.0) - pp, dir, len2, lobe, clip, g);
+    easuTap(color, weight, vec2(1.0, 2.0) - pp, dir, len2, lobe, clip, o);
+    easuTap(color, weight, vec2(0.0, 2.0) - pp, dir, len2, lobe, clip, n);
+
+    // The result may not leave the range of the four nearest texels.
+    vec3 low = min(min(f, g), min(j, k));
+    vec3 high = max(max(f, g), max(j, k));
+    return vec4(min(high, max(low, color / weight)), 1.0);
+}
 
 // Catmull-Rom filtering with nine bilinear taps.
 vec4 sampleTex(sampler2D tex, vec2 coord, vec2 size)
 {
     if (resizer == 0) {
         return texture(tex, coord);
+    }
+    if (resizer == 2) {
+        return sampleEasu(tex, coord, size);
     }
     vec2 samplePos = coord * size;
     vec2 texPos1 = floor(samplePos - 0.5) + 0.5;
@@ -318,7 +435,7 @@ void VideoWidget::setColorControls(int brightness, int contrast, int hue, int sa
 
 void VideoWidget::setResizer(int resizer)
 {
-    m_resizer = resizer == 1 ? 1 : 0;
+    m_resizer = std::clamp(resizer, 0, 2);
     update();
 }
 
@@ -475,7 +592,7 @@ QImage VideoWidget::processImage(const QImage& image, QSize targetSize)
     }
     if (ensureTarget(m_targets[2], targetSize.width(), targetSize.height())) {
         bindTarget(m_targets[2]);
-        drawScaled(*current, m_resizer, false, false);
+        drawScaled(*current, m_resizer == 2 && targetSize.width() <= current->width ? 1 : m_resizer, false, false);
         current = &m_targets[2];
         if (post) {
             current = runShaders(m_postShaders, current, &m_targets[2]);
@@ -560,19 +677,20 @@ void VideoWidget::initializeGL()
 
     m_videoProgram = new QOpenGLShaderProgram;
     m_videoProgram->addShaderFromSourceCode(QOpenGLShader::Vertex, header + kVertexShader);
-    m_videoProgram->addShaderFromSourceCode(QOpenGLShader::Fragment, header + kSampleFunction + kVideoFragmentShader);
+    const QList<QByteArray> fragments = builtinFragmentShaders(m_isGles);
+    m_videoProgram->addShaderFromSourceCode(QOpenGLShader::Fragment, fragments[0]);
     m_videoProgram->bindAttributeLocation("position", 0);
     m_videoProgram->link();
 
     m_scaleProgram = new QOpenGLShaderProgram;
     m_scaleProgram->addShaderFromSourceCode(QOpenGLShader::Vertex, header + kVertexShader);
-    m_scaleProgram->addShaderFromSourceCode(QOpenGLShader::Fragment, header + kSampleFunction + kScaleFragmentShader);
+    m_scaleProgram->addShaderFromSourceCode(QOpenGLShader::Fragment, fragments[1]);
     m_scaleProgram->bindAttributeLocation("position", 0);
     m_scaleProgram->link();
 
     m_overlayProgram = new QOpenGLShaderProgram;
     m_overlayProgram->addShaderFromSourceCode(QOpenGLShader::Vertex, header + kVertexShader);
-    m_overlayProgram->addShaderFromSourceCode(QOpenGLShader::Fragment, header + kOverlayFragmentShader);
+    m_overlayProgram->addShaderFromSourceCode(QOpenGLShader::Fragment, fragments[2]);
     m_overlayProgram->bindAttributeLocation("position", 0);
     m_overlayProgram->link();
 
@@ -876,7 +994,7 @@ void VideoWidget::drawVideo(const QRectF& rect)
     glViewport(int(rect.x()), windowH - int(rect.y()) - int(rect.height()), int(rect.width()), int(rect.height()));
 
     setVideoUniforms();
-    m_videoProgram->setUniformValue("resizer", m_resizer);
+    m_videoProgram->setUniformValue("resizer", std::min(m_resizer, 1));
     if (m_limitedOutput) {
         m_videoProgram->setUniformValue("outputRange", 219.0f / 255.0f, 16.0f / 255.0f);
     } else {
@@ -889,6 +1007,14 @@ void VideoWidget::drawVideo(const QRectF& rect)
     glDrawArrays(GL_TRIANGLE_STRIP, 0, 4);
     glBindVertexArray(0);
     m_videoProgram->release();
+}
+
+QList<QByteArray> VideoWidget::builtinFragmentShaders(bool gles)
+{
+    const QByteArray header = gles ? QByteArray("#version 300 es\nprecision highp float;\n")
+                              : QByteArray("#version 330 core\n");
+    return { header + kSampleFunction + kVideoFragmentShader, header + kSampleFunction + kScaleFragmentShader,
+             header + kOverlayFragmentShader };
 }
 
 QByteArray VideoWidget::shaderSource(const QString& code, bool gles)
@@ -1037,7 +1163,13 @@ bool VideoWidget::drawVideoShaded(const QRectF& rect)
     };
     const bool pre = active(m_preShaders, m_preEnabled);
     const bool post = active(m_postShaders, m_postEnabled);
-    if (!pre && !post) {
+    // The edge adaptive scaler works on RGB and only makes sense when the
+    // picture is enlarged; otherwise the bicubic filter takes its place.
+    const bool rotated = rotation() == 90 || rotation() == 270;
+    const double enlargement = rect.width() / std::max(rotated ? m_planes[0].height : m_planes[0].width, 1);
+    const bool easu = m_resizer == 2 && enlargement > 1.05;
+    const int scaler = easu ? 2 : std::min(m_resizer, 1);
+    if (!pre && !post && !easu) {
         return false;
     }
     const int sourceW = std::min(m_planes[0].width, m_maxTextureSize);
@@ -1051,7 +1183,7 @@ bool VideoWidget::drawVideoShaded(const QRectF& rect)
     bindTarget(m_targets[0]);
     setVideoUniforms();
     // At a 1:1 mapping the bicubic filter only affects the chroma planes.
-    m_videoProgram->setUniformValue("resizer", m_resizer);
+    m_videoProgram->setUniformValue("resizer", std::min(m_resizer, 1));
     m_videoProgram->setUniformValue("outputRange", 1.0f, 0.0f);
     setRotation(m_videoProgram, 0);
     m_videoProgram->setUniformValue("flipY", 0.0f);
@@ -1070,7 +1202,7 @@ bool VideoWidget::drawVideoShaded(const QRectF& rect)
         const int outputH = std::max(int(rect.height() * limit), 1);
         if (ensureTarget(m_targets[2], outputW, outputH)) {
             bindTarget(m_targets[2]);
-            drawScaled(*result, m_resizer, true, false);
+            drawScaled(*result, scaler, true, false);
             result = runShaders(m_postShaders, &m_targets[2], &m_targets[2]);
         }
     }
@@ -1079,7 +1211,7 @@ bool VideoWidget::drawVideoShaded(const QRectF& rect)
     glBindFramebuffer(GL_FRAMEBUFFER, defaultFramebufferObject());
     glViewport(int(rect.x()), windowH - int(rect.y()) - int(rect.height()), int(rect.width()), int(rect.height()));
     const bool scaled = result == &m_targets[2] || result == &m_targets[3];
-    drawScaled(*result, scaled ? 0 : m_resizer, !scaled, true);
+    drawScaled(*result, scaled ? 0 : scaler, !scaled, true);
     glBindVertexArray(0);
     return true;
 }

@@ -420,3 +420,39 @@ msgstr "perkhidmatan tidak memulangkan pautan muat turun"
 
 msgid "The subtitle file could not be saved."
 msgstr "Fail sari kata tidak dapat disimpan."
+
+msgid "Enhancement"
+msgstr "Peningkatan"
+
+msgid "Enhancement: On"
+msgstr "Peningkatan: Hidup"
+
+msgid "Enhancement: Off"
+msgstr "Peningkatan: Mati"
+
+msgid "Upscaling (FSR)"
+msgstr "Penskalaan Atas (FSR)"
+
+msgid "Low"
+msgstr "Rendah"
+
+msgid "Medium"
+msgstr "Sederhana"
+
+msgid "High"
+msgstr "Tinggi"
+
+msgid "Frame Blending"
+msgstr "Campuran Bingkai"
+
+msgid "Motion Compensation"
+msgstr "Pampasan Gerakan"
+
+msgid "Sharpening"
+msgstr "Penajaman"
+
+msgid "Noise Reduction"
+msgstr "Pengurangan Hingar"
+
+msgid "Smooth Motion"
+msgstr "Gerakan Lancar"

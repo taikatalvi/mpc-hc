@@ -420,3 +420,39 @@ msgstr "บริการไม่ส่งลิงก์ดาวน์โห
 
 msgid "The subtitle file could not be saved."
 msgstr "ไม่สามารถบันทึกไฟล์คำบรรยายได้"
+
+msgid "Enhancement"
+msgstr "การปรับปรุงภาพ"
+
+msgid "Enhancement: On"
+msgstr "การปรับปรุงภาพ: เปิด"
+
+msgid "Enhancement: Off"
+msgstr "การปรับปรุงภาพ: ปิด"
+
+msgid "Upscaling (FSR)"
+msgstr "การอัปสเกล (FSR)"
+
+msgid "Low"
+msgstr "ต่ำ"
+
+msgid "Medium"
+msgstr "กลาง"
+
+msgid "High"
+msgstr "สูง"
+
+msgid "Frame Blending"
+msgstr "การผสมเฟรม"
+
+msgid "Motion Compensation"
+msgstr "การชดเชยการเคลื่อนไหว"
+
+msgid "Sharpening"
+msgstr "การเพิ่มความคมชัด"
+
+msgid "Noise Reduction"
+msgstr "การลดสัญญาณรบกวน"
+
+msgid "Smooth Motion"
+msgstr "การเคลื่อนไหวนุ่มนวล"

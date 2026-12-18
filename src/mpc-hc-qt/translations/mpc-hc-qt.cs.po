@@ -420,3 +420,39 @@ msgstr "služba nevrátila odkaz ke stažení"
 
 msgid "The subtitle file could not be saved."
 msgstr "Soubor titulků nelze uložit."
+
+msgid "Enhancement"
+msgstr "Vylepšení"
+
+msgid "Enhancement: On"
+msgstr "Vylepšení: zapnuto"
+
+msgid "Enhancement: Off"
+msgstr "Vylepšení: vypnuto"
+
+msgid "Upscaling (FSR)"
+msgstr "Zvětšení rozlišení (FSR)"
+
+msgid "Low"
+msgstr "Nízká"
+
+msgid "Medium"
+msgstr "Střední"
+
+msgid "High"
+msgstr "Vysoká"
+
+msgid "Frame Blending"
+msgstr "Prolínání snímků"
+
+msgid "Motion Compensation"
+msgstr "Kompenzace pohybu"
+
+msgid "Sharpening"
+msgstr "Zostření"
+
+msgid "Noise Reduction"
+msgstr "Redukce šumu"
+
+msgid "Smooth Motion"
+msgstr "Plynulý pohyb"

@@ -66,7 +66,7 @@ public:
     // Picture controls: brightness, contrast, saturation in -100..100,
     // hue in -180..180 degrees.
     void setColorControls(int brightness, int contrast, int hue, int saturation);
-    // 0: bilinear, 1: bicubic
+    // 0: bilinear, 1: bicubic, 2: edge adaptive upscaling (FSR 1.0 EASU)
     void setResizer(int resizer);
     // Output levels 16-235 instead of 0-255.
     void setLimitedOutput(bool limited);
@@ -82,6 +82,8 @@ public:
     };
     void setShaders(const QList<ShaderSource>& preResize, const QList<ShaderSource>& postResize);
     void setShadersEnabled(bool preResize, bool postResize);
+    // Fragment shaders of the renderer itself (conversion, scaling, overlays).
+    static QList<QByteArray> builtinFragmentShaders(bool gles);
     // Complete fragment shader for the code of a user shader.
     static QByteArray shaderSource(const QString& code, bool gles);
     // Compiler output of the shaders that failed to build (empty if none).

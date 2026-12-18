@@ -20,6 +20,8 @@
         <file alias="Letterbox.glsl">res/shaders/Letterbox.glsl</file>
         <file alias="Nightvision.glsl">res/shaders/Nightvision.glsl</file>
         <file alias="Procamp.glsl">res/shaders/Procamp.glsl</file>
+        <file alias="Sharpen (CAS).glsl">res/shaders/Sharpen (CAS).glsl</file>
+        <file alias="Sharpen (FSR RCAS).glsl">res/shaders/Sharpen (FSR RCAS).glsl</file>
         <file alias="Sharpen complex 2.glsl">res/shaders/Sharpen complex 2.glsl</file>
         <file alias="Sharpen complex.glsl">res/shaders/Sharpen complex.glsl</file>
         <file alias="Sharpen.glsl">res/shaders/Sharpen.glsl</file>

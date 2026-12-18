@@ -420,3 +420,39 @@ msgstr "o serviço não retornou nenhum link de download"
 
 msgid "The subtitle file could not be saved."
 msgstr "Não foi possível salvar o arquivo de legenda."
+
+msgid "Enhancement"
+msgstr "Aprimoramento"
+
+msgid "Enhancement: On"
+msgstr "Aprimoramento: Ligado"
+
+msgid "Enhancement: Off"
+msgstr "Aprimoramento: Desligado"
+
+msgid "Upscaling (FSR)"
+msgstr "Aumento de escala (FSR)"
+
+msgid "Low"
+msgstr "Baixo"
+
+msgid "Medium"
+msgstr "Médio"
+
+msgid "High"
+msgstr "Alto"
+
+msgid "Frame Blending"
+msgstr "Mesclagem de quadros"
+
+msgid "Motion Compensation"
+msgstr "Compensação de movimento"
+
+msgid "Sharpening"
+msgstr "Nitidez"
+
+msgid "Noise Reduction"
+msgstr "Redução de ruído"
+
+msgid "Smooth Motion"
+msgstr "Movimento suave"

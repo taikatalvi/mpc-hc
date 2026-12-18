@@ -420,3 +420,39 @@ msgstr "tjenesten returnerede intet downloadlink"
 
 msgid "The subtitle file could not be saved."
 msgstr "Undertekstfilen kunne ikke gemmes."
+
+msgid "Enhancement"
+msgstr "Forbedring"
+
+msgid "Enhancement: On"
+msgstr "Forbedring: Til"
+
+msgid "Enhancement: Off"
+msgstr "Forbedring: Fra"
+
+msgid "Upscaling (FSR)"
+msgstr "Opskalering (FSR)"
+
+msgid "Low"
+msgstr "Lav"
+
+msgid "Medium"
+msgstr "Mellem"
+
+msgid "High"
+msgstr "Høj"
+
+msgid "Frame Blending"
+msgstr "Billedblanding"
+
+msgid "Motion Compensation"
+msgstr "Bevægelseskompensation"
+
+msgid "Sharpening"
+msgstr "Skærpning"
+
+msgid "Noise Reduction"
+msgstr "Støjreduktion"
+
+msgid "Smooth Motion"
+msgstr "Jævn bevægelse"

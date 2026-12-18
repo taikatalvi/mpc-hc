@@ -420,3 +420,39 @@ msgstr "serviciul nu a returnat un link de descărcare"
 
 msgid "The subtitle file could not be saved."
 msgstr "Fișierul de subtitrări nu a putut fi salvat."
+
+msgid "Enhancement"
+msgstr "Îmbunătățire"
+
+msgid "Enhancement: On"
+msgstr "Îmbunătățire: Activată"
+
+msgid "Enhancement: Off"
+msgstr "Îmbunătățire: Dezactivată"
+
+msgid "Upscaling (FSR)"
+msgstr "Mărire a rezoluției (FSR)"
+
+msgid "Low"
+msgstr "Scăzut"
+
+msgid "Medium"
+msgstr "Mediu"
+
+msgid "High"
+msgstr "Ridicat"
+
+msgid "Frame Blending"
+msgstr "Amestecare de cadre"
+
+msgid "Motion Compensation"
+msgstr "Compensare a mișcării"
+
+msgid "Sharpening"
+msgstr "Claritate"
+
+msgid "Noise Reduction"
+msgstr "Reducere a zgomotului"
+
+msgid "Smooth Motion"
+msgstr "Mișcare fluidă"

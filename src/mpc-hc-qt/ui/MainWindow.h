@@ -132,6 +132,8 @@ private:
     void changeBoost(int delta);
     void applyEngineSettings();
     void applyShaders();
+    void applyEnhancement();
+    QString enhancementFilters() const;
     void openDevice();
     void downloadSubtitles();
     void selectShaders();
@@ -214,6 +216,9 @@ private:
     QActionGroup* m_deinterlaceGroup = nullptr;
     QActionGroup* m_resizerGroup = nullptr;
     QMenu* m_shaderMenu = nullptr;
+    QActionGroup* m_sharpenGroup = nullptr;
+    QActionGroup* m_denoiseGroup = nullptr;
+    QActionGroup* m_motionGroup = nullptr;
     QActionGroup* m_rangeGroup = nullptr;
 
     QTimer m_uiTimer;

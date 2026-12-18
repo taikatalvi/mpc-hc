@@ -420,3 +420,39 @@ msgstr "a szolgáltatás nem adott vissza letöltési hivatkozást"
 
 msgid "The subtitle file could not be saved."
 msgstr "A feliratfájl nem menthető."
+
+msgid "Enhancement"
+msgstr "Javítás"
+
+msgid "Enhancement: On"
+msgstr "Javítás: Be"
+
+msgid "Enhancement: Off"
+msgstr "Javítás: Ki"
+
+msgid "Upscaling (FSR)"
+msgstr "Felskálázás (FSR)"
+
+msgid "Low"
+msgstr "Alacsony"
+
+msgid "Medium"
+msgstr "Közepes"
+
+msgid "High"
+msgstr "Magas"
+
+msgid "Frame Blending"
+msgstr "Képkocka-keverés"
+
+msgid "Motion Compensation"
+msgstr "Mozgáskompenzáció"
+
+msgid "Sharpening"
+msgstr "Élesítés"
+
+msgid "Noise Reduction"
+msgstr "Zajcsökkentés"
+
+msgid "Smooth Motion"
+msgstr "Egyenletes mozgás"
