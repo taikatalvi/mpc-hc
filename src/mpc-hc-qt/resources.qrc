@@ -1,0 +1,31 @@
+<RCC>
+    <qresource prefix="/res">
+        <file alias="toolbar.svg">../mpc-hc/res/toolbar.svg</file>
+        <file alias="logo.png">../mpc-hc/res/logo.2.png</file>
+        <file alias="mpc-hc.png">res/mpc-hc.png</file>
+    </qresource>
+    <qresource prefix="/shaders">
+        <file alias="0-255 to 16-235.glsl">res/shaders/0-255 to 16-235.glsl</file>
+        <file alias="16-235 to 0-255 [SD].glsl">res/shaders/16-235 to 0-255 [SD].glsl</file>
+        <file alias="16-235 to 0-255 [SD][HD].glsl">res/shaders/16-235 to 0-255 [SD][HD].glsl</file>
+        <file alias="BT.601 to BT.709.glsl">res/shaders/BT.601 to BT.709.glsl</file>
+        <file alias="Contour.glsl">res/shaders/Contour.glsl</file>
+        <file alias="Deinterlace (blend).glsl">res/shaders/Deinterlace (blend).glsl</file>
+        <file alias="Denoise.glsl">res/shaders/Denoise.glsl</file>
+        <file alias="Edge sharpen.glsl">res/shaders/Edge sharpen.glsl</file>
+        <file alias="Emboss.glsl">res/shaders/Emboss.glsl</file>
+        <file alias="Grayscale.glsl">res/shaders/Grayscale.glsl</file>
+        <file alias="Invert.glsl">res/shaders/Invert.glsl</file>
+        <file alias="LCD angle correction.glsl">res/shaders/LCD angle correction.glsl</file>
+        <file alias="Letterbox.glsl">res/shaders/Letterbox.glsl</file>
+        <file alias="Nightvision.glsl">res/shaders/Nightvision.glsl</file>
+        <file alias="Procamp.glsl">res/shaders/Procamp.glsl</file>
+        <file alias="Sharpen complex 2.glsl">res/shaders/Sharpen complex 2.glsl</file>
+        <file alias="Sharpen complex.glsl">res/shaders/Sharpen complex.glsl</file>
+        <file alias="Sharpen.glsl">res/shaders/Sharpen.glsl</file>
+        <file alias="Sphere.glsl">res/shaders/Sphere.glsl</file>
+        <file alias="Spotlight.glsl">res/shaders/Spotlight.glsl</file>
+        <file alias="Wave.glsl">res/shaders/Wave.glsl</file>
+        <file alias="YV12 chroma upsampling.glsl">res/shaders/YV12 chroma upsampling.glsl</file>
+    </qresource>
+</RCC>

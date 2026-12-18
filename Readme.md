@@ -41,6 +41,13 @@ See [CONTRIBUTING.md](/CONTRIBUTING.md) for more info.
 * Windows Vista, 7, 8, 8.1, 10 32-bit/64-bit
 
 
+## macOS and Linux
+
+A native version for macOS and Linux, based on Qt 6 and FFmpeg, lives in
+[src/mpc-hc-qt](/src/mpc-hc-qt). See [Compilation_Unix.md](/docs/Compilation_Unix.md)
+for the build instructions and for the differences from the Windows version.
+
+
 ## Links
 
 * [Website](https://mpc-hc.org/)

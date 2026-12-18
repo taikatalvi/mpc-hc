@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=MPC-HC
+GenericName=Media Player
+Comment=Media Player Classic - Home Cinema
+Exec=mpc-hc %U
+Icon=mpc-hc
+Terminal=false
+Categories=AudioVideo;Audio;Video;Player;Qt;
+MimeType=video/mp4;video/x-matroska;video/webm;video/quicktime;video/x-msvideo;video/mpeg;video/mp2t;video/x-flv;video/x-ms-wmv;video/ogg;video/3gpp;audio/mpeg;audio/mp4;audio/flac;audio/ogg;audio/x-wav;audio/x-ms-wma;audio/aac;audio/opus;audio/x-matroska;application/x-matroska;
+StartupWMClass=mpc-hc
