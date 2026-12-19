@@ -456,3 +456,6 @@ msgstr "Reducere a zgomotului"
 
 msgid "Smooth Motion"
 msgstr "Mișcare fluidă"
+
+msgid "Neural Processing (macOS)"
+msgstr "Procesare neurală (macOS)"

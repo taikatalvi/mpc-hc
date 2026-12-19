@@ -29,6 +29,7 @@
 #include "SubresyncWidget.h"
 #include "WebServer.h"
 #include "../core/MediaUtils.h"
+#include "../platform/AppleFrameProcessor.h"
 #include "../platform/PowerActions.h"
 #include "VideoWidget.h"
 
@@ -710,6 +711,10 @@ void MainWindow::createActions()
         m_settings.enhanceUpscale = !m_settings.enhanceUpscale;
         applyEnhancement();
     }, true)->setChecked(m_settings.enhanceUpscale);
+    addCommand("enhance.neural", tr("Neural Processing (macOS)"), K(), [this] {
+        m_settings.enhanceNeural = !m_settings.enhanceNeural;
+        applyEnhancement();
+    }, true)->setChecked(m_settings.enhanceNeural);
     makeGroup(m_sharpenGroup, { { "enhance.sharpen0", tr("Off") }, { "enhance.sharpen1", tr("Low") },
                                 { "enhance.sharpen2", tr("Medium") }, { "enhance.sharpen3", tr("High") } },
               std::clamp(m_settings.enhanceSharpen, 0, 3), [this](int value) {
@@ -1005,6 +1010,10 @@ void MainWindow::createMenus()
     enhancement->addMenu(tr("Sharpening"))->addActions(m_sharpenGroup->actions());
     enhancement->addMenu(tr("Noise Reduction"))->addActions(m_denoiseGroup->actions());
     enhancement->addMenu(tr("Smooth Motion"))->addActions(m_motionGroup->actions());
+    if (AppleFrameProcessor::isAvailable()) {
+        enhancement->addSeparator();
+        enhancement->addAction(cmd("enhance.neural"));
+    }
     QMenu* afterPlayback = m_playMenu->addMenu(tr("Af&ter Playback"));
     afterPlayback->addActions(m_afterPlaybackGroup->actions());
 
@@ -2277,6 +2286,21 @@ void MainWindow::applyShaders()
     m_video->setShadersEnabled(m_settings.shadersPreEnabled, m_settings.shadersPostEnabled);
 }
 
+// Whether the frame interpolation of macOS takes care of smooth motion for
+// the video that is open: it doubles the frame rate of 8 bit video up to
+// 1080p. Everything else is left to the FFmpeg filters.
+bool MainWindow::neuralInterpolation() const
+{
+    if (!m_settings.enhance || !m_settings.enhanceNeural || m_settings.enhanceMotion != 2
+            || !m_core->isOpen() || !AppleFrameProcessor::isAvailable()) {
+        return false;
+    }
+    const QSize size = m_core->codedVideoSize();
+    const double rate = m_core->frameRate();
+    return m_core->videoBitDepth() == 8 && rate > 1.0 && rate <= 31.0
+           && AppleFrameProcessor::canInterpolate(size.width(), size.height());
+}
+
 // FFmpeg filters of the enhancement for the video that is open.
 QString MainWindow::enhancementFilters() const
 {
@@ -2292,7 +2316,7 @@ QString MainWindow::enhancementFilters() const
     const double sourceRate = m_core->isOpen() ? m_core->frameRate() : 0.0;
     const QScreen* display = screen();
     const double target = std::min(display ? display->refreshRate() : 60.0, 60.0);
-    if (m_settings.enhanceMotion > 0 && sourceRate > 1.0 && target >= sourceRate * 1.3) {
+    if (m_settings.enhanceMotion > 0 && sourceRate > 1.0 && target >= sourceRate * 1.3 && !neuralInterpolation()) {
         const QString rate = QString::number(target, 'f', 3);
         const QSize size = m_core->videoSize();
         // Motion estimation runs on the CPU and only keeps up with small
@@ -2317,6 +2341,8 @@ void MainWindow::applyEnhancement()
         }
     }
     m_core->setVideoFilters(filters.join(QLatin1Char(',')));
+    const bool neural = m_settings.enhance && m_settings.enhanceNeural && AppleFrameProcessor::isAvailable();
+    m_core->setAppleEnhancement(neural && m_settings.enhanceUpscale, neuralInterpolation());
     m_video->setResizer(m_settings.enhance && m_settings.enhanceUpscale ? 2 : m_settings.resizer);
     applyShaders();
 }

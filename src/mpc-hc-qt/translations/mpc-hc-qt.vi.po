@@ -456,3 +456,6 @@ msgstr "Giảm nhiễu"
 
 msgid "Smooth Motion"
 msgstr "Chuyển động mượt"
+
+msgid "Neural Processing (macOS)"
+msgstr "Xử lý thần kinh (macOS)"

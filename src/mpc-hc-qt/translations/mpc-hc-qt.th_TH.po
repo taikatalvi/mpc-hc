@@ -456,3 +456,6 @@ msgstr "การลดสัญญาณรบกวน"
 
 msgid "Smooth Motion"
 msgstr "การเคลื่อนไหวนุ่มนวล"
+
+msgid "Neural Processing (macOS)"
+msgstr "การประมวลผลด้วยโครงข่ายประสาทเทียม (macOS)"

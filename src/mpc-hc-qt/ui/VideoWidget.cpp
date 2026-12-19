@@ -31,6 +31,7 @@
 #include <cmath>
 
 extern "C" {
+#include <libavutil/dict.h>
 #include <libavutil/imgutils.h>
 #include <libavutil/pixdesc.h>
 }
@@ -370,6 +371,12 @@ void VideoWidget::presentFrame(AVFrame* frame, double pts, double sar, int rotat
     m_frame = frame;
     m_framePts = pts;
     m_sar = sar > 0.0 ? sar : 1.0;
+    // Frames enlarged by the neural upscaler say by how much, so that the
+    // zoom modes and the subtitles keep using the size of the video.
+    m_frameScale = 1.0;
+    if (const AVDictionaryEntry* entry = av_dict_get(frame->metadata, "mpc-hc-scale", nullptr, 0)) {
+        m_frameScale = std::clamp(atof(entry->value), 1.0, 8.0);
+    }
     m_rotation = rotation;
     m_frameDirty = true;
     update();
@@ -515,7 +522,7 @@ QSize VideoWidget::displaySize() const
         return QSize();
     }
     const bool rotated = rotation() == 90 || rotation() == 270;
-    const int height = rotated ? m_frame->width : m_frame->height;
+    const int height = int(std::lround((rotated ? m_frame->width : m_frame->height) / m_frameScale));
     const int width = int(std::lround(height * pictureAspect()));
     return QSize(std::max(width, 1), std::max(height, 1));
 }
@@ -1274,7 +1281,8 @@ void VideoWidget::drawSubtitles(const QRectF& rect)
     // Subtitles are rendered at the size of the visible picture.
     const QSize frameSize(std::clamp(int(rect.width()), 16, 8192), std::clamp(int(rect.height()), 16, 8192));
     QImage image;
-    if (m_core->renderSubtitles(m_framePts, frameSize, QSize(m_frame->width, m_frame->height), image)) {
+    const QSize videoSize(int(std::lround(m_frame->width / m_frameScale)), int(std::lround(m_frame->height / m_frameScale)));
+    if (m_core->renderSubtitles(m_framePts, frameSize, videoSize, image)) {
         m_subVisible = !image.isNull();
         if (m_subVisible) {
             uploadOverlay(m_subOverlay, image);

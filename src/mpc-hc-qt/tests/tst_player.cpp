@@ -21,6 +21,7 @@
 #include "core/MediaUtils.h"
 #include "core/PlayerCore.h"
 #include "core/Subtitles.h"
+#include "platform/AppleFrameProcessor.h"
 #include "ui/DeviceDialog.h"
 #include "ui/EdlWidget.h"
 #include "ui/PoTranslator.h"
@@ -38,6 +39,7 @@
 
 extern "C" {
 #include <libavutil/frame.h>
+#include <libavutil/pixfmt.h>
 }
 
 namespace
@@ -86,6 +88,7 @@ private slots:
     void bundledShaders();
     void playback();
     void playbackWithFilters();
+    void neuralProcessing();
 };
 
 void PlayerTests::edlTimes()
@@ -408,6 +411,74 @@ void PlayerTests::playbackWithFilters()
     QCOMPARE(filterErrors.count(), 1);
     QCOMPARE(sink.lastSize, QSize(320, 240));
     core.close();
+}
+
+// Super resolution and frame interpolation of macOS (skipped elsewhere).
+void PlayerTests::neuralProcessing()
+{
+    QVERIFY(!AppleFrameProcessor::acceptsFormat(AV_PIX_FMT_YUV420P10, AVCOL_RANGE_MPEG));
+    QVERIFY(!AppleFrameProcessor::canInterpolate(3840, 2160));
+    QCOMPARE(AppleFrameProcessor::upscaleFactor(1920, 1080), 0.0);
+    if (!AppleFrameProcessor::isAvailable()) {
+        QSKIP("The frame processors of macOS are not available on this system");
+    }
+    QVERIFY(AppleFrameProcessor::acceptsFormat(AV_PIX_FMT_NV12, AVCOL_RANGE_UNSPECIFIED));
+
+    // Two planar frames with a bright square that moves to the right.
+    const auto makeFrame = [](int offset, int64_t pts) {
+        AVFrame* frame = av_frame_alloc();
+        frame->format = AV_PIX_FMT_YUV420P;
+        frame->width = 640;
+        frame->height = 360;
+        av_frame_get_buffer(frame, 0);
+        for (int y = 0; y < 360; y++) {
+            memset(frame->data[0] + y * frame->linesize[0], 40, 640);
+            if (y >= 120 && y < 240) {
+                memset(frame->data[0] + y * frame->linesize[0] + 200 + offset, 220, 120);
+            }
+        }
+        for (int y = 0; y < 180; y++) {
+            memset(frame->data[1] + y * frame->linesize[1], 128, 320);
+            memset(frame->data[2] + y * frame->linesize[2], 128, 320);
+        }
+        frame->pts = pts;
+        frame->colorspace = AVCOL_SPC_BT709;
+        return frame;
+    };
+    AVFrame* first = makeFrame(0, 0);
+    AVFrame* second = makeFrame(40, 40000);
+
+    AppleFrameProcessor processor;
+    double factor = 0.0;
+    AVFrame* enlarged = processor.upscale(first, &factor);
+    if (!enlarged) {
+        av_frame_free(&first);
+        av_frame_free(&second);
+        QSKIP("Super resolution could not be started (no GPU access?)");
+    }
+    QCOMPARE(factor, AppleFrameProcessor::upscaleFactor(640, 360));
+    QCOMPARE(enlarged->width, int(640 * factor));
+    QCOMPARE(enlarged->height, int(360 * factor));
+    QCOMPARE(enlarged->format, int(AV_PIX_FMT_NV12));
+    QCOMPARE(enlarged->colorspace, AVCOL_SPC_BT709);
+    // Inside the square and far away from it the brightness is kept.
+    QVERIFY(enlarged->data[0][int(180 * factor) * enlarged->linesize[0] + int(260 * factor)] > 180);
+    QVERIFY(enlarged->data[0][int(40 * factor) * enlarged->linesize[0] + int(40 * factor)] < 80);
+    av_frame_free(&enlarged);
+
+    AVFrame* middle = processor.interpolate(first, second);
+    QVERIFY(middle);
+    QCOMPARE(middle->width, 640);
+    QCOMPARE(middle->height, 360);
+    // The square is half way: x = 220..340. Its old left edge is dark again
+    // and its new right edge is not bright yet.
+    const uint8_t* row = middle->data[0] + 180 * middle->linesize[0];
+    QVERIFY2(row[280] > 180, qPrintable(QString::number(row[280])));
+    QVERIFY2(row[205] < 110, qPrintable(QString::number(row[205])));
+    QVERIFY2(row[352] < 110, qPrintable(QString::number(row[352])));
+    av_frame_free(&middle);
+    av_frame_free(&first);
+    av_frame_free(&second);
 }
 
 QTEST_MAIN(PlayerTests)

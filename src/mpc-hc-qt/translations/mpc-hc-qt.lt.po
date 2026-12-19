@@ -456,3 +456,6 @@ msgstr "Triukšmo mažinimas"
 
 msgid "Smooth Motion"
 msgstr "Sklandus judesys"
+
+msgid "Neural Processing (macOS)"
+msgstr "Neuroninis apdorojimas (macOS)"

@@ -456,3 +456,6 @@ msgstr "Աղմուկի նվազեցում"
 
 msgid "Smooth Motion"
 msgstr "Սահուն շարժում"
+
+msgid "Neural Processing (macOS)"
+msgstr "Նեյրոնային մշակում (macOS)"

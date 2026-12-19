@@ -52,6 +52,7 @@ set(MPC_CORE_SOURCES
     core/Queues.h
     core/Subtitles.cpp
     core/Subtitles.h
+    platform/AppleFrameProcessor.h
     platform/PowerActions.cpp
     platform/PowerActions.h
     platform/SleepInhibitor.cpp
@@ -83,6 +84,17 @@ set(MPC_CORE_SOURCES
     ui/WebServer.h)
 
 qt_add_library(mpc-hc-core STATIC ${MPC_CORE_SOURCES})
+# Neural video processing of macOS (VideoToolbox); a stub everywhere else.
+if(APPLE)
+    enable_language(OBJCXX)
+    target_sources(mpc-hc-core PRIVATE platform/AppleFrameProcessor.mm)
+    set_source_files_properties(platform/AppleFrameProcessor.mm PROPERTIES
+        COMPILE_FLAGS "-fobjc-arc" SKIP_AUTOMOC ON)
+    target_link_libraries(mpc-hc-core PUBLIC
+        "-framework VideoToolbox" "-framework CoreVideo" "-framework CoreMedia" "-framework Foundation")
+else()
+    target_sources(mpc-hc-core PRIVATE platform/AppleFrameProcessor_stub.cpp)
+endif()
 target_include_directories(mpc-hc-core PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}")
 target_compile_definitions(mpc-hc-core PUBLIC
     MPC_VERSION_STRING="${PROJECT_VERSION}"

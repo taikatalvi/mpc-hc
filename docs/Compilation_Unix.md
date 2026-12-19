@@ -177,6 +177,22 @@ off; they are applied on top of the selected resizer, shaders and filters:
 Noise reduction and smooth motion are FFmpeg filters, so frames decoded in hardware
 are downloaded for them.
 
+On macOS 26 or newer with Apple silicon the mode uses the neural frame processors
+of VideoToolbox where a video qualifies (`Play > Enhancement > Neural Processing
+(macOS)`, on by default):
+
+* Upscaling: pictures up to 1280 pixels wide and high are enlarged by 1.5 or 2
+  before they reach the renderer (540p and 720p become 1080p).
+* Smooth motion, "Motion Compensation": the frame rate of video up to 1080p with
+  at most 30 frames per second is doubled with generated in-between frames. Cuts
+  between shots are detected and left alone.
+
+These processors only take 8 bit 4:2:0 video. For everything else (10 bit and HDR
+video, larger pictures, other systems) the FSR scaler and the FFmpeg filters above
+are used. The statistics panel shows "Neural upscaling" / "Neural frame
+interpolation" while they are active. The models are loaded when the first frame
+is processed, which costs a few dropped frames at the start.
+
 ## FFmpeg filters
 
 `Options > Video > Filters` and `Options > Audio > Filters` take a libavfilter

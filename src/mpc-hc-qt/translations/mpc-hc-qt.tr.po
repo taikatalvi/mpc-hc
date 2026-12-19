@@ -456,3 +456,6 @@ msgstr "Gürültü Azaltma"
 
 msgid "Smooth Motion"
 msgstr "Akıcı Hareket"
+
+msgid "Neural Processing (macOS)"
+msgstr "Sinirsel İşleme (macOS)"

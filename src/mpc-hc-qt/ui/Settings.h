@@ -74,6 +74,7 @@ struct Settings {
     int enhanceSharpen = 2;     // 0: off, 1: low, 2: medium, 3: high
     int enhanceDenoise = 0;     // 0: off, 1: low, 2: medium, 3: high
     int enhanceMotion = 0;      // 0: off, 1: frame blending, 2: motion compensation
+    bool enhanceNeural = true;  // use the neural processors of macOS where possible
     bool limitedOutput = false;
     int brightness = 0;
     int contrast = 0;
@@ -250,6 +251,7 @@ struct Settings {
         enhanceSharpen = s.value("enhancement/sharpen", enhanceSharpen).toInt();
         enhanceDenoise = s.value("enhancement/denoise", enhanceDenoise).toInt();
         enhanceMotion = s.value("enhancement/motion", enhanceMotion).toInt();
+        enhanceNeural = s.value("enhancement/neural", enhanceNeural).toBool();
         limitedOutput = s.value("video/limitedOutput", limitedOutput).toBool();
         brightness = s.value("video/brightness", brightness).toInt();
         contrast = s.value("video/contrast", contrast).toInt();
@@ -337,6 +339,7 @@ struct Settings {
         s.setValue("enhancement/sharpen", enhanceSharpen);
         s.setValue("enhancement/denoise", enhanceDenoise);
         s.setValue("enhancement/motion", enhanceMotion);
+        s.setValue("enhancement/neural", enhanceNeural);
         s.setValue("video/limitedOutput", limitedOutput);
         s.setValue("video/brightness", brightness);
         s.setValue("video/contrast", contrast);

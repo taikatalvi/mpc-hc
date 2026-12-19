@@ -456,3 +456,6 @@ msgstr "降噪"
 
 msgid "Smooth Motion"
 msgstr "流暢動態"
+
+msgid "Neural Processing (macOS)"
+msgstr "神經網路處理 (macOS)"

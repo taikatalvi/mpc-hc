@@ -171,6 +171,7 @@ private:
     AVFrame* m_frame = nullptr;
     double m_framePts = 0.0;
     double m_sar = 1.0;
+    double m_frameScale = 1.0; // enlargement already applied to the frame
     int m_rotation = 0;
     bool m_frameDirty = false;
 

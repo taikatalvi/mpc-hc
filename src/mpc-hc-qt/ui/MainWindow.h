@@ -134,6 +134,7 @@ private:
     void applyShaders();
     void applyEnhancement();
     QString enhancementFilters() const;
+    bool neuralInterpolation() const;
     void openDevice();
     void downloadSubtitles();
     void selectShaders();

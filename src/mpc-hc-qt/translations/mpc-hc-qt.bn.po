@@ -456,3 +456,6 @@ msgstr "নয়েজ হ্রাস"
 
 msgid "Smooth Motion"
 msgstr "মসৃণ গতি"
+
+msgid "Neural Processing (macOS)"
+msgstr "নিউরাল প্রসেসিং (macOS)"

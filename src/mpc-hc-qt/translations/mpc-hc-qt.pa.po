@@ -456,3 +456,6 @@ msgstr "ਸ਼ੋਰ ਘਟਾਉਣਾ"
 
 msgid "Smooth Motion"
 msgstr "ਸੁਚਾਰੂ ਗਤੀ"
+
+msgid "Neural Processing (macOS)"
+msgstr "ਨਿਊਰਲ ਪ੍ਰੋਸੈਸਿੰਗ (macOS)"

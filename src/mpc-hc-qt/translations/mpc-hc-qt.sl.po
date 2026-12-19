@@ -456,3 +456,6 @@ msgstr "Zmanjšanje šuma"
 
 msgid "Smooth Motion"
 msgstr "Gladko gibanje"
+
+msgid "Neural Processing (macOS)"
+msgstr "Nevronska obdelava (macOS)"

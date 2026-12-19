@@ -20,6 +20,8 @@
 
 #include "PlayerCore.h"
 
+#include "../platform/AppleFrameProcessor.h"
+
 #include <QDir>
 #include <QFileInfo>
 #include <QLocale>
@@ -316,6 +318,8 @@ void PlayerCore::close()
     m_decodedFrames.store(0);
     m_hwActive.store(false);
     m_deinterlaceActive.store(false);
+    m_appleSuperResolutionActive.store(false);
+    m_appleInterpolationActive.store(false);
 
     if (m_sink) {
         m_sink->clearFrame();
@@ -451,6 +455,35 @@ void PlayerCore::setSpeed(double speed)
     if (!m_hasAudio || m_audioDoneSerial.load() == m_serial.load()) {
         m_clock.setSpeed(speed);
     }
+}
+
+void PlayerCore::setAppleEnhancement(bool superResolution, bool frameInterpolation)
+{
+    m_appleSuperResolution.store(superResolution);
+    m_appleInterpolation.store(frameInterpolation);
+    if (!superResolution) {
+        m_appleSuperResolutionActive.store(false);
+    }
+    if (!frameInterpolation) {
+        m_appleInterpolationActive.store(false);
+    }
+}
+
+QSize PlayerCore::codedVideoSize() const
+{
+    if (!isOpen() || !m_videoStream) {
+        return QSize();
+    }
+    return QSize(m_videoStream->codecpar->width, m_videoStream->codecpar->height);
+}
+
+int PlayerCore::videoBitDepth() const
+{
+    if (!isOpen() || !m_videoStream) {
+        return 0;
+    }
+    const AVPixFmtDescriptor* desc = av_pix_fmt_desc_get(AVPixelFormat(m_videoStream->codecpar->format));
+    return desc ? desc->comp[0].depth : 0;
 }
 
 void PlayerCore::setChannelMapping(bool enabled, const QStringList& left, const QStringList& right)
@@ -724,6 +757,12 @@ QString PlayerCore::statistics() const
         parts << QStringLiteral("Frames: %1 decoded, %2 dropped").arg(m_decodedFrames.load()).arg(m_droppedFrames.load());
         if (m_deinterlaceActive.load()) {
             parts << QStringLiteral("Deinterlacing");
+        }
+        if (m_appleSuperResolutionActive.load()) {
+            parts << QStringLiteral("Neural upscaling");
+        }
+        if (m_appleInterpolationActive.load()) {
+            parts << QStringLiteral("Neural frame interpolation");
         }
     }
     parts << QStringLiteral("Buffers: V %1 KB, A %2 KB")
@@ -1678,8 +1717,83 @@ void PlayerCore::videoLoop()
         graphSink = nullptr;
     };
 
+    // Neural processing of macOS: the frame in between two decoded frames
+    // is generated first, then both are enlarged.
+    AppleFrameProcessor apple;
+    AVFrame* previousFrame = nullptr;
+    double previousPts = 0.0;
+    int appleWidth = 0, appleHeight = 0;
+
+    // Mean difference of a sparse grid of luma samples: a cut between two
+    // shots must not be "interpolated".
+    const auto isSceneChange = [](const AVFrame * a, const AVFrame * b) {
+        qint64 sum = 0;
+        int count = 0;
+        for (int y = 8; y < a->height; y += 16) {
+            const uint8_t* rowA = a->data[0] + y * a->linesize[0];
+            const uint8_t* rowB = b->data[0] + y * b->linesize[0];
+            for (int x = 8; x < a->width; x += 16) {
+                sum += std::abs(int(rowA[x]) - int(rowB[x]));
+                count++;
+            }
+        }
+        return count > 0 && sum / count > 40;
+    };
+
     const auto deliver = [&](AVFrame * out, double pts, double duration) {
-        m_videoFrames.push(out, pts, duration, serial, m_serial);
+        const bool superResolution = m_appleSuperResolution.load() && !m_videoIsStill;
+        const bool interpolation = m_appleInterpolation.load() && !m_videoIsStill;
+        if (!superResolution && !interpolation) {
+            av_frame_free(&previousFrame);
+            m_videoFrames.push(out, pts, duration, serial, m_serial);
+            return;
+        }
+        if (out->width != appleWidth || out->height != appleHeight) {
+            apple.reset();
+            av_frame_free(&previousFrame);
+            appleWidth = out->width;
+            appleHeight = out->height;
+        }
+        // The processors identify frames by their time stamps.
+        out->pts = int64_t(std::llround(pts * 1e6));
+
+        AVFrame* middle = nullptr;
+        if (interpolation) {
+            const double gap = pts - previousPts;
+            if (previousFrame && gap > 0.001 && gap < 0.2 && previousFrame->format == out->format
+                    && AppleFrameProcessor::acceptsFormat(out->format, out->color_range)
+                    && !isSceneChange(previousFrame, out)) {
+                middle = apple.interpolate(previousFrame, out);
+            }
+            av_frame_free(&previousFrame);
+            previousFrame = av_frame_clone(out);
+        } else {
+            av_frame_free(&previousFrame);
+        }
+
+        const auto finish = [&](AVFrame * frame, double framePts, double frameDuration) {
+            if (superResolution) {
+                double factor = 1.0;
+                if (AVFrame* enlarged = apple.upscale(frame, &factor)) {
+                    // Lets the renderer keep treating the picture as having
+                    // its original size (zoom modes, subtitles).
+                    av_dict_set(&enlarged->metadata, "mpc-hc-scale", QByteArray::number(factor).constData(), 0);
+                    av_frame_free(&frame);
+                    frame = enlarged;
+                    m_appleSuperResolutionActive.store(true);
+                }
+            }
+            m_videoFrames.push(frame, framePts, frameDuration, serial, m_serial);
+        };
+        if (middle) {
+            m_appleInterpolationActive.store(true);
+            const double gap = pts - previousPts;
+            finish(middle, previousPts + gap * 0.5, gap * 0.5);
+            finish(out, pts, duration * 0.5);
+        } else {
+            finish(out, pts, duration);
+        }
+        previousPts = pts;
     };
 
     // mode: 0 no deinterlacer, 1 interlaced frames only, 2 every frame
@@ -1760,6 +1874,7 @@ void PlayerCore::videoLoop()
         if (item.serial != serial) {
             avcodec_flush_buffers(m_videoCtx);
             freeGraph();
+            av_frame_free(&previousFrame);
             deinterlacing = false;
             serial = item.serial;
             nextPts = std::numeric_limits<double>::quiet_NaN();
@@ -1884,6 +1999,7 @@ void PlayerCore::videoLoop()
     }
 
     freeGraph();
+    av_frame_free(&previousFrame);
     av_frame_free(&frame);
     av_frame_free(&filtered);
 }

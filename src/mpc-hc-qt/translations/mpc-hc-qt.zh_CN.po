@@ -456,3 +456,6 @@ msgstr "降噪"
 
 msgid "Smooth Motion"
 msgstr "平滑运动"
+
+msgid "Neural Processing (macOS)"
+msgstr "神经网络处理 (macOS)"

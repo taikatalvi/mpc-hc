@@ -456,3 +456,6 @@ msgstr "Rauschunterdrückung"
 
 msgid "Smooth Motion"
 msgstr "Flüssige Bewegung"
+
+msgid "Neural Processing (macOS)"
+msgstr "Neuronale Verarbeitung (macOS)"

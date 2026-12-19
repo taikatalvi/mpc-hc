@@ -456,3 +456,6 @@ msgstr "Zarata murriztea"
 
 msgid "Smooth Motion"
 msgstr "Mugimendu leuna"
+
+msgid "Neural Processing (macOS)"
+msgstr "Prozesamendu neuronala (macOS)"

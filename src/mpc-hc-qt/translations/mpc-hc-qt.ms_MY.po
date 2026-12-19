@@ -456,3 +456,6 @@ msgstr "Pengurangan Hingar"
 
 msgid "Smooth Motion"
 msgstr "Gerakan Lancar"
+
+msgid "Neural Processing (macOS)"
+msgstr "Pemprosesan Neural (macOS)"

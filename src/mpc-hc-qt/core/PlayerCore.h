@@ -139,6 +139,13 @@ public:
     // path, e.g. "hqdn3d,unsharp" or "equalizer=f=100:g=4". Empty: none.
     void setVideoFilters(const QString& chain);
     void setAudioFilters(const QString& chain);
+    // Neural super resolution and frame interpolation of macOS, applied to
+    // the frames that qualify (see platform/AppleFrameProcessor).
+    void setAppleEnhancement(bool superResolution, bool frameInterpolation);
+    // Size of the decoded frames (before aspect ratio and rotation).
+    QSize codedVideoSize() const;
+    // Bits per component of the video stream (0: none or unknown).
+    int videoBitDepth() const;
     // Custom downmix to stereo: the input channels ("FL", "FC", "LFE", ...)
     // that are mixed into the left and into the right speaker. Only used
     // while the output device is opened in stereo.
@@ -321,6 +328,10 @@ private:
     std::atomic<double> m_audioBoost { 1.0 };
     std::atomic<int> m_audioFilterGeneration { 0 };
     std::atomic<int> m_deinterlace { 1 };
+    std::atomic<bool> m_appleSuperResolution { false };
+    std::atomic<bool> m_appleInterpolation { false };
+    std::atomic<bool> m_appleSuperResolutionActive { false };
+    std::atomic<bool> m_appleInterpolationActive { false };
     std::mutex m_filterMutex; // guards the chains and the mapping below
     bool m_mappingEnabled = false;
     QStringList m_mappingLeft;

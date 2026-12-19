@@ -456,3 +456,6 @@ msgstr "Kohinanvaimennus"
 
 msgid "Smooth Motion"
 msgstr "Tasainen liike"
+
+msgid "Neural Processing (macOS)"
+msgstr "Neuroverkkokäsittely (macOS)"

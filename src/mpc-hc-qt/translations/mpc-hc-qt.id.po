@@ -456,3 +456,6 @@ msgstr "Pengurangan Derau"
 
 msgid "Smooth Motion"
 msgstr "Gerakan Halus"
+
+msgid "Neural Processing (macOS)"
+msgstr "Pemrosesan Neural (macOS)"

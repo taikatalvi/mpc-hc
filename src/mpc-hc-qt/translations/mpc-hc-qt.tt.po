@@ -456,3 +456,6 @@ msgstr "Шау-шуны киметү"
 
 msgid "Smooth Motion"
 msgstr "Шома хәрәкәт"
+
+msgid "Neural Processing (macOS)"
+msgstr "Нейрон челтәр белән эшкәртү (macOS)"

@@ -456,3 +456,6 @@ msgstr "Шумозаглушення"
 
 msgid "Smooth Motion"
 msgstr "Плавність руху"
+
+msgid "Neural Processing (macOS)"
+msgstr "Нейромережева обробка (macOS)"

@@ -456,3 +456,6 @@ msgstr "Ruisonderdrukking"
 
 msgid "Smooth Motion"
 msgstr "Vloeiende beweging"
+
+msgid "Neural Processing (macOS)"
+msgstr "Neurale verwerking (macOS)"

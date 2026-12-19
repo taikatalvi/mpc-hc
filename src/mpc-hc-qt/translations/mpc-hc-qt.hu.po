@@ -456,3 +456,6 @@ msgstr "Zajcsökkentés"
 
 msgid "Smooth Motion"
 msgstr "Egyenletes mozgás"
+
+msgid "Neural Processing (macOS)"
+msgstr "Neurális feldolgozás (macOS)"

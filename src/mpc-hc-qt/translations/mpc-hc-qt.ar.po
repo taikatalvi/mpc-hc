@@ -456,3 +456,6 @@ msgstr "تقليل التشويش"
 
 msgid "Smooth Motion"
 msgstr "الحركة السلسة"
+
+msgid "Neural Processing (macOS)"
+msgstr "المعالجة العصبية (macOS)"

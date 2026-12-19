@@ -456,3 +456,6 @@ msgstr "Brusreducering"
 
 msgid "Smooth Motion"
 msgstr "Mjuk rörelse"
+
+msgid "Neural Processing (macOS)"
+msgstr "Neural bearbetning (macOS)"

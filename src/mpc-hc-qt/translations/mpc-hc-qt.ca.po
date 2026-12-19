@@ -456,3 +456,6 @@ msgstr "Reducció de soroll"
 
 msgid "Smooth Motion"
 msgstr "Moviment suau"
+
+msgid "Neural Processing (macOS)"
+msgstr "Processament neuronal (macOS)"

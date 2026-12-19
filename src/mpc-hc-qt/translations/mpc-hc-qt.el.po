@@ -456,3 +456,6 @@ msgstr "Μείωση θορύβου"
 
 msgid "Smooth Motion"
 msgstr "Ομαλή κίνηση"
+
+msgid "Neural Processing (macOS)"
+msgstr "Νευρωνική επεξεργασία (macOS)"
